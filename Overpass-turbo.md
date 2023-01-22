@@ -1,7 +1,9 @@
 useful scripts to extract data from OSM.
 We are exporting bicycle releated data from OSM with the tool [Overpass turbo](http://overpass-turbo.eu/) as geojson, which we can use in our #QGIS and #Carto maps.
 
-The OSM bicycle network
+# The OSM bicycle network
+
+## 1. Overpass template
 
 ```python
 /*
@@ -22,6 +24,26 @@ out body;
 >;
 out skel qt;
 ```
+
+## 2. Example Geri/Thomas 2020
+
+Mit http://overpass-turbo.eu/ die beschilderten Radrouten aus OSM exportieren
+
+```python
+This shows the cycleroute network.
+[out:json];
+(
+  relation[route=bicycle]({{bbox}});
+  // get cycle route relations
+);
+out body;
+>;
+out skel qt;
+```
+
+--------------------------
+Danach als geojson exportieren und in Carto hochladen
+
 
 
 
