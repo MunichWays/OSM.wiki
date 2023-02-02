@@ -3,7 +3,7 @@
 - damit können missmatches identifiziert werden zwischen OSM Routen und dem RadlVorrang-Netz PLAN oder MunichWays IST.
 
 # Tag "Relations"
-Das wurde es bisher in München vom Baureferat verwendet. Dabei wird nicht der tatsächliche Ist-Stand der Streckenabschnitte dokumentiert, sondern beschilderte Planrouten.
+Das wurde bisher in München vom Baureferat verwendet. Dabei wird nicht der tatsächliche Ist-Stand der Streckenabschnitte dokumentiert, sondern beschilderte Planrouten.
 - Tag "Relations" > "Bicycle Route"
 
 # class:bicycle:non_experienced=*
