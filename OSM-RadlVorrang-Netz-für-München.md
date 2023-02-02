@@ -14,6 +14,7 @@ Damit kann der tatsächliche Ist-Stand dokumentiert werden.
 > Die Mehrheit der Münchner fährt gerne Rad, quer durch alle Bevölkerungsgruppen.
 > In Zukunft wollen 51 Prozent der Münchner*innen zwischen 14 und 69 Jahren das Fahrrad häufiger nutzen.
 > Für die Zielgruppe der “Interessierten”  muss eine  komfortable Radinfrastruktur bereitgestellt werden, auf der sich auch ungeübte Radfahrende und Kinder jederzeit sicher fühlen. 
+MunichWays Leitlinien [MunichWays Leitlinien: Ziele](https://docs.google.com/presentation/d/1O7NS9KpJ6s8IkpbrWmWL1Y6VK_P0tEBkHH9P5ZPOqyE/edit?usp=sharing)
 
 class:bicycle:non_experienced=*: [class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle)	
 Normalerweise sollte nur -2 to +2 genutzt werden.					
@@ -36,4 +37,6 @@ Normalerweise sollte nur -2 to +2 genutzt werden.
 ### class:bicycle=3
 - OSM: Hervorragender Weg, für den es sich lohnt, Umwege zu nehmen!
 - MunichWays: nicht nutzen
+
+> [Bewertungkriterien und Radnetz Definitionen](https://www.munichways.de/berwertungskriterien-radwege/)
 
