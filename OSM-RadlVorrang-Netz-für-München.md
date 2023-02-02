@@ -8,6 +8,13 @@ Das wurde es bisher in München vom Baureferat verwendet. Dabei wird nicht der t
 
 # class:bicycle:non_experienced=*
 Damit kann der tatsächliche Ist-Stand dokumentiert werden.
+[class:bicycle:non_experienced](https://wiki.openstreetmap.org/wiki/Key:class:bicycle:non_experienced)=* 
+- OSM: Bewertung von Wegen/Straßen für "unerfahrene" Radfahrende (z. B. Kinder oder Senioren).
+- MunichWays: Die Zielgruppe der "Interessierten"
+> Die Mehrheit der Münchner fährt gerne Rad, quer durch alle Bevölkerungsgruppen.
+> In Zukunft wollen 51 Prozent der Münchner*innen zwischen 14 und 69 Jahren das Fahrrad häufiger nutzen.
+> Für die Zielgruppe der “Interessierten”  muss eine  komfortable Radinfrastruktur bereitgestellt werden, auf der sich auch ungeübte Radfahrende und Kinder jederzeit sicher fühlen. 
+
 class:bicycle:non_experienced=*: [class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle)	
 Normalerweise sollte nur -2 to +2 genutzt werden.					
 ### class:bicycle=-3 
