@@ -1,7 +1,13 @@
-- go to the Carto map [https://t1p.de/Radnetzvergleich](https://t1p.de/Radnetzvergleich) to identify missmatches between OSM routes and the RadlVorrang-Netz PLAN or MunichWays IST. 
-- change the Tag "Relations" > "Bicycle Route"
+# Unsere Karte
+- go to the Carto map [https://t1p.de/Radnetzvergleich](https://t1p.de/Radnetzvergleich) to identify missmatches between OSM routes and the RadlVorrang-Netz PLAN or MunichWays IST.
 
-Radnetz	class:bicycle:non_experienced=*: [class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle)	
+# Tag "Relations"
+Das wurde es bisher in München vom Baureferat verwendet. Dabei wird nicht der tatsächliche Ist-Stand der Streckenabschnitte dokumentiert, sondern beschilderte Planrouten.
+- Tag "Relations" > "Bicycle Route"
+
+# class:bicycle:non_experienced=*
+Damit kann der tatsächliche Ist-Stand dokumentiert werden.
+class:bicycle:non_experienced=*: [class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle)	
 Normalerweise sollte nur -2 to +2 genutzt werden.					
 ### class:bicycle=-3 
 - OSM: Unter allen Umständen vermeiden!
