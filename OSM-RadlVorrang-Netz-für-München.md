@@ -1,5 +1,6 @@
 # Unsere Karte
-- go to the Carto map [https://t1p.de/Radnetzvergleich](https://t1p.de/Radnetzvergleich) to identify missmatches between OSM routes and the RadlVorrang-Netz PLAN or MunichWays IST.
+- Carto map [https://t1p.de/Radnetzvergleich](https://t1p.de/Radnetzvergleich) 
+- damit können missmatches identifiziert werden zwischen OSM Routen und dem RadlVorrang-Netz PLAN oder MunichWays IST.
 
 # Tag "Relations"
 Das wurde es bisher in München vom Baureferat verwendet. Dabei wird nicht der tatsächliche Ist-Stand der Streckenabschnitte dokumentiert, sondern beschilderte Planrouten.
