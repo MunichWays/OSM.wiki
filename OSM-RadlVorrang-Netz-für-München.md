@@ -6,7 +6,7 @@
 Das wurde bisher in München vom Baureferat verwendet. Dabei wird nicht der tatsächliche Ist-Stand der Streckenabschnitte dokumentiert, sondern beschilderte Planrouten.
 - Tag "Relations" > "Bicycle Route"
 
-# class:bicycle:non_experienced=*
+# Tag "class:bicycle:non_experienced"
 Damit kann der tatsächliche Ist-Stand dokumentiert werden.
 [class:bicycle:non_experienced](https://wiki.openstreetmap.org/wiki/Key:class:bicycle:non_experienced)=* 
 - OSM: Bewertung von Wegen/Straßen für "unerfahrene" Radfahrende (z. B. Kinder oder Senioren).
