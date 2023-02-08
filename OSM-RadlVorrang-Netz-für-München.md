@@ -39,7 +39,7 @@ Der Subtyp non_experienced würde in OSM unsere Zielgruppe der Alltagsradler*inn
 In Komoot ist der Subtyp :non_experienced nicht im Suchkriterium enthalten. Somit wird es überlesen. Deshalb dürfen wir nur class:bicycle verwenden.
 Ggf. können wir class:bicycle:non_experienced dennoch zusätzlich angeben, um die Hauptzielgruppe kenntlich zu machen.  
 
-[class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle)=* 
+[class:bicycle:non_experienced](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle)=* 
 - OSM: Bewertung von Wegen/Straßen für "unerfahrene" Radfahrende (z. B. Kinder oder Senioren).
 - MunichWays: Die Zielgruppe der "Interessierten"
 > Die Mehrheit der Münchner fährt gerne Rad, quer durch alle Bevölkerungsgruppen.
