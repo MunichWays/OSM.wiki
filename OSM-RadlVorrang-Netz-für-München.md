@@ -6,9 +6,9 @@
 Das wurde bisher in München vom Baureferat verwendet. Dabei wird nicht der tatsächliche Ist-Stand der Streckenabschnitte dokumentiert, sondern beschilderte Planrouten.
 - Tag "Relations" > "Bicycle Route"
 
-# Tag "class:bicycle:non_experienced"
-Damit kann der tatsächliche Ist-Stand dokumentiert werden.
-[class:bicycle:non_experienced](https://wiki.openstreetmap.org/wiki/Key:class:bicycle:non_experienced)=* 
+# Tag "class:bicycle" ~~(:non_experienced)~~
+Damit kann der tatsächliche Ist-Stand nach den etablierten [Berwertungsstandards](https://www.munichways.de/berwertungskriterien-radwege/) dokumentiert werden.
+[class:bicycle:](https://wiki.openstreetmap.org/wiki/Key:class:bicycle:non_experienced)=* 
 - OSM: Bewertung von Wegen/Straßen für "unerfahrene" Radfahrende (z. B. Kinder oder Senioren).
 - MunichWays: Die Zielgruppe der "Interessierten"
 > Die Mehrheit der Münchner fährt gerne Rad, quer durch alle Bevölkerungsgruppen.
@@ -37,6 +37,8 @@ Normalerweise sollte nur -2 to +2 genutzt werden.
 ### class:bicycle=3
 - OSM: Hervorragender Weg, für den es sich lohnt, Umwege zu nehmen!
 - MunichWays: nicht nutzen
+
+In Komoot ist der Subtyp :non_experienced nicht im Suchkriterium enthalten. Somit wird es überlesen. Deshalb dürfen wir nur class:bicycle verwenden. 
 
 > [Bewertungkriterien und Radnetz Definitionen](https://www.munichways.de/berwertungskriterien-radwege/)
 
