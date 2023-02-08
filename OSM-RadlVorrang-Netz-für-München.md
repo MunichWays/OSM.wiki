@@ -9,7 +9,9 @@ Das wurde bisher in München vom Baureferat verwendet. Dabei wird nicht der tats
 # Tag "class:bicycle"
 Damit kann der tatsächliche Ist-Stand nach den etablierten [Berwertungsstandards](https://www.munichways.de/berwertungskriterien-radwege/) dokumentiert werden.
 
-[class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle); normalerweise sollte nur -2 to +2 genutzt werden.					
+[class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle) Werte und Bedeutung:
+
+OSM: "Normalerweise sollte nur -2 to +2 genutzt werden."					
 ### class:bicycle=-3 
 - OSM: Unter allen Umständen vermeiden!
 - MunichWays: grau = Plan/Lücke: bzw nicht nutzen in OSM (grau gibt es ja noch nicht in der Realität
