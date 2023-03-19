@@ -2,11 +2,11 @@
 - Carto map [https://t1p.de/Radnetzvergleich](https://t1p.de/Radnetzvergleich) 
 - damit können missmatches identifiziert werden zwischen OSM Routen und dem RadlVorrang-Netz PLAN oder MunichWays IST.
 
-# Tag "Relations"
+# Hauptrouten mit Tag "Relations"
 Das wurde bisher in München vom Baureferat verwendet. Dabei wird nicht der tatsächliche Ist-Stand der Streckenabschnitte dokumentiert, sondern beschilderte Planrouten.
 - Tag "Relations" > "Bicycle Route"
 
-# Tag "class:bicycle"
+# HappyBikeLevel mit Tag "class:bicycle"
 Damit kann der tatsächliche Ist-Stand nach den etablierten [Berwertungsstandards](https://www.munichways.de/berwertungskriterien-radwege/) dokumentiert werden. OSM: "Normalerweise sollte nur -2 to +2 genutzt werden."	
 
 [class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle) Werte und Bedeutung:
@@ -44,7 +44,7 @@ Ggf. können wir class:bicycle:non_experienced dennoch zusätzlich angeben, um d
 > Für die Zielgruppe der “Interessierten”  muss eine  komfortable Radinfrastruktur bereitgestellt werden, auf der sich auch ungeübte Radfahrende und Kinder jederzeit sicher fühlen. 
 MunichWays Leitlinien [MunichWays Leitlinien: Ziele](https://docs.google.com/presentation/d/1O7NS9KpJ6s8IkpbrWmWL1Y6VK_P0tEBkHH9P5ZPOqyE/edit?usp=sharing)
 
-# Key [smoothness](https://wiki.openstreetmap.org/wiki/Key:smoothness)
+# Ebene Radwege mit Key [smoothness](https://wiki.openstreetmap.org/wiki/Key:smoothness)
 Es ist sinnvoll und wichtig den Tag [class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle) durch andere Tags zu unterstützen. Neben der grundsätzlichen Kriterien für bisclye:yes ist der Attribut [smoothness](https://wiki.openstreetmap.org/wiki/Key:smoothness) sehr gut geeignet unsere Bewertungen nach Farben / Happy Bike Level / Stresslevel mit [class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle) durch die Angabe der Oberflächen (bei uns "Ebene Radwege") zu ergänzen.
 
 > [Bewertungkriterien und Radnetz Definitionen](https://www.munichways.de/berwertungskriterien-radwege/)
