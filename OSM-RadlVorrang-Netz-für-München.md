@@ -6,7 +6,7 @@
 Das wurde bisher in München vom Baureferat verwendet. Dabei wird nicht der tatsächliche Ist-Stand der Streckenabschnitte dokumentiert, sondern beschilderte Planrouten.
 - Tag "Relations" > "Bicycle Route"
 
-# HappyBikeLevel mit Tag "class:bicycle"
+# Happy-Bike-Level mit Tag "class:bicycle"
 Damit kann der tatsächliche Ist-Stand nach den etablierten [Berwertungsstandards](https://www.munichways.de/berwertungskriterien-radwege/) dokumentiert werden. OSM: "Normalerweise sollte nur -2 to +2 genutzt werden."	
 
 [class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle) Werte und Bedeutung:
