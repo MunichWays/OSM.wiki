@@ -1,6 +1,7 @@
 # Vorbereitung
-- RadVorrang-Strecke auswähen: [IST-RadlVorrang-Netz](https://t1p.de/radlvorrangnetz)
-- Test vorher mit [Graphhopper](https://graphhopper.com/)
+- OSM Karte aktueller Abdeckungsgrad zu class:bicycle: https://t1p.de/OSM-class-bicycle (Stand Realtime aus OSM per Overpass Turbo)
+- Radnetzvergleich OSM/REM/MunichWays: https://t1p.de/Radnetzvergleich (Carto)
+- [Test Routenführung](https://docs.google.com/document/d/1fwQXkzKgMcTqa7S14qh6_7GqVkc463riyDnxzr6dWTI/edit?usp=sharing)
 # OSM Editieren
 - {OSM Karte](https://openstreetmap.de/karte/) öffnen und Bearbeitungsmodus wählen
 - Wege Abschnitte editieren und Tag "class:bicycle" sowie Key smoothness eingeben bzw. aktualisieren. Siehe [OSM-RadlVorrang-Netz-für-MüCnchen](https://github.com/MunichWays/OSM/wiki/OSM-RadlVorrang-Netz-f%C3%BCr-M%C3%BCnchen)
