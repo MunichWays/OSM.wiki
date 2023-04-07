@@ -1,5 +1,6 @@
 # Unsere Karte
-- OSM Karte: [aktueller Abdeckungsgrad zu class:bicycle](http://overpass-turbo.eu/map.html?Q=%2F*%0AThis%20has%20been%20generated%20by%20the%20overpass-turbo%20wizard.%0AThe%20original%20search%20was%3A%0A%E2%80%9Cclass%3Abicycle%3D*%E2%80%9D%0A*%2F%0A%5Bout%3Ajson%5D%5Btimeout%3A25%5D%3B%0A%2F%2F%20gather%20results%0A(%0A%20%20%2F%2F%20query%20part%20for%3A%20%E2%80%9C%22class%3Abicycle%22%3D*%E2%80%9D%0A%20%20node%5B%22class%3Abicycle%22%5D(48.03998779501747%2C11.335830688476562%2C48.242967421301366%2C11.81414794921875)%3B%0A%20%20way%5B%22class%3Abicycle%22%5D(48.03998779501747%2C11.335830688476562%2C48.242967421301366%2C11.81414794921875)%3B%0A%20%20relation%5B%22class%3Abicycle%22%5D(48.03998779501747%2C11.335830688476562%2C48.242967421301366%2C11.81414794921875)%3B%0A)%3B%0A%2F%2F%20print%20results%0Aout%20body%3B%0A%3E%3B%0Aout%20skel%20qt%3B)
+- OSM Karte aktueller Abdeckungsgrad zu class:bicycle, Stand Realtime aus OSM per Overpass Turbo: https://t1p.de/OSM-class-bicycle
+- Carto map Radnetzvergleich (OSM/REM/MunichWays): https://t1p.de/Radnetzvergleich
 
 # Happy-Bike-Level mit Tag "class:bicycle"
 Damit kann der tatsächliche Ist-Stand nach den etablierten [Berwertungsstandards](https://www.munichways.de/berwertungskriterien-radwege/) dokumentiert werden. OSM: "Normalerweise sollte nur -2 to +2 genutzt werden."	
