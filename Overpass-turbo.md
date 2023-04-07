@@ -4,7 +4,7 @@ We are exporting bicycle releated data from OSM with the tool [Overpass turbo](h
 
 # The OSM bicycle network
 
-## 1. Overpass template
+## Overpass template
 
 ```python
 /*
@@ -26,7 +26,26 @@ out body;
 out skel qt;
 ```
 
-## 2. Example Geri/Thomas 2020
+## class:bicycle - Abdeckungsgrad
+
+```python
+[out:json][timeout:25];
+// gather results
+(
+  // query part for: “"class:bicycle"=*”
+  node["class:bicycle"]({{bbox}});
+  way["class:bicycle"]({{bbox}});
+  relation["class:bicycle"]({{bbox}});
+);
+// print results
+out body;
+>;
+out skel qt;
+```
+
+**Karte: Menü Exportieren > Aktuelle Kartenansicht**
+
+## Example Geri/Thomas 2020
 
 Mit http://overpass-turbo.eu/ die beschilderten Radrouten aus OSM exportieren
 
