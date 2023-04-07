@@ -7,6 +7,9 @@
 - sowohl die MunichWays-Strecke als auch die bisher vorgeschlagenen Routen mit den Attributen class_bicyle und smoothness auf-/ bzw. abwerten
 - Änderungen hochladen
 Änderungssatz-Kommentar: "class:bicycle nach einheitlichem Berwertungsstandard, siehe https://wiki.openstreetmap.org/wiki/User:MunichWays#Routing_nach_Bewertungsschl%C3%BCssel_(Tag_%22class:bicycle%22)"
+## Mit JOSM lokal editieren
+- [JOSM WikiStart](https://josm.openstreetmap.de/wiki/WikiStart)
+- [JOSM Introduction](https://josm.openstreetmap.de/wiki/Introduction)
 # Ergebnis prüfen
 - mindestens einen Tag warten
 - Ergebnis mit [Graphhopper](https://graphhopper.com/) kontrollieren
