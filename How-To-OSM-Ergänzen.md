@@ -13,13 +13,12 @@
 - [JOSM Introduction](https://josm.openstreetmap.de/wiki/Introduction)
 # Ergebnis prüfen
 
-- OSM Karte aktueller Abdeckungsgrad zu class:bicycle: https://t1p.de/OSM-class-bicycle (Stand Realtime aus OSM per Overpass Turbo)
+- OSM Karte aktueller Abdeckungsgrad zu class:bicycle: https://t1p.de/OSM-class-bicycle
 - Radnetzvergleich OSM/REM/MunichWays: https://t1p.de/Radnetzvergleich (Carto)
 - [Test Routenführung](https://docs.google.com/document/d/1fwQXkzKgMcTqa7S14qh6_7GqVkc463riyDnxzr6dWTI/edit?usp=sharing)
-
 - mindestens einen Tag warten
 - Ergebnis mit [Graphhopper](https://graphhopper.com/) kontrollieren
 
-Caro Karte aktualisieren: [OSM-class:bicycle-dataset-aktualisieren](https://github.com/MunichWays/Carto/wiki/OSM-class:bicycle-dataset-aktualisieren)
+Carto Karte aktualisieren: [OSM-class:bicycle-dataset-aktualisieren](https://github.com/MunichWays/Carto/wiki/OSM-class:bicycle-dataset-aktualisieren)
 
 
