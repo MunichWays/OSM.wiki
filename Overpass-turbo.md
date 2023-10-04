@@ -45,6 +45,8 @@ out skel qt;
 
 **Karte: Menü Exportieren > Aktuelle Kartenansicht**
 
+siehe ausführliche Anleitung zu Carto: https://github.com/MunichWays/Carto/wiki/OSM-class:bicycle-dataset-aktualisieren
+
 ## Example Geri/Thomas 2020
 
 Mit http://overpass-turbo.eu/ die beschilderten Radrouten aus OSM exportieren
