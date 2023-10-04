@@ -1,3 +1,8 @@
+Benutzte den **Wizard** als Abfrage-Assistent in http://overpass-turbo.eu/
+- Fahrrad relevante Tags findest Du im google drive Ordner OSM: [OSM-Tags_Fahrrad](https://docs.google.com/spreadsheets/d/151uN6YyhIsllj86WHtj9Z4nqbYISDtcZPmmjrtD0WQ8/edit?usp=sharing)
+- Mehr Beispiele und Erläuterungen im Wiki: https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_API_by_Example
+
+
 useful scripts to extract data from OSM.
 
 We are exporting bicycle releated data from OSM with the tool [Overpass turbo](http://overpass-turbo.eu/) as geojson, which we can use in our [#QGIS](https://github.com/MunichWays/QGIS/wiki) and [#Carto](https://github.com/MunichWays/Carto/wiki)maps.
