@@ -68,8 +68,24 @@ out body;
 out skel qt;
 ```
 
+## Plasterstein-Straßen
+
+```python
+// bbox = current window
+[out:json][timeout:25][bbox:{{bbox}}];
+
+(
+  way["highway"!="footway"]["surface"="sett"];  
+);
+
+// print results standard
+out body;
+>;
+out skel qt;
+```
+
 --------------------------
-Danach als geojson exportieren und in Carto hochladen
+## Danach als geojson exportieren und in Carto hochladen
 
 
 
