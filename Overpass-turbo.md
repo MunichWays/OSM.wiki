@@ -72,12 +72,15 @@ out skel qt;
 
 ## Plasterstein-Straßen
 
+- Alle Pflastersteinstraßen, die nicht rot stressig, sondern gelb=akzeptabel sind
+--> prüfen, ob nicht rot richtiger wäre. 
+
 ```python
 // bbox = current window
 [out:json][timeout:25][bbox:{{bbox}}];
 
 (
-  way["highway"!="footway"]["surface"="sett"];  
+  way["highway"!="footway"]["surface"="sett"]["class:bicycle"="1"];  
 );
 
 // print results standard
@@ -85,6 +88,7 @@ out body;
 >;
 out skel qt;
 ```
+Link zur Abfrage Alle mit [gelb bewerteten Pflastersteinstraßen](https://overpass-turbo.eu/s/1Bqr) 
 
 --------------------------
 ## Danach als geojson exportieren und in Carto hochladen
