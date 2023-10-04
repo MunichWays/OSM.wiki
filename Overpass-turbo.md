@@ -1,7 +1,8 @@
-Benutzte den **Wizard** als Abfrage-Assistent in http://overpass-turbo.eu/
+#  http://overpass-turbo.eu/
 - Fahrrad relevante Tags findest Du im google drive Ordner OSM: [OSM-Tags_Fahrrad](https://docs.google.com/spreadsheets/d/151uN6YyhIsllj86WHtj9Z4nqbYISDtcZPmmjrtD0WQ8/edit?usp=sharing)
 - Mehr Beispiele und Erläuterungen im Wiki: https://wiki.openstreetmap.org/wiki/Overpass_turbo
   - https://wiki.openstreetmap.org/wiki/Overpass_API/Language_Guide#Negation 
+  - probiere den **Wizard** als Abfrage-Assistent
 
 
 useful scripts to extract data from OSM.
