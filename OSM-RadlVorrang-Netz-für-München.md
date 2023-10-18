@@ -1,6 +1,7 @@
 # Unsere Karte
+- Radnetzvergleich OSM/REM/MunichWays: https://t1p.de/Radnetzvergleich (Carto immer montags aktualisiert)
 - OSM Karte aktueller Abdeckungsgrad zu class:bicycle: https://t1p.de/OSM-class-bicycle (Stand Realtime aus OSM per Overpass Turbo)
-- Radnetzvergleich OSM/REM/MunichWays: https://t1p.de/Radnetzvergleich (Carto)
+
 
 # Happy-Bike-Level mit Tag "class:bicycle"
 Damit kann der tatsächliche Ist-Stand nach den etablierten [Berwertungsstandards](https://www.munichways.de/berwertungskriterien-radwege/) dokumentiert werden. OSM: "Normalerweise sollte nur -2 to +2 genutzt werden."	
