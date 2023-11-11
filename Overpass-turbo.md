@@ -1,8 +1,9 @@
 #  http://overpass-turbo.eu/
 - Fahrrad relevante Tags findest Du im google drive Ordner OSM: [OSM-Tags_Fahrrad](https://docs.google.com/spreadsheets/d/151uN6YyhIsllj86WHtj9Z4nqbYISDtcZPmmjrtD0WQ8/edit?usp=sharing)
-- Mehr Beispiele und Erläuterungen zu overpass turbo im Wiki: https://wiki.openstreetmap.org/wiki/Overpass_turbo
+- Erläuterungen zu overpass turbo im Wiki: https://wiki.openstreetmap.org/wiki/Overpass_turbo
   - https://wiki.openstreetmap.org/wiki/Overpass_API/Language_Guide#Negation 
   - probiere den **Wizard** als Abfrage-Assistent
+- Mehr Beispiele: https://wiki.openstreetmap.org/wiki/DE:Overpass_API/Beispielsammlung
 
 
 useful scripts to extract data from OSM.
