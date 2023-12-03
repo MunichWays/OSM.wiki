@@ -10,7 +10,7 @@ Damit kann der tatsächliche Ist-Stand nach den etablierten [Berwertungsstandard
 				
 - **class:bicycle=-3**
   - OSM: Unter allen Umständen vermeiden!
-  - MunichWays: grau = Plan/Lücke: bzw nicht nutzen in OSM (grau gibt es ja noch nicht in der Realität
+  - MunichWays: sehr schwarz = nach StVo erlaubt aber unbedingt meiden. Ausnahme Beispiel: Mittlerer Ring auf der Tegernseer Landstaße an der Candidstraße. grau = Plan/Lücke: nicht nutzen in OSM, ggf. mit highway=construction, opening_date=2025-03-15
 - **class:bicycle=-2**
   - OSM: Nur für kürzere Strecken nutzen oder um das Ziel zu erreichen.
   - MunichWays: schwarz = sehr stressig
@@ -26,7 +26,7 @@ Damit kann der tatsächliche Ist-Stand nach den etablierten [Berwertungsstandard
   - MunichWays: grün = komfortabel
 - **class:bicycle=3**
   - OSM: Hervorragender Weg, für den es sich lohnt, Umwege zu nehmen!
-  - MunichWays: nicht nutzen
+  - MunichWays: „Dunkel“grün, sehr selten nutzen, Ausnahme Beispiel: ggf. fertiger Altstadt-Radlring, Theresienwiese
 
 > [Bewertungkriterien und Radnetz Definitionen](https://www.munichways.de/berwertungskriterien-radwege/)
 
