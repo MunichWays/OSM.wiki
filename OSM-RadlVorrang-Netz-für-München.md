@@ -108,7 +108,7 @@ Das wurde bisher in München vom Baureferat verwendet. Dabei wird nicht der tats
 
 
 # Ebene Radwege mit Key [smoothness](https://wiki.openstreetmap.org/wiki/Key:smoothness)
-Es ist sinnvoll und wichtig den Tag [class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle) durch andere Tags zu unterstützen. Neben der grundsätzlichen Kriterien für bisclye:yes ist der Attribut [smoothness](https://wiki.openstreetmap.org/wiki/Key:smoothness) sehr gut geeignet unsere Bewertungen nach Farben / Happy Bike Level / Stresslevel mit [class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle) durch die Angabe der Oberflächen (bei uns "Ebene Radwege") zu ergänzen.
+Es ist sinnvoll und wichtig den Tag [class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle) durch andere Tags zu unterstützen. Neben der grundsätzlichen Kriterien für bisclye:yes ist das Attribut [smoothness](https://wiki.openstreetmap.org/wiki/Key:smoothness) sehr gut geeignet unsere Bewertungen nach Farben / Happy Bike Level / Stresslevel mit [class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle) durch die Angabe der Oberflächen (bei uns "Ebene Radwege") zu ergänzen.
 
 > [Bewertungkriterien und Radnetz Definitionen](https://www.munichways.de/berwertungskriterien-radwege/)
 
