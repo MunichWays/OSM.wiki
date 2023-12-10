@@ -14,6 +14,8 @@ Damit kann der tatsächliche Ist-Stand nach den etablierten [Berwertungsstandard
 - **class:bicycle=-2**
   - OSM: Nur für kürzere Strecken nutzen oder um das Ziel zu erreichen.
   - MunichWays: schwarz = sehr stressig
+  - Beispiel viel Kfz und kein separater Radweg: highway=primary/secondary/tertiary and bicycle=yes or cycleway=shared_lane or cycleway=lane:advisory
+
 - **class:bicycle=-1**
   - OSM: Wenn möglich, lieber einen anderen Weg nehmen.
   - MunichWays: rot = stressig
