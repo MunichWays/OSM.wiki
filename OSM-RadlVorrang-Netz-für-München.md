@@ -8,34 +8,84 @@ Damit kann der tatsächliche Ist-Stand nach den etablierten [Berwertungsstandard
 
 [class:bicycle](https://wiki.openstreetmap.org/wiki/DE:Key:class:bicycle) Werte und Bedeutung:
 				
-- **class:bicycle=-3**
+### class:bicycle=-3
   - OSM: Unter allen Umständen vermeiden!
-  - MunichWays: sehr schwarz = nach StVo erlaubt aber unbedingt meiden. Ausnahme Beispiel: Mittlerer Ring auf der Tegernseer Landstaße an der Candidstraße. grau = Plan/Lücke: nicht nutzen in OSM, ggf. mit highway=construction, opening_date=2025-03-15
+  - MunichWays: sehr schwarz = nach StVo erlaubt aber unbedingt meiden.
+<img src="https://www.munichways.de/img/infra/Linie_schwarz.png"> 
 
-<a href="https://www.mapillary.com/app/?pKey=1240400459729319" target="_blank">
-<img src="https://www.munichways.de/img/infra/-3_Tegernseer Landstraße-West.png" height="200"></a>
+  - (MunichWays grau = Plan/Lücke: nicht nutzen in OSM, ggf. mit highway=construction, opening_date=2025-03-15)
 
-- **class:bicycle=-2**
+<p align="center"><a href="https://www.mapillary.com/app/?pKey=1240400459729319" target="_blank">
+<img src="https://www.munichways.de/img/infra/-3_Tegernseer Landstraße-West.png" height="200"></a><br>
+Ausnahme Beispiel: Mittlerer Ring auf der Tegernseer Landstaße an der Candidstraße.
+</p>
+
+### class:bicycle=-2
   - OSM: Nur für kürzere Strecken nutzen oder um das Ziel zu erreichen.
-  - MunichWays: schwarz = sehr stressig
-  - Beispiel viel Kfz und kein separater Radweg: highway=primary/secondary/tertiary and bicycle=yes or cycleway=shared_lane or cycleway=lane:advisory
+  - MunichWays: schwarz = sehr stressig, kein Radweg auf vielbefahrenen Straßen
+  <img src="https://www.munichways.de/img/infra/Linie_schwarz.png">
 
-<a href="https://www.mapillary.com/app/?pKey=2905483389767544" target="_blank">
-<img src="https://www.munichways.de/img/infra/-2_Ismaninger-Strasse.png" height="200"></a>
+<p align="center"><a href="https://www.mapillary.com/app/?pKey=2905483389767544" target="_blank">
+<img src="https://www.munichways.de/img/infra/-2_Ismaninger-Strasse.png" height="200"></a><br>
+Beispiel viel Kfz und kein separater Radweg: highway=primary/secondary/tertiary and bicycle=yes or cycleway=shared_lane or cycleway=lane:advisory
+</p>
 
-- **class:bicycle=-1**
+
+### class:bicycle=-1
   - OSM: Wenn möglich, lieber einen anderen Weg nehmen.
   - MunichWays: rot = stressig
+  <img src="https://www.munichways.de/img/infra/Linie_rot.png">
+
+<p align="center"><a href="https://www.mapillary.com/app/?pKey=934571467362747" target="_blank">
+<img src="https://www.munichways.de/img/infra/-1_Dachauer-Strasse.png" height="200"></a><br>
+Beispiel viel Kfz und schmaler Radweg: highway=primary/secondary/tertiary und bicycle=use_sidepath
+</p>
+
+<p align="center"><a href="https://www.mapillary.com/app/?pKey=247151520496724" target="_blank">
+<img src="https://www.munichways.de/img/infra/-1_Volkartstrasse.png" height="200"></a><br>
+Beispiel wenig Kfz und unebener Belag: highway=unclassified, residential, living_street, service und smoothness=intermediate/bad
+</p>
+
 - Vermeide "0" und nutze lieber "-1" oder "1". --> nicht nutzen
-- **class:bicycle=1**
+
+### class:bicycle=1
   - OSM: Dies ist ein bevorzugter Weg.
   - MunichWays: gelb = akzeptabel
-- **class:bicycle=2**
+  <img src="https://www.munichways.de/img/infra/Linie_gelb.png">
+
+<p align="center"><a href="https://www.mapillary.com/app/?pKey=294205318933408" target="_blank">
+<img src="https://www.munichways.de/img/infra/1_viel-Kfz_Melusinenstraße.png" height="200"></a><br>
+Beispiel viel Kfz und ebener Radweg hinter Bäumen: highway=primary/secondary/tertiary und bicycle=use_sidepath
+</p>
+
+<p align="center"><a href="https://www.mapillary.com/app/?pKey=948680839199969" target="_blank">
+<img src="https://www.munichways.de/img/infra/1_wenig-Kfz_Wilhelm-Wagenfels-Strasse.png" height="200"></a><br>
+Beispiel wenig Kfz und ebener Belag: highway=unclassified, residential, living_street, service und smoothness=excellent/good
+</p>
+
+### class:bicycle=2
   - OSM: Ziemlich schöner Weg zum Radfahren
   - MunichWays: grün = komfortabel
-- **class:bicycle=3**
+  <img src="https://www.munichways.de/img/infra/Linie_grün.png">
+
+<p align="center"><a href="https://www.mapillary.com/app/?pKey=839598194021669" target="_blank">
+<img src="https://www.munichways.de/img/infra/2_viel-Kfz_Altstadt-Radlring_Lenbachplatz.png" height="200"></a><br>
+Beispiel viel Kfz und Radweg ist geschützt, breit und eben: highway=primary/secondary/tertiary und bicycle=use_sidepath und width>2,20 m
+</p>
+
+<p align="center"><a href="https://www.mapillary.com/app/?pKey=2832299410418368" target="_blank">
+<img src="https://www.munichways.de/img/infra/2_kein-Kfz_Willi-Gebhardt-Ufer.png" height="200"></a><br>
+Beispiel kein Kfz und Radweg ist breit und eben: highway=path/track/cycleway und smoothness=excellent/good
+</p>
+
+### class:bicycle=3
   - OSM: Hervorragender Weg, für den es sich lohnt, Umwege zu nehmen!
   - MunichWays: „Dunkel“grün, sehr selten nutzen, Ausnahme Beispiel: ggf. fertiger Altstadt-Radlring, Theresienwiese
+
+<p align="center"><a href="https://www.mapillary.com/app/?pKey=1084418568633307" target="_blank">
+<img src="https://www.munichways.de/img/infra/3_kein-Kfz_Theresienwiese.png" height="200"></a><br>
+Beispiel kein Kfz und Radweg ist sehr breit und eben, schöne Aussicht: highway=path/track/cycleway und smoothness=excellent, width=30 m
+</p>
 
 > [Bewertungkriterien und Radnetz Definitionen](https://www.munichways.de/berwertungskriterien-radwege/)
 
