@@ -33,7 +33,7 @@ Beispiel viel Kfz und kein separater Radweg: highway=primary/secondary/tertiary 
 
 ### class:bicycle=-1
   - OSM: Wenn möglich, lieber einen anderen Weg nehmen.
-  - MunichWays: rot = stressig
+  - MunichWays: rot = stressig, Radweg ist sehr schmal, nicht komfortabel
   <img src="https://www.munichways.de/img/infra/Linie_rot.png">
 
 <p align="center"><a href="https://www.mapillary.com/app/?pKey=934571467362747" target="_blank">
@@ -50,7 +50,7 @@ Beispiel wenig Kfz und unebener Belag: highway=unclassified, residential, living
 
 ### class:bicycle=1
   - OSM: Dies ist ein bevorzugter Weg.
-  - MunichWays: gelb = akzeptabel
+  - MunichWays: gelb = akzeptabel, Radweg ist akzeptabel, verbesserungswürdig
   <img src="https://www.munichways.de/img/infra/Linie_gelb.png">
 
 <p align="center"><a href="https://www.mapillary.com/app/?pKey=294205318933408" target="_blank">
@@ -65,7 +65,7 @@ Beispiel wenig Kfz und ebener Belag: highway=unclassified, residential, living_s
 
 ### class:bicycle=2
   - OSM: Ziemlich schöner Weg zum Radfahren
-  - MunichWays: grün = komfortabel
+  - MunichWays: grün = komfortabel, Radweg ist breit, sicher, eben
   <img src="https://www.munichways.de/img/infra/Linie_grün.png">
 
 <p align="center"><a href="https://www.mapillary.com/app/?pKey=839598194021669" target="_blank">
