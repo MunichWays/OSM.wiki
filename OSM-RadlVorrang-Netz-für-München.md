@@ -11,10 +11,17 @@ Damit kann der tatsächliche Ist-Stand nach den etablierten [Berwertungsstandard
 - **class:bicycle=-3**
   - OSM: Unter allen Umständen vermeiden!
   - MunichWays: sehr schwarz = nach StVo erlaubt aber unbedingt meiden. Ausnahme Beispiel: Mittlerer Ring auf der Tegernseer Landstaße an der Candidstraße. grau = Plan/Lücke: nicht nutzen in OSM, ggf. mit highway=construction, opening_date=2025-03-15
+
+<a href="https://www.mapillary.com/app/?pKey=1240400459729319" target="_blank">
+<img src="https://www.munichways.de/img/infra/-3_Tegernseer Landstraße-West.png" height="200"></a>
+
 - **class:bicycle=-2**
   - OSM: Nur für kürzere Strecken nutzen oder um das Ziel zu erreichen.
   - MunichWays: schwarz = sehr stressig
   - Beispiel viel Kfz und kein separater Radweg: highway=primary/secondary/tertiary and bicycle=yes or cycleway=shared_lane or cycleway=lane:advisory
+
+<a href="https://www.mapillary.com/app/?pKey=2905483389767544" target="_blank">
+<img src="https://www.munichways.de/img/infra/-2_Ismaninger-Strasse.png" height="200"></a>
 
 - **class:bicycle=-1**
   - OSM: Wenn möglich, lieber einen anderen Weg nehmen.
