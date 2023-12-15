@@ -3,10 +3,10 @@
 - OSM Karte aktueller Abdeckungsgrad zu class:bicycle: https://t1p.de/OSM-class-bicycle (Stand Realtime aus OSM per Overpass Turbo)
 - [Testdokumentation Routenführung vorher/nacher](https://docs.google.com/document/d/1fwQXkzKgMcTqa7S14qh6_7GqVkc463riyDnxzr6dWTI/edit?usp=sharing)
 # OSM Editieren
-- {OSM Karte](https://openstreetmap.de/karte/) öffnen und Bearbeitungsmodus wählen
+- [OSM Karte](https://openstreetmap.de/karte/) öffnen und Bearbeitungsmodus wählen
 - nah ran zoomen auf die gewünschte Stelle in der Karte
-- Wege Abschnitte editieren, hier Tag "class:bicycle" sowie Key smoothness eingeben bzw. aktualisieren. Siehe [OSM-RadlVorrang-Netz-für-MüCnchen](https://github.com/MunichWays/OSM/wiki/OSM-RadlVorrang-Netz-f%C3%BCr-M%C3%BCnchen)
-- sowohl die MunichWays-Strecke als auch die bisher vorgeschlagenen Routen mit den Attributen class_bicyle und smoothness auf-/ bzw. abwerten
+- Wege Abschnitte editieren, hier Tag "class:bicycle" sowie Key smoothness eingeben bzw. aktualisieren. Bewertungsschema siehe [OSM-RadlVorrang-Netz-für-München](https://github.com/MunichWays/OSM/wiki/OSM-RadlVorrang-Netz-f%C3%BCr-M%C3%BCnchen)
+- alle MunichWays-Strecken mit den Attributen class_bicyle und smoothness auf-/ bzw. abwerten
 - weitere Tags siehe Excel-Übersicht [nützliche OSM-Tags_Fahrrad](https://docs.google.com/spreadsheets/d/151uN6YyhIsllj86WHtj9Z4nqbYISDtcZPmmjrtD0WQ8/edit?usp=sharing)
 - Änderungen hochladen, Änderungssatz-Kommentar kurz halten: "class:bicycle ...
 ## Mit JOSM lokal editieren
