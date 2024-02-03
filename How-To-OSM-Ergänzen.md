@@ -34,12 +34,14 @@ Das Programm JOSM bringt einige Annehmlichkeiten mit beim editieren von OSM Date
  
 # Ergebnis prüfen
 
-- OSM Karte aktueller Abdeckungsgrad zu class:bicycle: https://t1p.de/OSM-class-bicycle
-- Radnetzvergleich OSM/REM/MunichWays: https://t1p.de/Radnetzvergleich (Carto)
+### sofort
+- **Overpass Turbo** OSM Karte aktueller Abdeckungsgrad zu class:bicycle: https://t1p.de/OSM-class-bicycle
+### wöchentlich montags
+- **Carto** Radnetzvergleich OSM/REM/MunichWays: https://t1p.de/Radnetzvergleich
+- Carto Karte aktualisieren: [OSM-class:bicycle-dataset-aktualisieren](https://github.com/MunichWays/Carto/wiki/OSM-class:bicycle-dataset-aktualisieren)
+### bei Bedarf
+- **RadlNavi** OSM Daten aktualisieren: siehe https://github.com/MunichWays/radlnavi/wiki#osm-daten-aktualisieren
+### mindestens einen Tag warten
 - [Test Routenführung](https://docs.google.com/document/d/1fwQXkzKgMcTqa7S14qh6_7GqVkc463riyDnxzr6dWTI/edit?usp=sharing)
-- mindestens einen Tag warten
-- Ergebnis mit [Graphhopper](https://graphhopper.com/) kontrollieren
-
-Carto Karte aktualisieren: [OSM-class:bicycle-dataset-aktualisieren](https://github.com/MunichWays/Carto/wiki/OSM-class:bicycle-dataset-aktualisieren)
-
+- **[Graphhopper](https://graphhopper.com/)** Ergebnis kontrollieren
 
