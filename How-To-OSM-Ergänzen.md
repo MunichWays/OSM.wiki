@@ -1,4 +1,12 @@
-# Vorbereitung
+# Fehlende OSM Strecken finden
+
+## mit RadlNavi
+- gehe zu [RadlNavi ](https://www.radlnavi.de/)
+- gib eine beliebige Route ein
+- fehlgehende class:bicycle Strecken werden in grau angezeigt
+- ggf. später die OSM Daten in RadlNavi aktualisieren: siehe https://github.com/MunichWays/radlnavi/wiki#osm-daten-aktualisieren
+
+## per Karte Radnetzvergleich 
 - Radnetzvergleich OSM/REM/MunichWays: https://t1p.de/Radnetzvergleich (Carto). Wird immer montags aktualisiert.
 - OSM Karte aktueller Abdeckungsgrad zu class:bicycle: https://t1p.de/OSM-class-bicycle (Stand Realtime aus OSM per Overpass Turbo)
 - [Testdokumentation Routenführung vorher/nacher](https://docs.google.com/document/d/1fwQXkzKgMcTqa7S14qh6_7GqVkc463riyDnxzr6dWTI/edit?usp=sharing)
