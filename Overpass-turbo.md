@@ -55,15 +55,17 @@ out skel qt;
 ```
 
 ### Grenzen
-area admin_level ist leider nicht überall korrekt gepflegt, hier einige funktionierende Beispiele
-* [Bundesland – admin_level=4](https://wiki.openstreetmap.org/wiki/DE:Grenze#Regierungsbezirk_%E2%80%93_admin_level=4). Regierungsbezirk für große Bundesländer: admin_level=5 funktioniert nur für Bayern. siehe https://wiki.openstreetmap.org/wiki/DE:Grenze
+* [Bundesland – admin_level=4](https://wiki.openstreetmap.org/wiki/DE:Grenze#Regierungsbezirk_%E2%80%93_admin_level=4). Regierungsbezirk für große Bundesländer: admin_level=5. 
+  * siehe https://wiki.openstreetmap.org/wiki/DE:Grenze
+  * die korrekte Bezeichnung der Admin-Level findest du hier: https://download.geofabrik.de/europe/germany.html 
 
 Beispiele:
 * Deutschland: area[admin_level=2]["name"="Deutschland"]->.boundaryarea; https://overpass-turbo.eu/s/1J0s
-* Land Bayern: area[admin_level=4]["name"="Bayern"]->.boundaryarea; https://overpass-turbo.eu/s/1DfP
+* Bayern: area[admin_level=4]["name"="Bayern"]->.boundaryarea; https://overpass-turbo.eu/s/1DfP
   * Regierungsbezirke mit admin_level=5: Oberbayern, Niederbayern, Oberfranken, Mittelfranken, Unterfranken, Oberpfalz, Schwaben.
 * NRW: area[admin_level=4]["name"="Nordrhein-Westfalen"]->.boundaryarea; https://overpass-turbo.eu/s/1J0o
-  * Regierungsbezirke funktionieren nur in Bayern
+  * siehe https://download.geofabrik.de/europe/germany/nordrhein-westfalen.html
+  * Regierungsbezirk Köln: area[admin_level=5]["name"="Regierungsbezirk Köln"]->.boundaryarea; https://overpass-turbo.eu/s/1J0x
   * Aachen: area[admin_level=8]["name"="Aachen"]->.boundaryarea;
   * Köln (Stadt): area[admin_level=6]["name"="Köln"]->.boundaryarea;
 
