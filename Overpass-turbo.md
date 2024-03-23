@@ -57,6 +57,11 @@ out skel qt;
 Für Bayern: area[admin_level=4]["name"="Bayern"]->.boundaryarea;
 https://overpass-turbo.eu/s/1DfP
 
+### Grenzen
+* Bundesland – admin_level=4
+* Regierungsbezirk für gr0ße Bundesländer: admin_level=5
+* siehe https://wiki.openstreetmap.org/wiki/DE:Grenze
+
 Alt mit bbox für den aktuell ausgewählten Kartenausschnitt:
 ```python
 [out:json][timeout:25];
