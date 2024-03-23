@@ -55,9 +55,8 @@ out skel qt;
 ```
 
 ### Grenzen
-* Bundesland – admin_level=4
-* Regierungsbezirk für gr0ße Bundesländer: admin_level=5
-* siehe https://wiki.openstreetmap.org/wiki/DE:Grenze
+area admin_level ist leider nicht überall korrekt gepflegt, hier einige funktionierende Beispiele
+* [Bundesland – admin_level=4](https://wiki.openstreetmap.org/wiki/DE:Grenze#Regierungsbezirk_%E2%80%93_admin_level=4). Regierungsbezirk für große Bundesländer: admin_level=5 funktioniert nur für Bayern. siehe https://wiki.openstreetmap.org/wiki/DE:Grenze
 
 Beispiele:
 * Deutschland: area[admin_level=2]["name"="Deutschland"]->.boundaryarea; https://overpass-turbo.eu/s/1J0s
@@ -65,6 +64,32 @@ Beispiele:
   * Regierungsbezirke mit admin_level=5: Oberbayern, Niederbayern, Oberfranken, Mittelfranken, Unterfranken, Oberpfalz, Schwaben.
 * NRW: area[admin_level=4]["name"="Nordrhein-Westfalen"]->.boundaryarea; https://overpass-turbo.eu/s/1J0o
   * Regierungsbezirke funktionieren nur in Bayern
+  * Aachen: area[admin_level=8]["name"="Aachen"]->.boundaryarea;
+  * Köln (Stadt): area[admin_level=6]["name"="Köln"]->.boundaryarea;
+
+**2 Gebiete:**
+
+```python
+[out:json][timeout:25];
+(
+  area[admin_level=4]["name"="Bayern"]->.boundaryarea;
+    // query part for: “"class:bicycle"=*”
+  node(area.boundaryarea)["class:bicycle"];
+  way(area.boundaryarea)["class:bicycle"];
+  relation(area.boundaryarea)["class:bicycle"];
+  
+  // 2nd area:
+  area[admin_level=4]["name"="Nordrhein-Westfalen"]->.boundaryarea;
+  // query part for: “"class:bicycle"=*”
+  node(area.boundaryarea)["class:bicycle"];
+  way(area.boundaryarea)["class:bicycle"];
+  relation(area.boundaryarea)["class:bicycle"];
+);    
+// print results
+out body;
+>;
+out skel qt;
+```
 
 Alt mit bbox für den aktuell ausgewählten Kartenausschnitt:
 ```python
