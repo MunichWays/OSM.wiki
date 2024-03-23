@@ -36,14 +36,13 @@ out skel qt;
 
 ## class:bicycle - Abdeckungsgrad
 
-Für Bayern:
-https://overpass-turbo.eu/s/1DfP
+Gebiet admin_level=5 [Oberbayern](https://overpass-turbo.eu/s/1FVj)
 
 ```python
 [out:json][timeout:25];
 // gather results
 (
-  area[admin_level=4]["name"="Bayern"]->.boundaryarea;
+  area[admin_level=5]["name"="Oberbayern"]->.boundaryarea;
   // query part for: “"class:bicycle"=*”
   node(area.boundaryarea)["class:bicycle"];
   way(area.boundaryarea)["class:bicycle"];
@@ -55,6 +54,8 @@ out body;
 out skel qt;
 ```
 
+Für Bayern: area[admin_level=4]["name"="Bayern"]->.boundaryarea;
+https://overpass-turbo.eu/s/1DfP
 
 Alt mit bbox für den aktuell ausgewählten Kartenausschnitt:
 ```python
