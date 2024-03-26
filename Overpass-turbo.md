@@ -86,17 +86,25 @@ out body;
 out skel qt;
 ```
 
-  * Nachbarschaftstreffs / Gemeindezentren: https://overpass-turbo.eu/s/1J94
+  * Nachbarschaftstreffs / Gemeindezentren: https://overpass-turbo.eu/s/1J9Y
 
 ```python
 [out:json][timeout:25];
 (
   area["admin_level"="6"]["name"="München"]->.boundaryarea;
-    // alle Nachbarschaftstreffs
-    node(area.boundaryarea)["amenity" = "community_centre"];
-    way(area.boundaryarea)["amenity" = "community_centre"];
-);    
-// print results
+  // Alle Nachbarschaftstreffs als Nodes
+  node(area.boundaryarea)["amenity" = "community_centre"];
+  // Alle Nachbarschaftstreffs als Ways (Polygone)
+  way(area.boundaryarea)["amenity" = "community_centre"];
+  // Extrahiere die Eckpunkte der Ways als Punkte
+  foreach(
+    way._(area.boundaryarea)["amenity" = "community_centre"]->.way;
+    (
+      node(w.way);
+    );
+  );
+);
+// Print results
 out body;
 >;
 out skel qt;
