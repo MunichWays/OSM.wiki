@@ -66,15 +66,19 @@ Beispiele:
   * Regierungsbezirke mit admin_level=5: Oberbayern, Niederbayern, Oberfranken, Mittelfranken, Unterfranken, Oberpfalz, Schwaben.
   * München Stadt: area[admin_level=6]["name"="München"]->.boundaryarea;
 
-Alle Grenzen zu München:
+Alle Grenzen zu München: https://overpass-turbo.eu/s/1J8K
 
 ```python
 [out:json][timeout:25];
 (
-  area[admin_level=6]["name"="München"]->.boundaryarea;
-  node(area.boundaryarea)["boundary"];
-  way(area.boundaryarea)["boundary"];
-  relation(area.boundaryarea)["boundary"];
+  area["admin_level"="6"]["name"="München"]->.boundaryarea;
+  // 9=Bezirk, 10=Quartier, 11= Nachbarschaft
+    way(area.boundaryarea)["boundary"]["admin_level" = "11"];
+    way(area.boundaryarea)["boundary"]["admin_level" = "10"];
+    way(area.boundaryarea)["boundary"]["admin_level" = "9"];
+    relation(area.boundaryarea)["boundary"]["admin_level" = "11"];
+    relation(area.boundaryarea)["boundary"]["admin_level" = "10"];
+    relation(area.boundaryarea)["boundary"]["admin_level" = "9"];
 );    
 // print results
 out body;
