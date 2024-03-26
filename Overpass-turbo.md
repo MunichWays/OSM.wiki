@@ -86,7 +86,7 @@ out body;
 out skel qt;
 ```
 
-  * Nachbarschaftstreffs / Gemeindezentren
+  * Nachbarschaftstreffs / Gemeindezentren: https://overpass-turbo.eu/s/1J94
 
 ```python
 [out:json][timeout:25];
