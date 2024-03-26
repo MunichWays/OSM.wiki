@@ -86,6 +86,23 @@ out body;
 out skel qt;
 ```
 
+  * Nachbarschaftstreffs / Gemeindezentren
+
+```python
+[out:json][timeout:25];
+(
+  area["admin_level"="6"]["name"="München"]->.boundaryarea;
+    // alle Nachbarschaftstreffs
+    node(area.boundaryarea)["amenity" = "community_centre"];
+    way(area.boundaryarea)["amenity" = "community_centre"];
+    relation(area.boundaryarea)["amenity" = "community_centre"];
+);    
+// print results
+out body;
+>;
+out skel qt;
+```
+
 * NRW: area[admin_level=4]["name"="Nordrhein-Westfalen"]->.boundaryarea; https://overpass-turbo.eu/s/1J0o
   * siehe https://download.geofabrik.de/europe/germany/nordrhein-westfalen.html
   * Regierungsbezirk Köln: area[admin_level=5]["name"="Regierungsbezirk Köln"]->.boundaryarea; https://overpass-turbo.eu/s/1J0x
