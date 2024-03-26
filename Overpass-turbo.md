@@ -63,6 +63,24 @@ Beispiele:
 * Deutschland: area[admin_level=2]["name"="Deutschland"]->.boundaryarea; https://overpass-turbo.eu/s/1J0s
 * Bayern: area[admin_level=4]["name"="Bayern"]->.boundaryarea; https://overpass-turbo.eu/s/1DfP
   * Regierungsbezirke mit admin_level=5: Oberbayern, Niederbayern, Oberfranken, Mittelfranken, Unterfranken, Oberpfalz, Schwaben.
+  * München Stadt: area[admin_level=6]["name"="München"]->.boundaryarea;
+
+Alle Grenzen zu München:
+
+```python
+[out:json][timeout:25];
+(
+  area[admin_level=6]["name"="München"]->.boundaryarea;
+  node(area.boundaryarea)["boundary"];
+  way(area.boundaryarea)["boundary"];
+  relation(area.boundaryarea)["boundary"];
+);    
+// print results
+out body;
+>;
+out skel qt;
+```
+
 * NRW: area[admin_level=4]["name"="Nordrhein-Westfalen"]->.boundaryarea; https://overpass-turbo.eu/s/1J0o
   * siehe https://download.geofabrik.de/europe/germany/nordrhein-westfalen.html
   * Regierungsbezirk Köln: area[admin_level=5]["name"="Regierungsbezirk Köln"]->.boundaryarea; https://overpass-turbo.eu/s/1J0x
