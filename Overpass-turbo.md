@@ -95,7 +95,6 @@ out skel qt;
     // alle Nachbarschaftstreffs
     node(area.boundaryarea)["amenity" = "community_centre"];
     way(area.boundaryarea)["amenity" = "community_centre"];
-    relation(area.boundaryarea)["amenity" = "community_centre"];
 );    
 // print results
 out body;
