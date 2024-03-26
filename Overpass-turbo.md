@@ -57,7 +57,8 @@ out skel qt;
 ### Grenzen
 * [Bundesland – admin_level=4](https://wiki.openstreetmap.org/wiki/DE:Grenze#Regierungsbezirk_%E2%80%93_admin_level=4). Regierungsbezirk für große Bundesländer: admin_level=5. 
   * siehe https://wiki.openstreetmap.org/wiki/DE:Grenze
-  * die korrekte Bezeichnung der Admin-Level findest du hier: https://download.geofabrik.de/europe/germany.html 
+  * die korrekte Bezeichnung der Admin-Level bi Regierungsbezirksebene findest du hier: https://download.geofabrik.de/europe/germany.html 
+  * auch Bezirke und Quartiere können hier angezeigt werden: https://osm-boundaries.com/Map#google_vignette
 
 Beispiele:
 * Deutschland: area[admin_level=2]["name"="Deutschland"]->.boundaryarea; https://overpass-turbo.eu/s/1J0s
