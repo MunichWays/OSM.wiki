@@ -199,9 +199,11 @@ Link zur Abfrage Alle mit [gelb bewerteten Pflastersteinstraßen](https://overpa
 ------------------------
 ## RIM - Radweg in Mittellage
 Potentielle Stellen mit separatem Radstreifen rechts plus Rechtsabbiegespur.
-* https://overpass-turbo.eu/s/1KVl
+* https://overpass-turbo.eu/s/1KVn
 
 ```python
+// https://github.com/MunichWays/OSM/wiki/Overpass-turbo
+// RIM - Radweg in Mittellage
 [out:json][timeout:25];
 // gather results
 (
