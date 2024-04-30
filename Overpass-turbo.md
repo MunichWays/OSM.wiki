@@ -196,6 +196,27 @@ Link zur Abfrage Alle mit [gelb bewerteten Pflastersteinstraßen](https://overpa
 
 --------------------------
 ## Danach als geojson exportieren und in Carto hochladen
+------------------------
+## RIM - Radweg in Mittellage
+Potentielle Stellen mit separatem Radstreifen rechts plus Rechtsabbiegespur.
+
+```python
+[out:json][timeout:25];
+// gather results
+(
+  area["admin_level"="6"]["name"="München"]->.boundaryarea;
+  // separater Radstreifen rechts
+  way(area.boundaryarea)["cycleway:right:lane"]
+  // plus Rechtsabbiegespur
+  ["turn:lanes"~"right"];
+);    
+// print results
+out body;
+>;
+out skel qt;
+```
+
+https://overpass-turbo.eu/s/1KVa
 
 
 
