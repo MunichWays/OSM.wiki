@@ -54,13 +54,13 @@ out body;
 out skel qt;
 ```
 
-## Grenzen
+# Grenzen
 * [Bundesland – admin_level=4](https://wiki.openstreetmap.org/wiki/DE:Grenze#Regierungsbezirk_%E2%80%93_admin_level=4). Regierungsbezirk für große Bundesländer: admin_level=5. 
   * siehe https://wiki.openstreetmap.org/wiki/DE:Grenze
   * die korrekte Bezeichnung der Admin-Level bi Regierungsbezirksebene findest du hier: https://download.geofabrik.de/europe/germany.html 
   * auch Bezirke und Quartiere können hier angezeigt werden: https://osm-boundaries.com/Map#google_vignette
 
-Beispiele:
+## Beispiele:
 * Deutschland: area[admin_level=2]["name"="Deutschland"]->.boundaryarea; https://overpass-turbo.eu/s/1J0s
 * Bayern: area[admin_level=4]["name"="Bayern"]->.boundaryarea; https://overpass-turbo.eu/s/1DfP
   * Regierungsbezirke mit admin_level=5: Oberbayern, Niederbayern, Oberfranken, Mittelfranken, Unterfranken, Oberpfalz, Schwaben.
@@ -86,6 +86,7 @@ out body;
 out skel qt;
 ```
 
+## Nachbarschaftstreffs 
   * Nachbarschaftstreffs / Gemeindezentren: https://overpass-turbo.eu/s/1J9Z
 
 ```python
@@ -108,13 +109,14 @@ out body;
 out skel qt;
 ```
 
+## NRW
 * NRW: area[admin_level=4]["name"="Nordrhein-Westfalen"]->.boundaryarea; https://overpass-turbo.eu/s/1J0o
   * siehe https://download.geofabrik.de/europe/germany/nordrhein-westfalen.html
   * Regierungsbezirk Köln: area[admin_level=5]["name"="Regierungsbezirk Köln"]->.boundaryarea; https://overpass-turbo.eu/s/1J0x
   * Aachen: area[admin_level=8]["name"="Aachen"]->.boundaryarea;
   * Köln (Stadt): area[admin_level=6]["name"="Köln"]->.boundaryarea;
 
-**2 Gebiete:**
+## Zwei Gebiete kombinmiert
 
 ```python
 [out:json][timeout:25];
@@ -158,7 +160,7 @@ out skel qt;
 
 siehe ausführliche Anleitung zu Carto: https://github.com/MunichWays/Carto/wiki/OSM-class:bicycle-dataset-aktualisieren
 
-## Example Geri/Thomas 2020
+# Example Geri/Thomas 2020
 
 Mit http://overpass-turbo.eu/ die beschilderten Radrouten aus OSM exportieren
 
