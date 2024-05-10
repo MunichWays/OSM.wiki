@@ -86,6 +86,8 @@ out body;
 out skel qt;
 ```
 
+[Doku und Links zu Verwaltungsgrenzen in München](https://docs.google.com/document/d/1oli7etltZpbFVV1QjseTjUqop5X140ibraJs9E1ON6w/edit?usp=sharing)
+
 ## Nachbarschaftstreffs 
   * Nachbarschaftstreffs / Gemeindezentren: https://overpass-turbo.eu/s/1J9Z
 
