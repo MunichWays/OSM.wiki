@@ -68,7 +68,7 @@ out skel qt;
 
 Alle Grenzen zu München: https://overpass-turbo.eu/s/1J8K
 
-Nachbarschaftsviertel siehe ...
+Nachbarschaftsviertel siehe [OSM-Nachbarschaftsviertel](https://github.com/MunichWays/OSM/wiki/OSM-Nachbarschaftsviertel)
 
 ## NRW
 * NRW: area[admin_level=4]["name"="Nordrhein-Westfalen"]->.boundaryarea; https://overpass-turbo.eu/s/1J0o
