@@ -1,5 +1,5 @@
 ## OSM Grenzen einpflegen
-- JSOM installieren (empfohlen), siehe ...
+- JSOM installieren (empfohlen), siehe https://github.com/MunichWays/OSM/wiki/JOSM
 - Geoportal als Vorlage der Grenze nehmen und soweit es sinnvoll ist beibehalten
 - Relation anlegen, Beispiel Grenze 11 Am Hirschgarten
 - bestehende Grenzen aus admin_level 9 und 10 verwenden. ggf. die Linienen passen teilen.
