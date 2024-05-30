@@ -1,6 +1,7 @@
 ## OSM Grenzen einpflegen
 - JSOM installieren (empfohlen), siehe https://github.com/MunichWays/OSM/wiki/JOSM
-- Geoportal als Vorlage der Grenze nehmen und soweit es sinnvoll ist beibehalten
+- Geoportal als Vorlage der Grenze nehmen und soweit es sinnvoll ist beibehalten: Geoportal München: Themen > Fachdaten > Verwaltungsgrenzen
+Viertel und Nachbarschaftsviertel nur mit Nummern ohne Namen. [Link zur Karte](https://geoportal.muenchen.de/portal/opendata/?Map/layerIds=gsm:g_stadtkarte_gesamt,gsm_wfs:vablock_bezirksteil_opendata,gsm_wfs:vablock_viertel_opendata,gsm_wfs:vablock_stadtbezirke_opendata&visibility=true,true,true,true&transparency=0,0,0,0&Map/center=[689482.3203529125,5335625.935087798]&Map/zoomLevel=5&uiStyle=simple)
 - Relation anlegen, Beispiel Grenze 11 Am Hirschgarten
 - bestehende Grenzen aus admin_level 9 und 10 verwenden. ggf. die Linienen passen teilen.
   - die neue Relation dieser bestehen Linie zuweisen
