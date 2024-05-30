@@ -7,6 +7,12 @@ Viertel und Nachbarschaftsviertel nur mit Nummern ohne Namen. [Link zur Karte](h
   - boundary=admistrative
   - admin_level=11
   - name=Am Hirscharten
+  - source=Open Data LH München 2017
+  - optional:
+  - wikipedia=de:Am Hirschgarten
+  - wesite=https://www.nt-hirschgarten.de/
+  - image=https://de.wikipedia.org/wiki/Datei:2024-05-13_Am_Hirschgarten.jpg
+  - wikimedia_commons=Category:Am Hirschgarten
 - bestehende Grenzen aus admin_level 9 und 10 verwenden. ggf. die Linien passend teilen.
   - die neue Relation dieser bestehen Linie zuweisen
   - Rolle=outer (nicht vergessen, sonst wird ein Fehler angezeigt)
