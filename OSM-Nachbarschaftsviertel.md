@@ -1,3 +1,18 @@
+## OSM Grenzen einpflegen
+- JSOM installieren (empfohlen), siehe ...
+- Geoportal als Vorlage der Grenze nehmen und soweit es sinnvoll ist beibehalten
+- Relation anlegen, Beispiel Grenze 11 Am Hirschgarten
+- bestehende Grenzen aus admin_level 9 und 10 verwenden. ggf. die Linienen passen teilen.
+  - die neue Relation dieser bestehen Linie zuweisen
+- fehlende Linien ergänzen, siehe Beispiel Grenze 11 Am Hirschgarten
+  - Tags: ohne Name weil eine Grenze später ja immer mindestens 2 Nachbarschaftsvierel abgrenzt.
+  - boundary=adminitrative
+  - admin_level=11
+  - ...
+  - die neue Relation dieser neuen Linie zuweisen
+
+## Overpass turbo abragen
+
 Alle Grenzen zu München: https://overpass-turbo.eu/s/1J8K
 
 ```python
