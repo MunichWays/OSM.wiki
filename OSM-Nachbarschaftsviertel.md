@@ -20,8 +20,8 @@ Viertel und Nachbarschaftsviertel nur mit Nummern ohne Namen. [Link zur Karte](h
   - Tags: ohne Name weil eine Grenze später ja immer mindestens 2 Nachbarschaftsvierel abgrenzt.
   - boundary=adminitrative
   - admin_level=11
-  - ...
-  - die neue Relation dieser neuen Linie zuweisen
+  - source=Open Data LH München 2017
+  - die neue Relation dieser neuen Linie zuweisen: Linien markieren, untern Releation auswählen und auf Pelation bearbeiten klicken, die Linie sollte rechts auftauchen > nach links übernehmen, Rolle=outer nicht vergessen
 
 ## Overpass turbo abragen
 
