@@ -48,6 +48,17 @@ out skel qt;
 [Doku und Links zu Verwaltungsgrenzen in München](https://docs.google.com/document/d/1oli7etltZpbFVV1QjseTjUqop5X140ibraJs9E1ON6w/edit?usp=sharing)
 
 ## Nachbarschaftstreffs 
+
+### OSM Nachbarschaftstreffs einpflegen
+- Punkt zeichen
+- amenity=community_centre
+- name
+- website
+- opening_hours
+- operator
+- ...
+
+### Overpass Abfrage Nachbarschaftstreffs 
   * Nachbarschaftstreffs / Gemeindezentren: https://overpass-turbo.eu/s/1J9Z
 
 ```python
