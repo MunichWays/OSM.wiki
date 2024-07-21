@@ -93,3 +93,8 @@ out body;
 >;
 out skel qt;
 ```
+
+
+- Exportieren als Geojson, Name “Nachbarschaftstreffs-Muenchen.geojson”
+- Importieren in [Carto](https://github.com/MunichWays/Carto/wiki/Datasets-Update-Anleitung)
+- Ergebnis: https://www.munichways.de/karte-nachbarschaftsviertel/
