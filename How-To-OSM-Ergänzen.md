@@ -7,7 +7,8 @@
 - ggf. später die OSM Daten in RadlNavi aktualisieren: siehe https://github.com/MunichWays/radlnavi/wiki#osm-daten-aktualisieren
 
 ## per Karte Radnetzvergleich 
-- Radnetzvergleich OSM/REM/MunichWays: https://t1p.de/Radnetzvergleich (Carto). Wird immer montags aktualisiert.
+- Karte (Carto) OSM/MunichWays Masterliste: OSM Lücken, Fehler, Mapping OSM/Masterliste: https://t1p.de/OSM-Carto-Abgleich . Wird immer montags aktualisiert.
+- (Carto Alt: Radnetzvergleich OSM/REM/MunichWays: https://t1p.de/Radnetzvergleich )
 - OSM Karte aktueller Abdeckungsgrad zu class:bicycle: https://t1p.de/OSM-class-bicycle (Stand Realtime aus OSM per Overpass Turbo)
 - [Testdokumentation Routenführung vorher/nacher](https://docs.google.com/document/d/1fwQXkzKgMcTqa7S14qh6_7GqVkc463riyDnxzr6dWTI/edit?usp=sharing)
 # OSM Editieren
@@ -25,11 +26,10 @@
 ### sofort
 - **Overpass Turbo** OSM Karte aktueller Abdeckungsgrad zu class:bicycle: https://t1p.de/OSM-class-bicycle
 ### wöchentlich montags
-- **Carto** Radnetzvergleich OSM/REM/MunichWays: https://t1p.de/Radnetzvergleich
+- Karte (Carto) OSM/MunichWays Masterliste: OSM Lücken, Fehler, Mapping OSM/Masterliste: https://t1p.de/OSM-Carto-Abgleich
 - Carto Karte aktualisieren: [OSM-class:bicycle-dataset-aktualisieren](https://github.com/MunichWays/Carto/wiki/OSM-class:bicycle-dataset-aktualisieren)
 ### bei Bedarf
 - **RadlNavi** OSM Daten aktualisieren: siehe https://github.com/MunichWays/radlnavi/wiki#osm-daten-aktualisieren
-### mindestens einen Tag warten
-- [Test Routenführung](https://docs.google.com/document/d/1fwQXkzKgMcTqa7S14qh6_7GqVkc463riyDnxzr6dWTI/edit?usp=sharing)
-- **[Graphhopper](https://graphhopper.com/)** Ergebnis kontrollieren
+- [Erste Tests 2023 Routenführung](https://docs.google.com/document/d/1fwQXkzKgMcTqa7S14qh6_7GqVkc463riyDnxzr6dWTI/edit?usp=sharing)
+- **[Graphhopper](https://graphhopper.com/)** Ergebnis kontrollieren, mindestens einen Tag warten
 
