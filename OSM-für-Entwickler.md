@@ -1,5 +1,9 @@
 # OSM für Entwickler
 
+Die Idee ist, eine eigene fahrradfreundliche Kartendarstellung für die MunichWays App zu erstellen.
+
+Im folgenden werden Hintergrundinformationen gesammelt, die für dieses Vorhaben von interesse sind.
+
 ## Kartendarstellung
 
 - [Leaflet](https://leafletjs.com/) Leaflet ist eine der führenden Open-Source JavaScript Bibliothek für interaktive Karten. 
