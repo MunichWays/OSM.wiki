@@ -19,6 +19,10 @@ Es gibt zwei verschiedene Arten von Kacheln:
 
 [OpenMapTiles](https://openmaptiles.org/) OpenMapTiles ist ein Open-Source-Projekt, das darauf abzielt, Weltkarten aus offenen Daten zu erstellen, die auf OpenStreetMap basieren. Es besteht aus einer Reihe von Werkzeugen, mit denen jeder seine eigenen Vektorkartenkacheln (Tiles) aus OpenStreetMap-Daten für das Hosting, das Self-Hosting oder die Offline-Nutzung erstellen kann.
 
+### MBtiles
+
+MBTiles ist ein Dateiformat zum Speichern von Kartenkacheln in einer einzigen Datei. Technisch gesehen handelt es sich um eine SQLite-Datenbank.
+
 ## Kartenstil
 
 Der große Vorteil von Vektor-Kacheln ist die Trennung von Daten und Stilen. Daher ist es möglich, dieselben Daten mit mehreren Stilen zu verwenden, die on-the-fly angepasst werden können.
