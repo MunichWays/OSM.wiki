@@ -6,15 +6,22 @@ Im folgenden werden Hintergrundinformationen gesammelt, die für dieses Vorhaben
 
 ## Kartendarstellung
 
-- [Leaflet](https://leafletjs.com/) Leaflet ist eine der führenden Open-Source JavaScript Bibliothek für interaktive Karten. 
+- [Leaflet](https://leafletjs.com/) Leaflet ist eine der führenden Open-Source JavaScript Bibliothek für interaktive Karten.
+- [MapLibre](https://maplibre.org/) MapLibre ist eine Open-Source TypeScript-Bibliothek zur Veröffentlichung von Karten auf einer Website.
 
 ## Kartenkacheln (map tiles)
 
-- [OpenMapTiles](https://openmaptiles.org/) OpenMapTiles ist ein Open-Source-Projekt, das darauf abzielt, Weltkarten aus offenen Daten zu erstellen, die auf OpenStreetMap basieren. Es besteht aus einer Reihe von Werkzeugen, mit denen jeder seine eigenen Vektorkartenkacheln (Tiles) aus OpenStreetMap-Daten für das Hosting, das Self-Hosting oder die Offline-Nutzung erstellen kann.
+Webkarten funktionieren, indem Kartenkacheln von einem Kachel Server geladen werden. Unter Kartenrendering versteht man den Prozess, bei dem aus Georaum-Rohdaten eine visuelle Karte erstellt wird.
+
+Es gibt zwei verschiedene Arten von Kacheln:
+  * Raster-Kacheln sind einfach Bilddateien, die bereits gerendert wurden.
+  * Vektor-Kacheln hingegen enthalten geografische Daten, die noch gerendert werden müssen.
+
+[OpenMapTiles](https://openmaptiles.org/) OpenMapTiles ist ein Open-Source-Projekt, das darauf abzielt, Weltkarten aus offenen Daten zu erstellen, die auf OpenStreetMap basieren. Es besteht aus einer Reihe von Werkzeugen, mit denen jeder seine eigenen Vektorkartenkacheln (Tiles) aus OpenStreetMap-Daten für das Hosting, das Self-Hosting oder die Offline-Nutzung erstellen kann.
 
 ## Kartenstil
 
-- [Mapbox Style Specification](https://docs.mapbox.com/style-spec/guides/) Die Mapbox Style Specification besteht aus einem Dokument (JSON Datei), das das visuelle Erscheinungsbild einer Karte definiert: 
+* [Mapbox Style Specification](https://docs.mapbox.com/style-spec/guides/) Die Mapbox Style Specification besteht aus einem Dokument (JSON Datei), das das visuelle Erscheinungsbild einer Karte definiert: 
   * welche Daten gezeichnet werden sollen,
   * in welcher Reihenfolge sie gezeichnet werden sollen und 
   * wie die Daten beim Zeichnen gestaltet werden sollen.
@@ -23,6 +30,6 @@ Weitere informationen zu der Spezifikation findest Du [hier](https://github.com/
 - [Maputnik](https://maputnik.github.io/) Maputnik ist ein quelloffener visueller Editor für die MapLibre Style Specification.
 
 
-## Karten Server
+## Kachel Server
 
 - [TileServer PHP](https://github.com/maptiler/tileserver-php) TileServer PHP ist ein freies und quelloffenes Projekt, das den OGC WMTS-Standard für vorgerenderte Kartenkacheln (MBTiles-Datei) implementiert.
