@@ -13,6 +13,8 @@ Im folgenden werden Hintergrundinformationen gesammelt, die für dieses Vorhaben
 
 Webkarten funktionieren, indem Kartenkacheln von einem Kachel Server geladen werden. Unter Kartenrendering versteht man den Prozess, bei dem aus Georaum-Rohdaten eine visuelle Karte erstellt wird.
 
+![maptile](https://github.com/user-attachments/assets/9bf0c91e-7fc1-48b3-b924-52e4b35d5e1a)
+
 Es gibt zwei verschiedene Arten von Kacheln:
   * Raster-Kacheln sind einfach Bilddateien, die bereits gerendert wurden.
   * Vektor-Kacheln hingegen enthalten geografische Daten, die noch gerendert werden müssen.
