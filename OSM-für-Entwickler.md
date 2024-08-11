@@ -41,7 +41,7 @@ Weitere informationen zu der Spezifikation findest Du [hier](https://github.com/
 
 - [Maputnik](https://maputnik.github.io/) Maputnik ist ein quelloffener visueller Editor für die MapLibre Style Specification.
 
-
 ## Kachel Server
+- [OpenMapTiles Server](https://openmaptiles.org/) Für Vektor- und Raster-Kacheln, WM(T)S, eigene Styles, node.js
 
-- [TileServer PHP](https://github.com/maptiler/tileserver-php) TileServer PHP ist ein freies und quelloffenes Projekt, das den OGC WMTS-Standard für vorgerenderte Kartenkacheln (MBTiles-Datei) implementiert.
+- [TileServer PHP](https://github.com/maptiler/tileserver-php) TileServer PHP ist ein freies und quelloffenes Projekt, das den OGC WMTS-Standard für vorgerenderte Kartenkacheln (MBTiles-Datei) implementiert. Nur Vektor-Kacheln möglich.
