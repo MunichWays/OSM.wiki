@@ -18,7 +18,7 @@ Im folgenden werden Hintergrundinformationen gesammelt, die für dieses Vorhaben
   * welche Daten gezeichnet werden sollen,
   * in welcher Reihenfolge sie gezeichnet werden sollen und 
   * wie die Daten beim Zeichnen gestaltet werden sollen.
-Weitere informationen zu der Spezifikation findest Du [hier](Mapbox Style Specification).
+Weitere informationen zu der Spezifikation findest Du [hier](https://github.com/MunichWays/OSM/wiki/Mapbox_Style_Specification).
 
 - [Maputnik](https://maputnik.github.io/) Maputnik ist ein quelloffener visueller Editor für die MapLibre Style Specification.
 
