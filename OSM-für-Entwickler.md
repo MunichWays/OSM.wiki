@@ -10,6 +10,12 @@ Im folgenden werden Hintergrundinformationen gesammelt, die für dieses Vorhaben
 - [OpenLayers](https://openlayers.org/) OpenLayers macht es einfach, eine dynamische Karte in jede Webseite einzubauen. Es kann Kartenkacheln, Vektordaten und Marker anzeigen, die aus beliebigen Quellen geladen werden.
 - [MapLibre](https://maplibre.org/) MapLibre ist eine Open-Source TypeScript-Bibliothek zur Veröffentlichung von Karten auf einer Website.
 
+### API / SDK
+
+- [MapLibre Native](https://github.com/maplibre/maplibre-native) MapLibre Native ist eine freie und Open-Source Bibliothek zum Veröffentlichen von Karten in eigenen Apps auf verschiedenen Plattformen.
+- [Mapbox GL for iOS / Android](https://docs.mapbox.com/mapbox-gl-js/api/) Ist bis zur Version 2.0 Open-Source
+- [Carto SDK](https://github.com/CartoDB/mobile-sdk) CARTO Mobile SDK ist ein offenes, Multi-Platform Framework zum Visualisieren von Karten auf mobilen Endgeräten wie Smartphones oder Tablets.
+
 ## Kartenkacheln (map tiles)
 
 Webkarten funktionieren, indem Kartenkacheln von einem Kachel Server geladen werden. Unter Kartenrendering versteht man den Prozess, bei dem aus Georaum-Rohdaten eine visuelle Karte erstellt wird.
