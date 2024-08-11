@@ -7,6 +7,7 @@ Im folgenden werden Hintergrundinformationen gesammelt, die für dieses Vorhaben
 ## Kartendarstellung
 
 - [Leaflet](https://leafletjs.com/) Leaflet ist eine der führenden Open-Source JavaScript Bibliothek für interaktive Karten.
+- [OpenLayers](https://openlayers.org/) OpenLayers macht es einfach, eine dynamische Karte in jede Webseite einzubauen. Es kann Kartenkacheln, Vektordaten und Marker anzeigen, die aus beliebigen Quellen geladen werden.
 - [MapLibre](https://maplibre.org/) MapLibre ist eine Open-Source TypeScript-Bibliothek zur Veröffentlichung von Karten auf einer Website.
 
 ## Kartenkacheln (map tiles)
