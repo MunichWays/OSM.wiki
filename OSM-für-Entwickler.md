@@ -21,6 +21,8 @@ Es gibt zwei verschiedene Arten von Kacheln:
 
 ## Kartenstil
 
+Der große Vorteil von Vektor-Kacheln ist die Trennung von Daten und Stilen. Daher ist es möglich, dieselben Daten mit mehreren Stilen zu verwenden, die on-the-fly angepasst werden können.
+
 * [Mapbox Style Specification](https://docs.mapbox.com/style-spec/guides/) Die Mapbox Style Specification besteht aus einem Dokument (JSON Datei), das das visuelle Erscheinungsbild einer Karte definiert: 
   * welche Daten gezeichnet werden sollen,
   * in welcher Reihenfolge sie gezeichnet werden sollen und 
