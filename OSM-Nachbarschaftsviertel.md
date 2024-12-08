@@ -4,13 +4,13 @@
 Viertel und Nachbarschaftsviertel nur mit Nummern ohne Namen. [Link zur Karte](https://geoportal.muenchen.de/portal/opendata/?Map/layerIds=gsm:g_stadtkarte_gesamt,gsm_wfs:vablock_bezirksteil_opendata,gsm_wfs:vablock_viertel_opendata,gsm_wfs:vablock_stadtbezirke_opendata&visibility=true,true,true,true&transparency=0,0,0,0&Map/center=[689482.3203529125,5335625.935087798]&Map/zoomLevel=5&uiStyle=simple)
 - Relation anlegen, Beispiel Grenze 11 Am Hirschgarten
   - Type=boundary
-  - boundary=admistrative
+  - boundary=administrative
   - admin_level=11
   - name=Am Hirscharten
-  - source=Open Data LH München 2017
+  - source=Open Data LH München 2017 oder Geoportal München
   - optional:
   - wikipedia=de:Am Hirschgarten
-  - wesite=https://www.nt-hirschgarten.de/
+  - website=https://www.nt-hirschgarten.de/
   - image=https://de.wikipedia.org/wiki/Datei:2024-05-13_Am_Hirschgarten.jpg
   - wikimedia_commons=Category:Am Hirschgarten
 - bestehende Grenzen aus admin_level 9 und 10 verwenden. ggf. die Linien passend teilen.
@@ -18,10 +18,10 @@ Viertel und Nachbarschaftsviertel nur mit Nummern ohne Namen. [Link zur Karte](h
   - Rolle=outer (nicht vergessen, sonst wird ein Fehler angezeigt)
 - fehlende Linien ergänzen, siehe Beispiel Grenze 11 Am Hirschgarten
   - Tags: ohne Name weil eine Grenze später ja immer mindestens 2 Nachbarschaftsvierel abgrenzt.
-  - boundary=adminitrative
+  - boundary=administrative
   - admin_level=11
-  - source=Open Data LH München 2017
-  - die neue Relation dieser neuen Linie zuweisen: Linien markieren, untern Releation auswählen und auf Pelation bearbeiten klicken, die Linie sollte rechts auftauchen > nach links übernehmen, Rolle=outer nicht vergessen
+  - source=Open Data LH München 2017 oder Geoportal München
+  - die neue Relation dieser neuen Linie zuweisen: Linien markieren, unten Relation auswählen und auf Relation bearbeiten klicken, die Linie sollte rechts auftauchen > nach links übernehmen, Rolle=outer nicht vergessen
 
 ## Overpass turbo abragen
 
