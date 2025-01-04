@@ -24,28 +24,22 @@ Eine Karte der Nachbarschaftsviertel in München ist unter folgendem Link verfü
 Der Begriff “Viertel” wird uneinheitlich auf allen drei Ebenen verwendet.
 
 # Kriterien für die Einteilung in Nachbarschaftsviertel
-* Überschaubare Größe, Orientierung an Bewohnerzahl von ​**ca. 5.000 bis 10.000 Einwohner**n. Begründete Ausnahmen sind möglich
-* hohe **Identifikation** der Menschen mit „ihrem“ Viertel
-* Welche **Barrieren** gibt es, wie vielbefahrene Autostraßen, unbewohnte Flächen, Bahnlinien, etc.?
-* Welche **Plätze** prägen das Nachbarschaftsviertel/Quartier?
-* Bisherige Identifikation wird genutzt. Welche **Viertelnamen** gibt es bereits: [Liste der Stadtteile Münchens – Wikipedia](https://de.wikipedia.org/wiki/Liste_der_Stadtteile_M%C3%BCnchens#Liste_der_Stadtteile)
+* **Größe**: Überschaubare Flächen, ca. 5.000–10.000 Einwohner (Ausnahmen möglich).
+* **Identifikation**: Hohe Identifikation der Bewohner*innen mit ihrem Viertel.
+* **Barrieren**: Berücksichtigung von Barrieren wie stark befahrene Straßen, Bahnlinien oder unbewohnte Flächen.
+* **Prägende Plätze**: Wichtige Treffpunkte oder charakteristische Orte im Viertel.
+* **Bestehende Namen**: Orientierung an bereits etablierten Viertelnamen ([Liste der Stadtteile Münchens](https://de.wikipedia.org/wiki/Liste_der_Stadtteile_M%C3%BCnchens)).
 
 # Quellen
 ## Wikipedia
-* [wikipedia.org Liste_der_Stadtteile_Münchens](https://de.wikipedia.org/wiki/Liste_der_Stadtteile_M%C3%BCnchens) 
-  * Maßgebliche Liste mit Links zu vielen Nachbarschaftsviertel/Quartieren
-  * zusätzlich gibt es auch noch das München Wiki https://www.muenchenwiki.de/wiki/Stadtteil
+* [Liste der Stadtteile Münchens](https://de.wikipedia.org/wiki/Liste_der_Stadtteile_M%C3%BCnchens): Umfassende Informationen zu Stadtteilen und Nachbarschaftsvierteln/Quartieren.
+* München Wiki: Weitere Details zu Stadtteilen ([Muenchen Wiki](https://www.muenchenwiki.de/wiki/Stadtteil)).
 
 ## Landeshauptstadt München
-* **Mobilitätsstrategie 2035** - Nachbarschaftsviertel in München: https://risi.muenchen.de/risi/dokument/v/8531796 
-* **Geoportal München**: [Link zur Karte](https://geoportal.muenchen.de/portal/master/?Map/layerIds=851e75b3-b26e-4e19-b3fe-682abb034756,gsm:stadtbezirk,gsm:vablock_bezirksteil,gsm:vablock_viertel_muc&visibility=true,true,true,true&transparency=0,0,0,0&Map/center=[691603,5334760]&Map/zoomLevel=5)
+* **Mobilitätsstrategie 2035**: Informationen zu Nachbarschaftsvierteln ([Strategiedokument im RIS](https://risi.muenchen.de/risi/dokument/v/8531796)).
+* **Geoportal München**: Offizielle Karte mit allen administrativen Ebenen. [Link zur Karte](https://geoportal.muenchen.de/portal/master/?Map/layerIds=851e75b3-b26e-4e19-b3fe-682abb034756,gsm:stadtbezirk,gsm:vablock_bezirksteil,gsm:vablock_viertel_muc&visibility=true,true,true,true&transparency=0,0,0,0&Map/center=[691603,5334760]&Map/zoomLevel=5)
   * Themen > Fachdaten > Planen… > Stadtbezirke/Stadtviertel/Bezirksteile
   * Erstellung: 02.05.2018, 05.2024: Bezirksteile und Nachbarschaftsviertel nur mit Nummern ohne Namen.
-  * “Stadtbezirke München” = 25 Bezirke, entspricht OSM admin_Level 9
-  * “Bezirksteile” entspricht OSM admin_Level 10
-  * “Stadtviertel München” = Nachbarschaftsviertel, admin_Level 11
-
-_07.07.2024: Anfrage nach den Namen der Stadtviertel “Ihre Anfrage wurde erfolgreich versendet. Ihre Ticketnummer lautet: 0707-2582-9457” (keine Antwort)_
 
 ### Andere Seiten der Stadt
 * Muenche.de Stadtteile
@@ -57,12 +51,11 @@ Alte PDF Karte mit allen möglichen Ortsbezeichnungen für mögliche Namen der N
  https://rethink-muenchen.de/quartiere-muenchen/ 
 7 Quartiere: Österreicherviertel, St.-Michael-Straße, Krüner Platz, Harthof, Zirler Platz, Parkstrasse, Feldberg-Park
 Referat für Klima- und Umweltschutz, Christine Kugler: https://rethink-muenchen.de/impressum/ 
-## Andere Quellen
-* Nachbarschaftstreffs: https://nachbarschaftstreff-muenchen.de/ 
-Projekt F Ö V (Fortbildungen – Öffentlichkeitsarbeit – Veranstaltungen) gefördert vom Sozialreferat 
-* Münchener Statbezieksteile
-https://stadtgeschichte-muenchen.de/stadtteil/ 
-OSM basiert admin_level 10 
-* Stadtbezirke und Stadtbezirksteile
- https://www.citypopulation.de/de/germany/munchen/admin/ 
-Einwohnerzahlen  plus Karte mit den genauen Grenzen aus OSM, Bezirke und Bezirksteile admin_level 9 und 10
+
+## Weitere Quellen
+* Nachbarschaftstreffs: [Projektseite](https://nachbarschaftstreff-muenchen.de/) des Sozialreferats.
+* Stadtgeschichte München: [OSM-basierte Karten - admin_level 10](https://stadtgeschichte-muenchen.de/stadtteil/) mit admin_level 9 und 10.
+* CityPopulation: Einwohnerzahlen und Karten (admin_level 9 und 10) ([CityPopulation.de](https://www.citypopulation.de/de/germany/munchen/admin/)).
+
+# Abschluss
+Diese Übersicht soll euch dabei helfen, die Strukturen und administrativen Grenzen Münchens besser zu verstehen und effektiv in OSM-Projekten anzuwenden. Bei Fragen oder Ergänzungen wendet euch gerne an das Team!
