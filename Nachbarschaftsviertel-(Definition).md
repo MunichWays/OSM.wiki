@@ -20,6 +20,14 @@ auch “Quartiere”
   * Namen ohne Grenzen bei Wikimedia: [wikimedia.org Karte_der_Ortsbezeichnungen_in_München.png](https://upload.wikimedia.org/wikipedia/commons/8/8f/Karte_der_Ortsbezeichnungen_in_M%C3%BCnchen.png) 
 
 Der Begriff “Viertel” wird uneinheitlich auf allen drei Ebenen verwendet.
+
+## Kriterien für die Einteilung in Nachbarschaftsviertel
+* Überschaubare Größe, Orientierung an Bewohnerzahl von ​**ca. 5.000 bis 10.000 Einwohner**n. Begründete Ausnahmen sind möglich
+* hohe **Identifikation** der Menschen mit „ihrem“ Viertel
+* Welche **Barrieren** gibt es, wie vielbefahrene Autostraßen, unbewohnte Flächen, Bahnlinien, etc.?
+* Welche **Plätze** prägen das Nachbarschaftsviertel/Quartier?
+* Bisherige Identifikation wird genutzt. Welche **Viertelnamen** gibt es bereits: [Liste der Stadtteile Münchens – Wikipedia](https://de.wikipedia.org/wiki/Liste_der_Stadtteile_M%C3%BCnchens#Liste_der_Stadtteile)
+
 ## Quellen
 ### Wikipedia
 * [wikipedia.org Liste_der_Stadtteile_Münchens](https://de.wikipedia.org/wiki/Liste_der_Stadtteile_M%C3%BCnchens) 
