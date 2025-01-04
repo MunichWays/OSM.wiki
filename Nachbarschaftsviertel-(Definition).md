@@ -42,15 +42,16 @@ Der Begriff “Viertel” wird uneinheitlich auf allen drei Ebenen verwendet.
   * Erstellung: 02.05.2018, 05.2024: Bezirksteile und Nachbarschaftsviertel nur mit Nummern ohne Namen.
 
 ### Andere Seiten der Stadt
+* [Rethink München](https://rethink-muenchen.de/quartiere-muenchen/)
+  * Neues Denken für unser Klima, Referat für Klima- und Umweltschutz 
+  * 2024: 7 Quartiere: [Österreicherviertel](https://rethink-muenchen.de/quartiere/oesterreicherviertel/), [St.-Michael-Straße (Maikäfersiedlung)](https://rethink-muenchen.de/quartiere/stmichael/), [Krüner Platz](https://rethink-muenchen.de/quartiere/kruenerplatz/), [Harthof](https://rethink-muenchen.de/quartiere/harthof/), [Zirler Platz](https://rethink-muenchen.de/quartiere/zirler-platz/), [Parkstrasse](https://rethink-muenchen.de/quartiere/parkstrasse/), [Feldberg-Park](https://rethink-muenchen.de/quartiere/feldberg-park/)
+  * 2025 13 Quartiere: plus [Waldtrudering](https://rethink-muenchen.de/quartiere/waldtrudering/), [Harkortweg](https://rethink-muenchen.de/quartiere/harkortweg/), [Schluderstraße](https://rethink-muenchen.de/quartiere/schluderstrasse/), [Olympiapark Ost](https://rethink-muenchen.de/quatiere/olympiapark-ost/), [Scharfreiterplatz](https://rethink-muenchen.de/quartiere/scharfreiterplatz/), [Martin-Luther-Straße](https://rethink-muenchen.de/quartiere/martin-luther-strasse/)
+
 * Muenche.de Stadtteile
 https://www.muenchen.de/stadtteile 
 Offizielle Seite der Stadt mit Porträts zu  Bezirksteilen (OSM admin:level 10)
 * Alte PDF Karte https://upload.wikimedia.org/wikipedia/commons/8/8f/Karte_der_Ortsbezeichnungen_in_M%C3%BCnchen.png 
 Alte PDF Karte mit allen möglichen Ortsbezeichnungen für mögliche Namen der Nachbarschaftsviertel
-* Rethink München
- https://rethink-muenchen.de/quartiere-muenchen/ 
-  * 2024: 7 Quartiere: [Österreicherviertel](https://rethink-muenchen.de/quartiere/oesterreicherviertel/), [St.-Michael-Straße (Maikäfersiedlung)](https://rethink-muenchen.de/quartiere/stmichael/), [Krüner Platz](https://rethink-muenchen.de/quartiere/kruenerplatz/), [Harthof](https://rethink-muenchen.de/quartiere/harthof/), [Zirler Platz](https://rethink-muenchen.de/quartiere/zirler-platz/), [Parkstrasse](https://rethink-muenchen.de/quartiere/parkstrasse/), [Feldberg-Park](https://rethink-muenchen.de/quartiere/feldberg-park/)
-  * 2025 13 Quartiere: plus [Waldtrudering](https://rethink-muenchen.de/quartiere/waldtrudering/), [Harkortweg](https://rethink-muenchen.de/quartiere/harkortweg/), [Schluderstraße](https://rethink-muenchen.de/quartiere/schluderstrasse/), [Olympiapark Ost](https://rethink-muenchen.de/quatiere/olympiapark-ost/), [Scharfreiterplatz](https://rethink-muenchen.de/quartiere/scharfreiterplatz/), [Martin-Luther-Straße](https://rethink-muenchen.de/quartiere/martin-luther-strasse/)
 
 ## Weitere Quellen
 * Nachbarschaftstreffs: [Projektseite](https://nachbarschaftstreff-muenchen.de/) des Sozialreferats.
