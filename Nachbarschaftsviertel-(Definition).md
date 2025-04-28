@@ -40,6 +40,7 @@ Der Begriff “Viertel” wird uneinheitlich auf allen drei Ebenen verwendet.
 * **Geoportal München**: Offizielle Karte mit allen administrativen Ebenen. [Link zur Karte](https://geoportal.muenchen.de/portal/master/?Map/layerIds=851e75b3-b26e-4e19-b3fe-682abb034756,gsm:stadtbezirk,gsm:vablock_bezirksteil,gsm:vablock_viertel_muc&visibility=true,true,true,true&transparency=0,0,0,0&Map/center=[691603,5334760]&Map/zoomLevel=5)
   * Themen > Fachdaten > Planen… > Stadtbezirke/Stadtviertel/Bezirksteile
   * Erstellung: 02.05.2018, 05.2024: Bezirksteile und Nachbarschaftsviertel nur mit Nummern ohne Namen.
+* **Statistisches Amt München**: Einwohnzahlen bis Ebene Bezirksteil (admin_level=10) [Link zur Karte "Indikatorenatlas München"](https://www.mstatistik-muenchen.de/indikatorenatlas/atlas.html?indicator=i51)
 
 ### Andere Seiten der Stadt
 * [Rethink München](https://rethink-muenchen.de/quartiere-muenchen/)
