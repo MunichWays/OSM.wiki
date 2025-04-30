@@ -54,6 +54,22 @@ out body;
 out skel qt;
 ```
 
+# bicycle_parking
+
+```python
+[out:json][timeout:25];
+(
+  area["admin_level"="6"]["name"="München"]->.boundaryarea;
+  	node(area.boundaryarea)["amenity" = "bicycle_parking"];
+    way(area.boundaryarea)["amenity" = "bicycle_parking"];
+    relation(area.boundaryarea)["amenity" = "bicycle_parking"];
+);    
+// print results
+out body;
+>;
+out skel qt;
+```
+
 # Grenzen
 * [Bundesland – admin_level=4](https://wiki.openstreetmap.org/wiki/DE:Grenze#Regierungsbezirk_%E2%80%93_admin_level=4). Regierungsbezirk für große Bundesländer: admin_level=5. 
   * siehe https://wiki.openstreetmap.org/wiki/DE:Grenze
