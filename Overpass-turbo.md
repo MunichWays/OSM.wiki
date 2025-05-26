@@ -34,6 +34,22 @@ out body;
 out skel qt;
 ```
 
+```python
+/*
+Alle Nebenstraßen im Bezirk Laim
+*/
+[out:json][timeout:25];
+(
+  area["admin_level"="9"]["name"="Laim"]->.boundaryarea;
+  	way(area.boundaryarea)["highway" = "residential"];
+    way(area.boundaryarea)["highway" = "secondary"];
+);    
+// print results
+out body;
+>;
+out skel qt;
+```
+
 ## class:bicycle - Abdeckungsgrad
 
 Gebiet admin_level=5 [Oberbayern](https://overpass-turbo.eu/s/1FVj)
