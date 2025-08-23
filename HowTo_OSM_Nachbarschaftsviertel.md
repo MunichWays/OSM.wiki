@@ -97,3 +97,4 @@ out skel qt;
 
 - Exportieren als Geojson, Name “Nachbarschaftstreffs-Muenchen.geojson”
 - Importieren in Umap: https://www.munichways.de/karte-nachbarschaftsviertel/
+- Beschreibung und Formate von vorherigem Layer kopieren, alten Layer löschen
