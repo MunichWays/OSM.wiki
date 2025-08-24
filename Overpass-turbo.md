@@ -1,17 +1,15 @@
 # overpass-turbo.eu
 http://overpass-turbo.eu/
-Heutzutage (2025) ist es mit Hilfe von KI, wie chatGPT, erheblich einfacher geworden mit der speziellen Syntay von Overpassturbo klar zu kommen. Wir haben auf dieser Seite fertige Beispiele zusammen getragen.
+
+Useful scripts to extract data from OSM. We are exporting bicycle releated data from OSM with the tool [Overpass turbo](http://overpass-turbo.eu/) as geojson, which we can use in map tools like [#Umap](https://umap.openstreetmap.de/de/user/Thomas-Munichways/), [#QGIS](https://github.com/MunichWays/QGIS/wiki) or [#Carto](https://github.com/MunichWays/Carto/wiki).
+
+Heutzutage (2025) ist es mit Hilfe von KI, wie chatGPT, erheblich einfacher geworden mit der speziellen Syntax von Overpassturbo klar zu kommen. Wir haben auf dieser Seite fertige Beispiele zusammen getragen.
 - Die Ergebnisse der Abfragen kannst du zum Beispiel im Geojson Format exportieren und in einer [Umap Karte](https://umap.openstreetmap.de/) darstellen.   
 - Fahrrad relevante Tags findest Du im google drive Ordner OSM: [OSM-Tags_Fahrrad](https://docs.google.com/spreadsheets/d/151uN6YyhIsllj86WHtj9Z4nqbYISDtcZPmmjrtD0WQ8/edit?usp=sharing)
 - Erläuterungen zu overpass turbo im Wiki: https://wiki.openstreetmap.org/wiki/Overpass_turbo
   - https://wiki.openstreetmap.org/wiki/Overpass_API/Language_Guide#Negation 
   - probiere den **Wizard** als Abfrage-Assistent
 - Mehr Beispiele: https://wiki.openstreetmap.org/wiki/DE:Overpass_API/Beispielsammlung
-
-
-useful scripts to extract data from OSM.
-
-We are exporting bicycle releated data from OSM with the tool [Overpass turbo](http://overpass-turbo.eu/) as geojson, which we can use in our [#QGIS](https://github.com/MunichWays/QGIS/wiki) and [#Carto](https://github.com/MunichWays/Carto/wiki)maps.
 
 # The OSM bicycle network
 
