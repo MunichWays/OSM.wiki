@@ -230,9 +230,6 @@ out skel qt;
 ```
 Link zur Abfrage Alle mit [gelb bewerteten Pflastersteinstraßen](https://overpass-turbo.eu/s/1Bqr) 
 
---------------------------
-## Danach als geojson exportieren und in Carto hochladen
-------------------------
 ## RIM - Radweg in Mittellage
 Potentielle Stellen mit separatem Radstreifen rechts plus Rechtsabbiegespur.
 * https://overpass-turbo.eu/s/1KVn
@@ -254,8 +251,4 @@ out body;
 >;
 out skel qt;
 ```
---------------------------------
-
-
-
 
