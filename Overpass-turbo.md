@@ -1,5 +1,7 @@
 # overpass-turbo.eu
 http://overpass-turbo.eu/
+Heutzutage (2025) ist es mit Hilfe von KI, wie chatGPT, erheblich einfacher geworden mit der speziellen Syntay von Overpassturbo klar zu kommen. Wir haben auf dieser Seite fertige Beispiele zusammen getragen.
+- Die Ergebnisse der Abfragen kannst du zum Beispiel im Geojson Format exportieren und in einer [Umap Karte](https://umap.openstreetmap.de/) darstellen.   
 - Fahrrad relevante Tags findest Du im google drive Ordner OSM: [OSM-Tags_Fahrrad](https://docs.google.com/spreadsheets/d/151uN6YyhIsllj86WHtj9Z4nqbYISDtcZPmmjrtD0WQ8/edit?usp=sharing)
 - Erläuterungen zu overpass turbo im Wiki: https://wiki.openstreetmap.org/wiki/Overpass_turbo
   - https://wiki.openstreetmap.org/wiki/Overpass_API/Language_Guide#Negation 
