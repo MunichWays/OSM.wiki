@@ -62,36 +62,28 @@ out skel qt;
 - [Key: opening_hours](https://wiki.openstreetmap.org/wiki/DE:Key:opening_hours), Beispiel: Mo-Fr 06:30-12:30,15:30-20:00; Sa 08:00-12:00; PH off	
 
 ### Overpass Abfrage Nachbarschaftstreffs 
-  * Nachbarschaftstreffs / Gemeindezentren: https://overpass-turbo.eu/s/1Oy7
+  * Nachbarschaftstreffs / Gemeindezentren: https://overpass-turbo.eu/s/2aQ4
 
 ```python
-[out:json][timeout:25];
+[out:json][timeout:90];
+
+// München als Suchfläche
+{{geocodeArea:München}}->.a;
+
+// Community-Centre in allen Geometrieformen
 (
-  area["admin_level"="6"]["name"="München"]->.boundaryarea;
-  // Alle Nachbarschaftstreffs als Nodes
-  // 1. community_centre
-  node(area.boundaryarea)["amenity" = "community_centre"];
-  // Extrahiere die Eckpunkte der Ways als Punkte
-  foreach(
-    way._(area.boundaryarea)["amenity" = "community_centre"]->.way;
-    (
-      node(w.way);
-    );
-  );
-  // 2. social_centre
-  node(area.boundaryarea)["amenity" = "social_centre"];
-  // Extrahiere die Eckpunkte der Ways als Punkte
-  foreach(
-    way._(area.boundaryarea)["amenity" = "social_centre"]->.way;
-    (
-      node(w.way);
-    );
-  );
+  node(area.a)["amenity"="community_centre"];
+  way(area.a)["amenity"="community_centre"];
+  relation(area.a)["amenity"="community_centre"];
+
+  // optional: falls irgendwo noch (veraltetes) social_centre verwendet wurde
+  node(area.a)["amenity"="social_centre"];
+  way(area.a)["amenity"="social_centre"];
+  relation(area.a)["amenity"="social_centre"];
 );
-// Print results
-out body;
->;
-out skel qt;
+
+// Tags + Geometrie: Punkte direkt, Flächen mit center
+out tags center;
 ```
 
 
