@@ -89,4 +89,26 @@ out tags center;
 
 - Exportieren als Geojson, Name “Nachbarschaftstreffs-Muenchen.geojson”
 - Importieren in Umap: https://www.munichways.de/karte-nachbarschaftsviertel/
-- Beschreibung und Formate von vorherigem Layer kopieren, alten Layer löschen
+- Beschreibung und Formate von vorherigem Layer kopieren:
+  - Beschreibung: 
+```python
+<Leerzeile>
+bei hoher Zoomstufe (weiter reinzoomen) 
+aus OpenStreetMap geladen
+Diese Daten können in OSM aktualisiert werden.
+siehe auch https://nachbarschaftstreff-muenchen.de/
+```
+  - Formeigenschaften: Farbe: OrangeRed
+  - Erweiterte Eigenschaften: Zoomstufe 13 bis 18
+  - Interaktionsoptionen: 
+```python
+# {name}
+{website} {contact:website}
+{operator}
+{email} {contact:email}
+{phone} {contact:phone}
+{opening_hours}
+
+{description}
+```
+- alten Layer löschen
