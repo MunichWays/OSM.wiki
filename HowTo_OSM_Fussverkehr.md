@@ -1,11 +1,13 @@
 # HowTo_OSM_Fussverkehr
 ## Bänke / Sitzmöglichkeiten
 
+Diese Initiative wurde von der **Radlobby Wien** gestartet – vielen Dank für die tolle Vorarbeit!  
+👉 [Alle Infos zum Hintergrund aus Wien](https://www.radlobby.at/wien/potenzialkarte-sitzmoeglichkeiten)
+
 Alle Menschen, die zu Fuß unterwegs sind, brauchen Sitzmöglichkeiten – zum Ausruhen, Warten, als Treffpunkt oder um die Umgebung zu beobachten.  
 Viele Ältere und Personen mit Mobilitätseinschränkungen sind sogar auf Sitzmöglichkeiten alle 100 m angewiesen, um selbstbestimmt mobil sein zu können.
 
 👉 [Karte mit Sitzmöglichkeiten in München](https://fahrrad.lima-city.de/Karten/#12.72/11.585420/48.139663/0/sitzmoeglichkeit.2-basemapgrauhgg.1)  
-👉 [Beispiel Wien](https://www.radlobby.at/wien/potenzialkarte-sitzmoeglichkeiten)
 
 ---
 
@@ -35,7 +37,7 @@ Dazu brauchst du **kein Vorwissen** – nur Spaß am Mitmachen im „digitalen S
 
 ---
 
-## OSM Keys für Sitzgelegenheiten
+## Für OSM-Expert:innen und Interessierte – verwendete Keys
 Zu den erfassten Sitzmöglichkeiten zählen:
 - `bench` – Sitzbank  
 - `chair` – Stuhl / Sessel  
