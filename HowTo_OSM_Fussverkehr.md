@@ -1,38 +1,52 @@
 # HowTo_OSM_Fussverkehr
 ## Bänke / Sitzmöglichkeiten
 
-https://www.radlobby.at/wien/potenzialkarte-sitzmoeglichkeiten
+Alle Menschen, die zu Fuß unterwegs sind, brauchen Sitzmöglichkeiten – zum Ausruhen, Warten, als Treffpunkt oder um die Umgebung zu beobachten.  
+Viele Ältere und Personen mit Mobilitätseinschränkungen sind sogar auf Sitzmöglichkeiten alle 100 m angewiesen, um selbstbestimmt mobil sein zu können.
 
-Alle Menschen, die aktiv unterwegs sind, brauchen Sitzmöglichkeiten zum Ausruhen, Warten, als Treffpunkt oder um die Umgebung zu beobachten. Viele Ältere und Personen mit Mobilitätseinschränkungen sind sogar auf Sitzmöglichkeiten alle 100m angewiesen, um überhaupt selbstbestimmt mobil sein zu können. 
+👉 [Karte mit Sitzmöglichkeiten in München](https://fahrrad.lima-city.de/Karten/#12.72/11.585420/48.139663/0/sitzmoeglichkeit.2-basemapgrauhgg.1)  
+👉 [Beispiel Wien](https://www.radlobby.at/wien/potenzialkarte-sitzmoeglichkeiten)
 
-👉 [Zur Karte für München](https://fahrrad.lima-city.de/Karten/#12.72/11.585420/48.139663/0/sitzmoeglichkeit.2-basemapgrauhgg.1)
+---
 
-## Kuranleitung:
+## Mitmachen ist einfach!
 
-### Was:
-- Bestehende Einträge korrigieren (verschieben, detaillieren, ggf. löschen)
-- Fehlende Einträge erstellen (neu erfassen)
-- Wünsche der fehlenden Sitzgelegenheiten sammeln
+### Was kannst du tun?
+- Bestehende Einträge korrigieren (verschieben, Details ergänzen, ggf. löschen)
+- Fehlende Sitzmöglichkeiten erfassen (neu eintragen)
+- Orte sammeln, an denen Sitzgelegenheiten fehlen
 
-### Wie:
-Im Prinzip einfach:
-1. **[App Every Door](https://every-door.app/)** installieren
-2. unterwegs fehlende Bänke hinzufügen oder bestehende vervollständigen
-3. hochladen (beim ersten mal bei OSM anmelden oder registrieren)
+### Wie geht das?
+1. **[App Every Door](https://every-door.app/)** installieren  
+2. Unterwegs fehlende Bänke oder Sitzgelegenheiten hinzufügen oder vorhandene ergänzen  
+3. Hochladen – beim ersten Mal einfach bei OSM anmelden oder einen Account registrieren  
 
-- Installiere die **[App Every Door](https://every-door.app/)** (OpenStreetMap-Account kann nach dem Bearbeiten beim
-Raufladen angelegt werden)
+👉 Bitte nehmt euch kurz die Zeit und legt einen **kostenlosen OSM-Account** an. Danach ist das Eintragen mit der App Every Door ganz einfach!
 
-bitte nehmt euch die Zeit und registriert euch bei OSM! Dann ist es mit der App Every Door ganz einfach :-)
+- [Schritt-für-Schritt-Anleitung mit Bildern](https://boeschcloud.plepe.at/index.php/s/zJGBzpQ3e8BkBw5)
 
-- [Schritt für Schritt Anleitung mit Bildern](https://boeschcloud.plepe.at/index.php/s/zJGBzpQ3e8BkBw5)
+---
 
-## Ausführilche Anleitungen mit weiteren Tools
-- [anleitung-sitzmoeglichkeiten-korrigieren-erfassen-wuenschen.pdf](https://www.radlobby.at/sites/default/files/documents/2025-08/anleitung-sitzmoeglichkeiten-korrigieren-erfassen-wuenschen.pdf) (321.33 KB)
-- [Webseite Anleitung fürs Korrigieren – Erfassen – Wünschen von Sitzgelegenheiten](https://geht-doch.wien/konsumfreie-sitzmoeglichkeiten/anleitung-sitzmoglichkeiten-korrigieren-erfassen-wunschen/). 
+## Ausführlichere Anleitungen & weitere Tools
+- [PDF: Sitzmöglichkeiten korrigieren, erfassen, wünschen](https://www.radlobby.at/sites/default/files/documents/2025-08/anleitung-sitzmoeglichkeiten-korrigieren-erfassen-wuenschen.pdf)  
+- [Web-Anleitung Radlobby Wien](https://geht-doch.wien/konsumfreie-sitzmoeglichkeiten/anleitung-sitzmoglichkeiten-korrigieren-erfassen-wunschen/)
 
-Dazu brauchst du kein Vorwissen, nur Spaß am digitalen Spielplatz, den die OSM darstellt.
+Dazu brauchst du **kein Vorwissen** – nur Spaß am Mitmachen im „digitalen Spielplatz“ OpenStreetMap.
 
-### OSM Keys
-Zu den berücksichtigten Sitzmöglichkeiten zählen Sitzbänke (“benches”), Sessel (“chair”), Liegen (“lounger”), Sitze (“seat”), Sitz-Bank-Kombinationen (“picnic_table”), Rastplätze (“picnic_site”), Parklets und Grätzloasen (“parklet”) sowie frei benutzbare Schanigärten.
+---
+
+## OSM Keys für Sitzgelegenheiten
+Zu den erfassten Sitzmöglichkeiten zählen:
+- `bench` – Sitzbank  
+- `chair` – Stuhl / Sessel  
+- `lounger` – Liege  
+- `seat` – Sitzplatz allgemein  
+- `picnic_table` – Tisch mit Bänken  
+- `picnic_site` – Rastplatz  
+- `parklet` – kleine Aufenthaltsfläche im Straßenraum  
+- konsumfreie **Schanigärten / Grätzloasen**
+
+---
+
+✨ **Jede eingetragene Bank hilft Menschen, die zu Fuß unterwegs sind, und macht unsere Städte lebenswerter.**
 
