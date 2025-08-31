@@ -1,4 +1,4 @@
-
+# HowTo_OSM_Fussverkehr
 ## Bänke / Sitzmöglichkeiten
 
 https://www.radlobby.at/wien/potenzialkarte-sitzmoeglichkeiten
@@ -16,11 +16,11 @@ Alle Menschen, die aktiv unterwegs sind, brauchen Sitzmöglichkeiten zum Ausruhe
 
 ### Wie:
 Im Prinzip einfach:
-1. App installieren
+1. **[App Every Door](https://every-door.app/)** installieren
 2. unterwegs fehlende Bänke hinzufügen oder bestehende vervollständigen
 3. hochladen (beim ersten mal bei OSM anmelden oder registrieren)
 
-- Installiere die [App Every Door](https://every-door.app/) (OpenStreetMap-Account kann nach dem Bearbeiten beim
+- Installiere die **[App Every Door](https://every-door.app/)** (OpenStreetMap-Account kann nach dem Bearbeiten beim
 Raufladen angelegt werden)
 
 bitte nehmt euch die Zeit und registriert euch bei OSM! Dann ist es mit der App Every Door ganz einfach :-)
