@@ -112,3 +112,38 @@ siehe auch https://nachbarschaftstreff-muenchen.de/
 {description}
 ```
 - alten Layer löschen
+
+## Kreislaufschränke / Tauschschränke
+
+```python
+[out:json][timeout:120];
+
+// --- München als Suchfläche
+{{geocodeArea:München}}->.a;
+
+// --- Sammelabfrage: Kreislaufschränke & Varianten
+(
+  // 1) Kanonisch empfohlen
+  nwr(area.a)["amenity"="give_box"];
+
+  // 2) Häufig genutzte Alternative (manchmal auch schrankartig genutzt)
+  nwr(area.a)["amenity"="freeshop"];
+
+  // 3) Falsch/alternativ als public_bookcase, aber Name/Beschreibung deutet Givebox an
+  nwr(area.a)["amenity"="public_bookcase"]["name"~
+    "kreislauf|give[[:space:]]*box|givebox|tausch(regal|schrank|box)?|umsonst(schrank|regal|box)?|verschenk[^,;:.]*|free[[:space:]]*box|sharing", i];
+  nwr(area.a)["amenity"="public_bookcase"]["description"~
+    "kreislauf|give[[:space:]]*box|givebox|tausch(regal|schrank|box)?|umsonst(schrank|regal|box)?|verschenk[^,;:.]*|free[[:space:]]*box|sharing", i];
+
+  // 4) Nur über Name/Beschreibung erkennbar (falls amenity falsch/fehlend) – Fairteiler ausschließen
+  nwr(area.a)["amenity"!="food_sharing"]["name"~
+    "kreislauf|give[[:space:]]*box|givebox|tausch(regal|schrank|box)?|umsonst(schrank|regal|box)?|verschenk[^,;:.]*|free[[:space:]]*box|sharing", i];
+  nwr(area.a)["amenity"!="food_sharing"]["description"~
+    "kreislauf|give[[:space:]]*box|givebox|tausch(regal|schrank|box)?|umsonst(schrank|regal|box)?|verschenk[^,;:.]*|free[[:space:]]*box|sharing", i];
+);
+
+// --- Ausgabe
+out body;
+>;
+out skel qt;
+```
