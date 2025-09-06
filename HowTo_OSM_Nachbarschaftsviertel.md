@@ -114,40 +114,6 @@ siehe auch https://nachbarschaftstreff-muenchen.de/
 - alten Layer löschen
 
 ## Kreislaufschränke / Tauschschränke
+siehe https://github.com/MunichWays/OSM/wiki/HowTo_OSM_Kreislaufschraenke
 
- * Abfage starten: [Overpassturbo Kreislaufschränke München](https://overpass-turbo.eu/?q=W291dDpqc29uXVt0aW1lxIHEgzEyMF07CgovLyAtxJsgTcODwrxuY2hlbiBhbHMgU3XEomZsw4PCpMSiZQp7e2fEjmNvZGVBcmVhOsSexKDEsm59fS0-LmHElcSXxJnEmy3EqmFtxI1sYWJmcmHEtzogS8S-aXPFlXVmc8SicsSwbmtlICYgVmFyaWFudMSkCigKICDEmCAxKcWdxbPEh8WgxKIgZW1wZm9obMW2xbpud3IoxbDEv8WKKVsixZLEpGl0eSI9ImdpdmVfYm94IsSUxJbFusW8MsW_SMSwxaNpZyDEt27EgnrFtSBBbMW1cm5hxIvGoyAobcWzxKLHhmzEpsSsaCDFpWjFmcWpxbDEi8a0xrbGuHQpxbkgxo_GkcaTYcaVxpfGmW7Gm8adxp_FmGVlc2hvcMapxYzGrMSZM8W_RsSnx48vxKfGvseAx4LEpsSoIHB1YmxpY8alb29rY2FzZSzEpmJlciBOxpkvQsepxaZlaWJ1bsa0xLvEgmV0IEfGomXGpnjEpm7HmsecxpLEvsefYcaWxpjEjcejxpzGniLHv8iByIPIhciHyInIi8apxpfHgMSNIn7HmsW6ImvFn8WhYcWjfMahxqNbWzpzcGFjZTpdXSrIp8mNyKXJnHTJi8ePKMS-Z8SnfMePx5FrfMinKT98dW3Ehm5zdCjJqMWzyarJpMmmyazJrsajcsePxKRrW14sOzouyZp8x6dlyZDJksmUyZbJmMmayZzHqsWwacidIsiNacaqxo7GkMitxpTIsMehyLPHpMi2yLjIgsiExqbIvMiKZci_IsS7xaXFsXDEi8SHyYPJhSDJh8mJxaJmyZ3Jj8mRyZPJlcmXyZnJm8anyrvIpsuDyaB1yaLJumzJp8WmybjJq8anya3Jr8mxxIfJtMm2y43FqXzLisuPeMuRyb7KgMWpyoPKhcqHyonKi8qNyr7KkMuBypNoypXKl8qZxqrHmsW8NMW_TnXIkcSfyI_IkciTxI3IlciXx5DImcibyJ3GhXLFqm5uYsWwx4RmxKfHvceix6QgzIrEqMSiL2ZlxovEpGTFv8OiwoDCkyDHtGlyxbVpxozIkcmhx4_IgmXDg8KfxbbFvMebyp3HnsegyLLGmsi1IcemyIZkX8qUxbHKl8SJIsmByqvJhMysyYbJiMiZyYrJjMmOyozKvcqPy4DKksuDzYfJn8mhxKLJo2XJpcuLybfLmMm8y5LJssuVzZbJuc2TybvLkMm9yJDLn8qCyoTKhsqIKsqKxL7NiMqOyr_KkcuCeMmny6vMumfKmCDKmsSVzKzIrMyvyqDMsci0xp3MtCLGicS6zLjNssqWzbTMvMquY8qwyrJuyrTNgcq2zYPFoMq5y4TLps2Kza7JnM2Oy4bNkGjNks2Uy4zHkMuOzZjJsM2aybXNnMuZzZ7Li82Yy57FhM2ky6LNp82px6jOlc2ty6nLg8y5zobNtc23CinFjMW8xY_Gu8uIyaXIjwrEjyDGpmR5xJU-xJXPhHPFqseKcXTElQ&c=BObBZDc27L&R=)
 
-```python
-[out:json][timeout:120];
-
-// --- München als Suchfläche
-{{geocodeArea:München}}->.a;
-
-// --- Sammelabfrage: Kreislaufschränke & Varianten
-(
-  // 1) Kanonisch empfohlen
-  nwr(area.a)["amenity"="give_box"];
-
-  // 2) Häufig genutzte Alternative (manchmal auch schrankartig genutzt)
-  nwr(area.a)["amenity"="freeshop"];
-
-  // 3) Falsch/alternativ als public_bookcase, aber Name/Beschreibung deutet Givebox an
-  nwr(area.a)["amenity"="public_bookcase"]["name"~
-    "kreislauf|give[[:space:]]*box|givebox|tausch(regal|schrank|box)?|umsonst(schrank|regal|box)?|verschenk[^,;:.]*|free[[:space:]]*box|sharing", i];
-  nwr(area.a)["amenity"="public_bookcase"]["description"~
-    "kreislauf|give[[:space:]]*box|givebox|tausch(regal|schrank|box)?|umsonst(schrank|regal|box)?|verschenk[^,;:.]*|free[[:space:]]*box|sharing", i];
-
-  // 4) Nur über Name/Beschreibung erkennbar (falls amenity falsch/fehlend) – Fairteiler ausschließen
-// deaktiviert liefert zu viele andere Ergebnisse wir carsharing oder shops mit "tausch" im Namen
-//  nwr(area.a)["amenity"!="food_sharing"]["name"~
-//    "kreislauf|give[[:space:]]*box|givebox|tausch(regal|schrank|box)?|umsonst(schrank|regal|box)?|verschenk[^,;:.]*|free[[:space:]]*box|sharing", i];
-//  nwr(area.a)["amenity"!="food_sharing"]["description"~
-//    "kreislauf|give[[:space:]]*box|givebox|tausch(regal|schrank|box)?|umsonst(schrank|regal|box)?|verschenk[^,;:.]*|free[[:space:]]*box|sharing", i];
-);
-
-// --- Ausgabe
-out body;
->;
-out skel qt;
-
-```
