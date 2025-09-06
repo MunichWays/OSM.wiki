@@ -25,9 +25,9 @@ https://kreislaufschraenke.de/ _"Mit uns kreisen die Dinge im Viertel und nicht 
 ## Zusätzliche Attribute (optional)
 
 - `operator=Nachbarschaftsinitiative XY`
-- `website`
-- `email`
-- `phone`
+- `website oder contact:website=<url>`
+- `contact:email`
+- `[phone](contact:phone)=+49 89 4807040`
 - `opening_hours=24/7`
 - `access=yes/no`  
 - `covered=yes/no`  
