@@ -24,11 +24,16 @@ https://kreislaufschraenke.de/ _"Mit uns kreisen die Dinge im Viertel und nicht 
 
 ## Zusätzliche Attribute (optional)
 
-- `operator=Nachbarschaftsinitiative XY`  
-- `access=public` (oder `private`)  
+- `operator=Nachbarschaftsinitiative XY`
+- `website`
+- `email`
+- `phone`
+- `opening_hours=24/7`
+- `access=yes/no`  
 - `covered=yes/no`  
 - `location=outdoor/indoor`  
-- `opening_hours=24/7`  
+- `note=<nützliche Informationen>`
+- `check_date=2025-09-06`
 
 ---
 ✨ Empfehlung: Immer `amenity=give_box` verwenden und mit `give_box=*` den Inhalt genauer beschreiben.
