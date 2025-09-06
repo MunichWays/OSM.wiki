@@ -1,4 +1,7 @@
 # Kreislaufschränke
+Kreislaufschränke / Giveboxen und Bücherschränke: Orte zum Tauschen und Verschenken von Kleidung, Spielen, Haushaltsgegenständen oder Büchern. Frei zugänglich, meist 24/7 nutzbar.
+
+https://kreislaufschraenke.de/ _"Mit uns kreisen die Dinge im Viertel und nicht um die Welt."_
 
 ## Empfohlene Tags
 
