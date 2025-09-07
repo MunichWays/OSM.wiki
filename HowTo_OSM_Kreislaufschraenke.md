@@ -11,6 +11,7 @@ https://kreislaufschraenke.de/ _"Mit uns kreisen die Dinge im Viertel und nicht 
   *Basis-Tag für Kreislaufschränke / Giveboxen*
 
 **Zusätzliche Attribute (optional):**
+- `name=Lo Ta - Lochhauser Tauschschrank`
 - `operator=Kreislaufschränke München e.V.`
 - `website=https://kreislaufschraenke.de/`
 - `contact:email=kontakt@kreislaufschraenke.de`
