@@ -80,3 +80,21 @@ node.all->.pts;
 >;
 out skel qt;
 ```
+
+## uMap Karte
+- Exportieren als Geojson, Name “Kreislaufschränke-Bücherboxen-München.geojson”
+- Importieren in Umap: https://www.munichways.de/karte-nachbarschaftsviertel/
+- Beschreibung und Formate von vorherigem Layer kopieren:
+- Interaktionsoptionen > Popup Vorlage: 
+```python
+# {name}
+{operator}
+{website} {contact:website} {email}{contact:email}  {contact:phone}
+Öffnungszeiten: {opening_hours}
+Typ: {amenity} {public_bookcase:type} {give_box} 
+Rollstuhl: {wheelchair}
+Überprüfungsdatum: {check_date}
+Beschreibung: {description} {note} {fixme}
+{image}
+{addr:street} {addr:housenumber} {addr:postcode} { addr:city}
+```
