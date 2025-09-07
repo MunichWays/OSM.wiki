@@ -85,8 +85,15 @@ out skel qt;
 - Exportieren als Geojson, Name “Kreislaufschränke-Bücherboxen-München.geojson”
 - Importieren in Umap: https://www.munichways.de/karte-nachbarschaftsviertel/
 - Beschreibung und Formate von vorherigem Layer kopieren:
+- Beschreibung:
+```
+Kreislaufschränke / Giveboxen und Bücherschränke: Orte zum Tauschen und Verschenken von Kleidung, Spielen, Haushaltsgegenständen oder Büchern. Frei zugänglich, meist 24/7 nutzbar.
+- sichtbar bei hoher Zoomstufe (weiter reinzoomen) 
+- aus OpenStreetMap geladen. Diese Daten können in OSM aktualisiert werden.
+- siehe auch https://kreislaufschraenke.de/ *"Mit uns kreisen die Dinge im Viertel und nicht um die Welt."*
+```
 - Interaktionsoptionen > Popup Vorlage: 
-```python
+```
 # {name}
 {operator}
 {website} {contact:website} {email}{contact:email}  {contact:phone}
@@ -95,6 +102,6 @@ Typ: {amenity} {public_bookcase:type} {give_box}
 Rollstuhl: {wheelchair}
 Überprüfungsdatum: {check_date}
 Beschreibung: {description} {note} {fixme}
-{image}
 {addr:street} {addr:housenumber} {addr:postcode} { addr:city}
+{{{image}}}
 ```
