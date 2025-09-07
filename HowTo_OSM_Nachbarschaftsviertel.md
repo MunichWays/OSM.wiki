@@ -100,7 +100,7 @@ siehe auch https://nachbarschaftstreff-muenchen.de/
 ```
   - Formeigenschaften: Farbe: OrangeRed
   - Erweiterte Eigenschaften: Zoomstufe 13 bis 18
-  - Interaktionsoptionen: 
+  - Interaktionsoptionen > Popup Vorlage: 
 ```python
 # {name}
 {website} {contact:website}
