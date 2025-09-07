@@ -31,6 +31,7 @@ falls abweichend von Standard:
 - `location=indoor` oder "outdoor" wenn die Lage indoor vermuten lassen könnte, zum Beispiel auf einer frei zugänglichen Terrasse
 - `access=no`
   falls nicht öffentlich zugänglich, zum Beispiel in einem verschlossenen Gebäude  
+- `level=1` - 1. Stock oder -1 im Untergeschoss
 
 Optional, wenn nur für bestimmte Arten verwendet:
 - `give_box=clothes`  
