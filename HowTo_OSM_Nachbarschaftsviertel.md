@@ -103,10 +103,10 @@ siehe auch https://nachbarschaftstreff-muenchen.de/
   - Interaktionsoptionen > Popup Vorlage: 
 ```python
 # {name}
+Typ: {amenity}
 {website} {contact:website}
 {operator}
-{email} {contact:email}
-{phone} {contact:phone}
+{contact:email} {contact:phone}
 {opening_hours}
 
 {description}
