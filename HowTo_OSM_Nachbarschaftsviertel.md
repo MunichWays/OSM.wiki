@@ -55,7 +55,7 @@ out skel qt;
 - Key: name
 - [Key: addr:*=*](https://wiki.openstreetmap.org/wiki/DE:Key:addr:*), Ausprägungen: addr:country=DE, addr:city=München, postcode, Street, housenumber
 - [Key: contact:*=*](https://wiki.openstreetmap.org/wiki/DE:Key:contact:*), Kontaktinformationen, wird seltener benutzt macht hier Sinn, um alle contact Keys zusammen zu organisieren, wie bei addr	
-- [Key: contact:website oder website](https://wiki.openstreetmap.org/wiki/DE:Key:website)	
+- [Key: website](https://wiki.openstreetmap.org/wiki/DE:Key:website) Webseite ist mehr als nur Kontaktinfo	
 - [Key: contact:email oder email](https://wiki.openstreetmap.org/wiki/Key:email), Datenschutz: nur wenn offiziell in Klarschrift ohne Captcha auf einer Webseite 	
 - [Key: contact:phone oder phone](https://wiki.openstreetmap.org/wiki/DE:Key:phone), Wert:	+49 89 74038472, Datenschutz: nur wenn offiziell in Klarschrift ohne Captcha auf einer Webseite
 - [Key: operator](https://wiki.openstreetmap.org/wiki/DE:Key:operator), Betreiber, Träger der Einrichtung	
