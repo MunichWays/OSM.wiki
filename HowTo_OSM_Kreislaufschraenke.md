@@ -18,12 +18,13 @@ https://kreislaufschraenke.de/ _"Mit uns kreisen die Dinge im Viertel und nicht 
 - `contact:phone=+49 89 4807040`
 - `opening_hours=24/7` - syntax siehe [DE:Key:opening_hours](https://wiki.openstreetmap.org/wiki/DE:Key:opening_hours)
 - `wheelchair=yes/no` - Bitte füge dieses Attribut hinzu, weil viele Einrichtungen nicht mit einem Rollstuhl erreichbar sind.
-- `note=<nützliche Informationen>` - zum Beispiel im Hinterhof oder Eingang neben ...
+- `description=<nützliche Informationen>` - zum Beispiel im Hinterhof oder Eingang neben ...
+- `image=https://kreislaufschraenke.de/wp-content/uploads/2024/06/IMG_1040-scaled.jpg`
 - `check_date=2025-09-06` angeben, wenn möglich. Denn die Angaben können sich für Kreislaufschränke schneller ändern als zum Beispiel für einen Radweg.
 - `lit=yes/no` beleuchtet
 - `covered=yes/no`
    "no" wenn man davor im Regen stehen würde, yes bei zusätzlicher Überdachung oder wenn man reingehen kann.
-- `addr:city=München, addr:postcode, addr:street, addr:housenumber` Adresse optional mit [Key: addr:*=*](https://wiki.openstreetmap.org/wiki/DE:Key:addr:*), 
+- `addr:street, addr:housenumber, addr:postcode, addr:city=München` Adresse optional mit [Key: addr:*=*](https://wiki.openstreetmap.org/wiki/DE:Key:addr:*), 
 
 
 falls abweichend von Standard:
@@ -46,7 +47,7 @@ Optional, wenn nur für bestimmte Arten verwendet:
 
 ## Overpassturbo Abfrage
 
- * Abfage starten: [Overpassturbo Kreislaufschränke München](https://overpass-turbo.eu/?q=W291dDpqc29uXVt0aW1lxIHEgzEyMF07CgovLyAtxJsgTcODwrxuY2hlbiBhbHMgU3XEomZsw4PCpMSiZQp7e2fEjmNvZGVBcmVhOsSexKDEsm59fS0-LmHElcSXxJnEmy3EqmFtxI1sYWJmcmHEtzogS8S-aXPFlXVmc8SicsSwbmtlICYgVmFyaWFudMSkIChvaG7Fq3dlacW1IEhldcWxc8SLaykKKAogIMSYIDEpxZ3Fs8SHxaDEoiBlbXBmxblsxKTGjCBud3IoxbDEv8WKKVsixZLEpMW_eSI9ImdpdmVfYm94IsSUxJbGjcaPMsaSSMSwxaNpZyDEt27EgnrGgEFsxbVybmHEi8a1xqDGosakxqZhxqjGqsasbsauxrAixZhlZXNob3DGu8WMxr7EmTPGkseNxKlwdWJsaWPGt29va2Nhc8WrZsSnxaVoL8Snx4_HkceTx4fEpMeKdCzEpmJlcsaYcsWqbm5ixbAgxappxKXFn8W7xKlCxJ_EsnLEvmfEp8agxo_GjcSmxpJwyI4gTsasyJDIksiUyJYoxKTEt8S-IEJlZ8WxZmZlyItLRUlOICLHpMWwyJlnIsaJxo3HlsalxL7HmWHGqcarxI3HnXTGr8axx7DHsse0x7bHuMe6x7zGu8aqx5HEjSJ-xqDGjSJrxZ_FoWHFoyjIgMWZxal8yKLEpyk_fMazxrVbWzpzcGFjZTpdXSrGuHjJt8a0ZcqGfHTJrMiAKMmzbHzJr8Wza3zKhil8dW3Ehm7GhsmuxabKlcmyyLnEp8qXxrnKmca1csiAxKRrypDKpMqSypTJscqYfMehZcm6ybzJvsqAyoLKhMqGIsiLaca8yKXEmcinYsipyKvIuMmvxb5idW7HhsiOyLDIlXLHlcajyY7Gp8mRx5vJlMeeyZjHscezx7XGuMmdx7tlyaAixLvFpcWxcMSLxIfJpMmmyYTJqcW-yavJrcqxypbKkcm1yojJucm7yb3Jv8qByoPKhca5y7bKisu-yo11yo_KkcqTyqHKssqnyprKnMSHyp_LssqjyKPKksqzyqnKq8Wpyq7MkMyGaMmwypbKs8q1yrfLucq6y7zKvcq_y4HHqsinIGPLhsiPQXR0xbHLi3TGoWHEo8S3xp5nzLAox53Eosywx4nIj8iewrzIoMmLxqHLlMeYx5rJk8atyZbHn8mZy53JnMe5y6HLo8ufa3MiIcaxecejx6jLk8eXyY_Nhcecy5oizYrJm82QyZ7LosSJzZ_LnM2hx7fNjcmffiJeKHRoyYhzyrTEvsa2xobFo2YpJMq-IMuAxJUpxYzGj8WPIEHMg8ijyI0KxI8gxrhkecSVPsSVzopzxapsIHF0xJU&c=BOa18Rj6dL&R=)
+ * Abfage starten: [Overpassturbo Kreislaufschränke München](https://overpass-turbo.eu/?q=W291dDpqc29uXVt0aW1lxIHEgzEyMF07CgovLyAtxJsgTcODwrxuY2hlbiBhbHMgU3XEomZsw4PCpMSiZQp7e2fEjmNvZGVBcmVhOsSexKDEsm59fS0-LmHElcSXxJnEmy3EqmFtxI1sYWJmcmHEtzogS8S-aXPFlXVmc8SicsSwbmtlICYgVmFyaWFudMSkIChvaG7Fq3dlacW1IEhldcWxc8SLaykKKAogIG53cijFsMS_xYopWyLFksSkxb95Ij0iZ2l2ZV9ib3gixJTGjcaqxqvGrMatxq4gxJggMSkgZW1wZsW5bMSkxozGjsaQxpLEvmHGlcaXxpluxpvGnSLFmGVlc2hvcMaoO8avx5PHlMawxJkyxrRBbMW1cm5hxIvGosSWxo3GsTPGtHB1YmxpY8akb29rY2FzZSzEpmJlcsSmxKggVGF1xaVoLS9Wx7jIgMSkay1TxabFs2vGtXLFqm5uYsWwxr3Gj8aRxpPHgmHGlsaYxI3HhnTGnMaex6fHqcerx63Hr8exx7PGqMaXx57EjSJ-xr3GjSJrxZ_Foce-ZijIgMWZxal8xL5nxKcpP3zGoMaiW1s6c3BhY2U6XV0qxqV4yYHGoWXJkHx0x77IgCjIvMSnfMi4yIx8yZApfHVtxIZuxobIt8iLyLrJm2zJoMamyaLGonLIhsWpyZplyL3JrcmeyLrJoXzHimXJhMmGyYjJismMyY7JkCLHtWnElMiVxr_ImMeDyJzGmsifx4jIoseqx6zGpcimx7JlyKkixLvFpcWxcMSLxIfIrcivIMixyLPFosi2yblryLvJtsi-yYDJgsm-yYXJh8mJyYvJjcmPxqbJksaiyZXJl8e_xKLJtcm3yZ3JqsqpybvJpMmmyajKqMqqyr7Ju8mxybNryr3JnMuGybvJvcm_yrHKgsq0yoXKh8qJxo3IlseAxpTImseEyJ3Hh8ihx6jKk8ilx7DKl8qZypVrcyIhxp55x4zHkcqKyJfHgcqNx4XLoCLKksiky6jIp8qYxInLt8uiy7nHrsulyKh-Il4odGhpbmdzybzEvsajxobFo2YpJMqGIMqIxJUpxYjFimxsxYzGscWPIEHFo8W1aca7bsWcUHXFqcaAdnMuIEbEr8SxxKNuCm7EumXMnGzMm8qec8SVKMy7x5LFkC7MvjvMmsWJyJjMv8arxrE9IHdhecSpKyDEvsWVyp_Jp8SWzKDEnMyjc8i9x7fFnE7MucSpxKfEqcyqzKzHtCBXzZFzL1JlzZdpxIfNpMe7WsSkdHJvaWQKzYV0xKnEjyDGpWR5xJXFiseBzoDEgiDJisW0x7jElT7Elc6Bc8WqbCBxdMSV&c=BOabjjjsjM&R=)
 
 ```python
 [out:json][timeout:120];
@@ -56,28 +57,25 @@ Optional, wenn nur für bestimmte Arten verwendet:
 
 // --- Sammelabfrage: Kreislaufschränke & Varianten (ohne weite Heuristik)
 (
-  // 1) Kanonisch empfohlen
-  nwr(area.a)["amenity"="give_box"];
+  nwr(area.a)["amenity"="give_box"];                            // 1) empfohlen
+  nwr(area.a)["amenity"="freeshop"];                            // 2) Alternative
 
-  // 2) Häufig genutzte Alternative
-  nwr(area.a)["amenity"="freeshop"];
-
-  // 3) Als public_bookcase falsch/alternativ genutzt, aber erkennbar kein reines Bücherregal
-  //    a) per Name erkennbar (engere Begriffe, KEIN "sharing")
+  // 3) public_bookcase, aber als Tausch-/Verschenk-Schrank erkennbar
   nwr(area.a)["amenity"="public_bookcase"]["name"~
     "kreislauf(schrank|regal)?|give[[:space:]]*box|givebox|tausch(regal|schrank|box)|umsonst(schrank|regal|box)|verschenk(regal|schrank|box)|free[[:space:]]*box", i];
-
-  //    b) per Beschreibung erkennbar
   nwr(area.a)["amenity"="public_bookcase"]["description"~
     "kreislauf(schrank|regal)?|give[[:space:]]*box|givebox|tausch(regal|schrank|box)|umsonst(schrank|regal|box)|verschenk(regal|schrank|box)|free[[:space:]]*box", i];
-
-  //    c) per Attribut nahegelegt (nicht nur Bücher)
   nwr(area.a)["amenity"="public_bookcase"]["books"!="yes"];
   nwr(area.a)["amenity"="public_bookcase"]["public_bookcase"~"^(things|free_stuff)$", i];
-);
+)->.all;
 
-// --- Ausgabe
-out body;
+// --- Aufteilen: Punkte vs. Flächen
+node.all->.pts;
+(.all; - .pts;)->.areas;    // = ways + relations
+
+// --- Ausgabe: Nodes als Punkte, Ways/Relations als Zentroid
+.pts out body;
+.areas out center;
 >;
 out skel qt;
 ```
