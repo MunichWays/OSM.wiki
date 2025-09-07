@@ -21,12 +21,12 @@ https://kreislaufschraenke.de/ _"Mit uns kreisen die Dinge im Viertel und nicht 
 - `note=<nützliche Informationen>` - zum Beispiel im Hinterhof oder Eingang neben ...
 - `check_date=2025-09-06` angeben, wenn möglich. Denn die Angaben können sich für Kreislaufschränke schneller ändern als zum Beispiel für einen Radweg.
 - `lit=yes/no` beleuchtet
+- `covered=yes/no`
+   "no" wenn man davor im Regen stehen würde, yes bei zusätzlicher Überdachung oder wenn man reingehen kann.
 - `addr:city=München, addr:postcode, addr:street, addr:housenumber` Adresse optional mit [Key: addr:*=*](https://wiki.openstreetmap.org/wiki/DE:Key:addr:*), 
 
 
 falls abweichend von Standard:
-- `covered=yes/no`
-   "no" oder yes bei zusätzlicher Überdachung. Grundsätzlich kann angenommen werden, dass sie immer irgendwie regengeschützt sind.
 - `location=indoor` oder "outdoor" wenn die Lage indoor vermuten lassen könnte, zum Beispiel auf einer frei zugänglichen Terrasse
 - `access=no`
   falls nicht öffentlich zugänglich, zum Beispiel in einem verschlossenen Gebäude  
