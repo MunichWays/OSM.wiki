@@ -93,10 +93,14 @@ out tags center;
   - Beschreibung: 
 ```python
 <Leerzeile>
-bei hoher Zoomstufe (weiter reinzoomen) 
-aus OpenStreetMap geladen
-Diese Daten können in OSM aktualisiert werden.
-siehe auch https://nachbarschaftstreff-muenchen.de/
+
+- orange: **Gemeinschaftszentrum** 
+Treffpunkt mit Freizeit- und Kulturangeboten
+- hellorange: **Soziales Zentrum**
+Ort für soziale oder politische Initiativen
+- sichtbar bei hoher Zoomstufe (weiter reinzoomen) 
+- aus OpenStreetMap geladen. Diese Daten können in OSM aktualisiert werden.
+- siehe auch https://nachbarschaftstreff-muenchen.de/
 ```
   - Formeigenschaften: Farbe: OrangeRed
   - Erweiterte Eigenschaften: Zoomstufe 13 bis 18
