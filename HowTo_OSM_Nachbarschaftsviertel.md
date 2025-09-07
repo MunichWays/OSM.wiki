@@ -102,7 +102,6 @@ Ort für soziale oder politische Initiativen
 - aus OpenStreetMap geladen. Diese Daten können in OSM aktualisiert werden.
 - siehe auch https://nachbarschaftstreff-muenchen.de/
 ```
-  - Formeigenschaften: Farbe: OrangeRed
   - Erweiterte Eigenschaften: Zoomstufe 13 bis 18
   - Interaktionsoptionen > Popup Vorlage: 
 ```python
