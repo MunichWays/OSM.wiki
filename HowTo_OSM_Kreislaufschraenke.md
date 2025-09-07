@@ -19,8 +19,9 @@ https://kreislaufschraenke.de/ _"Mit uns kreisen die Dinge im Viertel und nicht 
 syntax siehe [DE:Key:opening_hours](https://wiki.openstreetmap.org/wiki/DE:Key:opening_hours)
 - `note=<nützliche Informationen>` zum Beispiel im Hinterhof oder Eingang neben ...
 - `check_date=2025-09-06` angeben, wenn möglich. Denn die Angaben können sich für Kreislaufschränke schneller ändern als zum Beispiel für einen Radweg.
-- `lit=yes/no`
-beleuchtet
+- `lit=yes/no` beleuchtet
+- `addr:city=München, addr:postcode, addr:street, addr:housenumber` Adresse optional mit [Key: addr:*=*](https://wiki.openstreetmap.org/wiki/DE:Key:addr:*), 
+
 
 falls abweichend von Standard:
 - `covered=yes/no`
