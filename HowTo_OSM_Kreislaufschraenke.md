@@ -5,35 +5,39 @@ https://kreislaufschraenke.de/ _"Mit uns kreisen die Dinge im Viertel und nicht 
 
 ## Empfohlene Tags
 
+[Openstreetmap.org Tag:amenity=give_box](https://wiki.openstreetmap.org/wiki/DE:Tag:amenity%3Dgive_box)
+
 - `amenity=give_box`  
   *Basis-Tag für Kreislaufschränke / Giveboxen*
 
-- `give_box=clothes`  
-  Beispiel: Kleiderschrank im Viertel  
-
-- `give_box=household_items`  
-  Beispiel: Schrank mit Geschirr, Spielen, Kleinkram  
-
-- `give_box=toys`  
-  Beispiel: Tauschschrank auf einem Spielplatz  
-
-- `give_box=books`  
-  Beispiel: Mischschrank mit Büchern und anderen Dingen  
-
----
-
-## Zusätzliche Attribute (optional)
-
-- `operator=Nachbarschaftsinitiative XY`
-- `website oder contact:website=<url>`
-- `contact:email`
+**Zusätzliche Attribute (optional):**
+- `operator=Kreislaufschränke München e.V.`
+- `website=https://kreislaufschraenke.de/`
+- `contact:email=kontakt@kreislaufschraenke.de`
 - `contact:phone=+49 89 4807040`
 - `opening_hours=24/7`
-- `access=yes/no`  
-- `covered=yes/no`  
-- `location=outdoor/indoor`  
-- `note=<nützliche Informationen>`
-- `check_date=2025-09-06`
+syntax siehe [DE:Key:opening_hours](https://wiki.openstreetmap.org/wiki/DE:Key:opening_hours)
+- `note=<nützliche Informationen>` zum Beispiel im Hinterhof oder Eingang neben ...
+- `check_date=2025-09-06` angeben, wenn möglich. Denn die Angaben können sich für Kreislaufschränke schneller ändern als zum Beispiel für einen Radweg.
+- `lit=yes/no`
+beleuchtet
+
+falls abweichend von Standard:
+- `covered=yes/no`
+   "no" oder yes bei zusätzlicher Überdachung. Grundsätzlich kann angenommen werden, dass sie immer irgendwie regengeschützt sind.
+- `location=indoor` oder "outdoor" wenn die Lage indoor vermuten lassen könnte, zum Beispiel auf einer frei zugänglichen Terrasse
+- `access=no`
+  falls nicht öffentlich zugänglich, zum Beispiel in einem verschlossenen Gebäude  
+
+Optional, wenn nur für bestimmte Arten verwendet:
+- `give_box=clothes`  
+  Beispiel: Kleiderschrank im Viertel  
+- `give_box=household_items`  
+  Beispiel: Schrank mit Geschirr, Spielen, Kleinkram  
+- `give_box=toys`  
+  Beispiel: Tauschschrank auf einem Spielplatz  
+- `give_box=books`  
+  Beispiel: Mischschrank mit Büchern und anderen Dingen  
 
 ---
 ✨ Empfehlung: Immer `amenity=give_box` verwenden und mit `give_box=*` den Inhalt genauer beschreiben.
