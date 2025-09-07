@@ -15,9 +15,9 @@ https://kreislaufschraenke.de/ _"Mit uns kreisen die Dinge im Viertel und nicht 
 - `website=https://kreislaufschraenke.de/`
 - `contact:email=kontakt@kreislaufschraenke.de`
 - `contact:phone=+49 89 4807040`
-- `opening_hours=24/7`
-syntax siehe [DE:Key:opening_hours](https://wiki.openstreetmap.org/wiki/DE:Key:opening_hours)
-- `note=<nützliche Informationen>` zum Beispiel im Hinterhof oder Eingang neben ...
+- `opening_hours=24/7` - syntax siehe [DE:Key:opening_hours](https://wiki.openstreetmap.org/wiki/DE:Key:opening_hours)
+- `wheelchair=yes/no` - Bitte füge dieses Attribut hinzu, weil viele Einrichtungen nicht mit einem Rollstuhl erreichbar sind.
+- `note=<nützliche Informationen>` - zum Beispiel im Hinterhof oder Eingang neben ...
 - `check_date=2025-09-06` angeben, wenn möglich. Denn die Angaben können sich für Kreislaufschränke schneller ändern als zum Beispiel für einen Radweg.
 - `lit=yes/no` beleuchtet
 - `addr:city=München, addr:postcode, addr:street, addr:housenumber` Adresse optional mit [Key: addr:*=*](https://wiki.openstreetmap.org/wiki/DE:Key:addr:*), 
