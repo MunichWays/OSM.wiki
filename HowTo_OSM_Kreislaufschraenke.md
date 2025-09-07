@@ -95,10 +95,10 @@ Kreislaufschränke / Giveboxen und Bücherschränke: Orte zum Tauschen und Versc
 - Interaktionsoptionen > Popup Vorlage: 
 ```
 # {name}
+Typ: {amenity} {public_bookcase:type} {give_box}
 {operator}
 {website} {contact:website} {email}{contact:email}  {contact:phone}
-Öffnungszeiten: {opening_hours}
-Typ: {amenity} {public_bookcase:type} {give_box} 
+Öffnungszeiten: {opening_hours} 
 Rollstuhl: {wheelchair}
 Überprüfungsdatum: {check_date}
 Beschreibung: {description} {note} {fixme}
