@@ -48,21 +48,23 @@ Optional, wenn nur für bestimmte Arten verwendet:
 
 ## TauschGut-Kühlschränke
 https://www.caritas-tauschgut.de/ - Lebensmittelrettung 
-
 - [amenity=food_sharing](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dfood_sharing)
 
-Optional Tags
-:
+Optional Tags:
 
-[name](https://wiki.openstreetmap.org/wiki/Key:name)=*
-[fridge](https://wiki.openstreetmap.org/wiki/Key:fridge)=* : yes/icebox/no
+- [name](https://wiki.openstreetmap.org/wiki/Key:name)=* : TauschGut--Kühlschrank im Stadtteilladen Westkreuz
+- [fridge](https://wiki.openstreetmap.org/wiki/Key:fridge)=* : yes/icebox/no
+- [operator](https://wiki.openstreetmap.org/wiki/Key:operator)=* : Caritasverband der Erzdiözese München und Freising e.V.
+- [website](https://wiki.openstreetmap.org/wiki/Key:website)=* : https://www.caritas-tauschgut.de/
+- [opening_hours](https://wiki.openstreetmap.org/wiki/Key:opening_hours)=* : Tu 09:30-18:00; We 09:30-18:00; Th,Fr 09:30-14:00; PH off
+- [description](https://wiki.openstreetmap.org/wiki/Key:description)=* : Lebensmittel retten, Lebensmittel teilen
+- image : https://www.caritas-tauschgut.de/wp-content/uploads/2023/12/TauschGut21-scaled.jpg
+- wheelchair : yes
+
 [microwave](https://wiki.openstreetmap.org/wiki/Key:microwave)=*
-[location](https://wiki.openstreetmap.org/wiki/Key:location)=*
-[operator](https://wiki.openstreetmap.org/wiki/Key:operator)=*
-[website](https://wiki.openstreetmap.org/wiki/Key:website)=*
 [access](https://wiki.openstreetmap.org/wiki/Key:access)=*
-[opening_hours](https://wiki.openstreetmap.org/wiki/Key:opening_hours)=*
-[description](https://wiki.openstreetmap.org/wiki/Key:description)=*
+
+
 
 ## Overpassturbo Abfrage
 
