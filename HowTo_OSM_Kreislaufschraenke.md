@@ -68,7 +68,7 @@ Optional Tags:
 
 ## Overpassturbo Abfrage
 
- * Abfage starten: [Overpassturbo Kreislaufschränke München](https://overpass-turbo.eu/?q=W291dDpqc29uXVt0aW1lxIHEgzEyMF07CgovLyAtxJsgTcODwrxuY2hlbiBhbHMgU3XEomZsw4PCpMSiZQp7e2fEjmNvZGVBcmVhOsSexKDEsm59fS0-LmHElcSXxJnEmy3EqmFtxI1sYWJmcmHEtzogS8S-aXPFlXVmc8SicsSwbmtlICYgVmFyaWFudMSkIChvaG7Fq3dlacW1IEhldcWxc8SLaykKKAogIG53cijFsMS_xYopWyLFksSkxb95Ij0iZ2l2ZV9ib3gixJTGjcaqxqvGrMatxq4gxJggMSkgZW1wZsW5bMSkxozGjsaQxpLEvmHGlcaXxpluxpvGnSLFmGVlc2hvcMaoO8avx5PHlMawxJkyxrRBbMW1cm5hxIvGosSWxo3GsTPGtHB1YmxpY8akb29rY2FzZSzEpmJlcsSmxKggVGF1xaVoLS9Wx7jIgMSkay1TxabFs2vGtXLFqm5uYsWwxr3Gj8aRxpPHgmHGlsaYxI3HhnTGnMaex6fHqcerx63Hr8exx7PGqMaXx57EjSJ-xr3GjSJrxZ_Foce-ZijIgMWZxal8xL5nxKcpP3zGoMaiW1s6c3BhY2U6XV0qxqV4yYHGoWXJkHx0x77IgCjIvMSnfMi4yIx8yZApfHVtxIZuxobIt8iLyLrJm2zJoMamyaLGonLIhsWpyZplyL3JrcmeyLrJoXzHimXJhMmGyYjJismMyY7JkCLHtWnElMiVxr_ImMeDyJzGmsifx4jIoseqx6zGpcimx7JlyKkixLvFpcWxcMSLxIfIrcivIMixyLPFosi2yblryLvJtsi-yYDJgsm-yYXJh8mJyYvJjcmPxqbJksaiyZXJl8e_xKLJtcm3yZ3JqsqpybvJpMmmyajKqMqqyr7Ju8mxybNryr3JnMuGybvJvcm_yrHKgsq0yoXKh8qJxo3IlseAxpTImseEyJ3Hh8ihx6jKk8ilx7DKl8qZypVrcyIhxp55x4zHkcqKyJfHgcqNx4XLoCLKksiky6jIp8qYxInLt8uiy7nHrsulyKh-Il4odGhpbmdzybzEvsajxobFo2YpJMqGIMqIxJUpxYjFimxsxYzGscWPIEHFo8W1aca7bsWcUHXFqcaAdnMuIEbEr8SxxKNuCm7EumXMnGzMm8qec8SVKMy7x5LFkC7MvjvMmsWJyJjMv8arxrE9IHdhecSpKyDEvsWVyp_Jp8SWzKDEnMyjc8i9x7fFnE7MucSpxKfEqcyqzKzHtCBXzZFzL1JlzZdpxIfNpMe7WsSkdHJvaWQKzYV0xKnEjyDGpWR5xJXFiseBzoDEgiDJisW0x7jElT7Elc6Bc8WqbCBxdMSV&c=BOabjjjsjM&R=)
+ * Abfage starten: [Overpassturbo Kreislaufschränke München](https://overpass-turbo.eu/s/2buM)
 
 ```python
 [out:json][timeout:120];
@@ -78,8 +78,11 @@ Optional Tags:
 
 // --- Sammelabfrage: Kreislaufschränke & Varianten (ohne weite Heuristik)
 (
-  nwr(area.a)["amenity"="give_box"];                            // 1) empfohlen
-  nwr(area.a)["amenity"="freeshop"];                            // 2) Alternative
+  // 1) empfohlen
+  nwr(area.a)["amenity"="give_box"];
+  // 2) Alternative
+  nwr(area.a)["amenity"="freeshop"];
+  nwr(area.a)["amenity"="food_sharing"];
 
   // 3) public_bookcase, aber als Tausch-/Verschenk-Schrank erkennbar
   nwr(area.a)["amenity"="public_bookcase"]["name"~
@@ -89,6 +92,7 @@ Optional Tags:
   nwr(area.a)["amenity"="public_bookcase"]["books"!="yes"];
   nwr(area.a)["amenity"="public_bookcase"]["public_bookcase"~"^(things|free_stuff)$", i];
 )->.all;
+
 
 // --- Aufteilen: Punkte vs. Flächen
 node.all->.pts;
