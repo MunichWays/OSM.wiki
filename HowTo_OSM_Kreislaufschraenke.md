@@ -46,6 +46,24 @@ Optional, wenn nur für bestimmte Arten verwendet:
 ---
 ✨ Empfehlung: Immer `amenity=give_box` verwenden und mit `give_box=*` den Inhalt genauer beschreiben.
 
+## TauschGut-Kühlschränke
+https://www.caritas-tauschgut.de/ - Lebensmittelrettung 
+
+- [amenity=food_sharing](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dfood_sharing)
+
+Optional Tags
+:
+
+[name](https://wiki.openstreetmap.org/wiki/Key:name)=*
+[fridge](https://wiki.openstreetmap.org/wiki/Key:fridge)=* : yes/icebox/no
+[microwave](https://wiki.openstreetmap.org/wiki/Key:microwave)=*
+[location](https://wiki.openstreetmap.org/wiki/Key:location)=*
+[operator](https://wiki.openstreetmap.org/wiki/Key:operator)=*
+[website](https://wiki.openstreetmap.org/wiki/Key:website)=*
+[access](https://wiki.openstreetmap.org/wiki/Key:access)=*
+[opening_hours](https://wiki.openstreetmap.org/wiki/Key:opening_hours)=*
+[description](https://wiki.openstreetmap.org/wiki/Key:description)=*
+
 ## Overpassturbo Abfrage
 
  * Abfage starten: [Overpassturbo Kreislaufschränke München](https://overpass-turbo.eu/?q=W291dDpqc29uXVt0aW1lxIHEgzEyMF07CgovLyAtxJsgTcODwrxuY2hlbiBhbHMgU3XEomZsw4PCpMSiZQp7e2fEjmNvZGVBcmVhOsSexKDEsm59fS0-LmHElcSXxJnEmy3EqmFtxI1sYWJmcmHEtzogS8S-aXPFlXVmc8SicsSwbmtlICYgVmFyaWFudMSkIChvaG7Fq3dlacW1IEhldcWxc8SLaykKKAogIG53cijFsMS_xYopWyLFksSkxb95Ij0iZ2l2ZV9ib3gixJTGjcaqxqvGrMatxq4gxJggMSkgZW1wZsW5bMSkxozGjsaQxpLEvmHGlcaXxpluxpvGnSLFmGVlc2hvcMaoO8avx5PHlMawxJkyxrRBbMW1cm5hxIvGosSWxo3GsTPGtHB1YmxpY8akb29rY2FzZSzEpmJlcsSmxKggVGF1xaVoLS9Wx7jIgMSkay1TxabFs2vGtXLFqm5uYsWwxr3Gj8aRxpPHgmHGlsaYxI3HhnTGnMaex6fHqcerx63Hr8exx7PGqMaXx57EjSJ-xr3GjSJrxZ_Foce-ZijIgMWZxal8xL5nxKcpP3zGoMaiW1s6c3BhY2U6XV0qxqV4yYHGoWXJkHx0x77IgCjIvMSnfMi4yIx8yZApfHVtxIZuxobIt8iLyLrJm2zJoMamyaLGonLIhsWpyZplyL3JrcmeyLrJoXzHimXJhMmGyYjJismMyY7JkCLHtWnElMiVxr_ImMeDyJzGmsifx4jIoseqx6zGpcimx7JlyKkixLvFpcWxcMSLxIfIrcivIMixyLPFosi2yblryLvJtsi-yYDJgsm-yYXJh8mJyYvJjcmPxqbJksaiyZXJl8e_xKLJtcm3yZ3JqsqpybvJpMmmyajKqMqqyr7Ju8mxybNryr3JnMuGybvJvcm_yrHKgsq0yoXKh8qJxo3IlseAxpTImseEyJ3Hh8ihx6jKk8ilx7DKl8qZypVrcyIhxp55x4zHkcqKyJfHgcqNx4XLoCLKksiky6jIp8qYxInLt8uiy7nHrsulyKh-Il4odGhpbmdzybzEvsajxobFo2YpJMqGIMqIxJUpxYjFimxsxYzGscWPIEHFo8W1aca7bsWcUHXFqcaAdnMuIEbEr8SxxKNuCm7EumXMnGzMm8qec8SVKMy7x5LFkC7MvjvMmsWJyJjMv8arxrE9IHdhecSpKyDEvsWVyp_Jp8SWzKDEnMyjc8i9x7fFnE7MucSpxKfEqcyqzKzHtCBXzZFzL1JlzZdpxIfNpMe7WsSkdHJvaWQKzYV0xKnEjyDGpWR5xJXFiseBzoDEgiDJisW0x7jElT7Elc6Bc8WqbCBxdMSV&c=BOabjjjsjM&R=)
