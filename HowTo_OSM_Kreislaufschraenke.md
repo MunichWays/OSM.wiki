@@ -132,3 +132,4 @@ Beschreibung: {description} {note} {fixme}
 {addr:street} {addr:housenumber} {addr:postcode} { addr:city}
 {{{image}}}
 ```
+- Erweiterte Eigenschaften > Zoomstufe 13 bis 25
