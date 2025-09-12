@@ -111,13 +111,13 @@ out skel qt;
 - Beschreibung und Formate von vorherigem Layer kopieren:
 - Beschreibung:
 ```
-<Leerzeile>
-- dunkelblau: **Kreislaufschränke**
-- hellblau: **Bücherschränke** 
+{{https://www.munichways.de/img/kreislaufschrank/umap-legende-Kreislaufschränke.svg}}
 Orte zum Tauschen und Verschenken von Kleidung, Spielen, Haushaltsgegenständen oder Büchern. Frei zugänglich, meist 24/7 nutzbar.
 - sichtbar bei hoher Zoomstufe (weiter reinzoomen) 
 - aus OpenStreetMap geladen. Diese Daten können in OSM aktualisiert werden.
-- siehe auch https://kreislaufschraenke.de/ *"Mit uns kreisen die Dinge im Viertel und nicht um die Welt."*
+siehe auch:
+- [[https://kreislaufschraenke.de/|kreislaufschraenke.de]] 
+- [[https://www.caritas-tauschgut.de/|caritas-tauschgut.de - TauschGut-Kühlschränke]]
 ```
 - Interaktionsoptionen > Popup Vorlage: 
 ```
