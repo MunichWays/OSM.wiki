@@ -1,4 +1,4 @@
-# Cargobikes in OpenStreetMap
+# Radlogistik in OpenStreetMap
 
 Cargobikes (Lastenräder) spielen eine wachsende Rolle in der urbanen Mobilität.  
 Im OpenStreetMap-Kontext werden sie sowohl als **Transportmittel** (z. B. Radverkehrsinfrastruktur, Parkplätze, Sharing-Angebote) als auch als **Kartierungsobjekte** berücksichtigt.
