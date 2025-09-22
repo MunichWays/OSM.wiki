@@ -72,4 +72,8 @@ OSM Overpassturbo Abfrage
 // --- Ausgabe
 out tags geom;
 ```
-https://github.com/MunichWays/bike-infrastructure/wiki/Umlaufgitter
+- https://github.com/MunichWays/bike-infrastructure/wiki/Umlaufgitter
+
+## Links
+- uMap Karte https://umap.openstreetmap.de/de/map/radlogistik-munichways-cargo_108462
+
