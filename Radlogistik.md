@@ -15,9 +15,7 @@ Im OpenStreetMap-Kontext werden sie sowohl als **Transportmittel** (z. B. Radver
 - Bestehende Good-Practice-Beispiele verlinken.  
 - Austausch zwischen Mapper*innen anregen.
 
----
-
-👉 Dieser Text ist ein erster Entwurf. Inhalte und Struktur können gerne ergänzt, angepasst und erweitert werden.
+👉 [Wiki Openstreetmap Cargobike](https://wiki.openstreetmap.org/wiki/Cargobike)
 
 # Lieferzonen
 ## Beispiel: Lieferzone für Cargobikes
