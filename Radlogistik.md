@@ -34,13 +34,13 @@ Lieferplätze für Lastenräder können auch mit den `parking:lane`-Tags erfasst
 - `capacity:parking:lane:right:cargo_bike=2` → es gibt zwei Stellplätze für Cargobikes.  
 
 ## 2. separate Fläche als Ladezone
-Zum Beispiel arkbucht zwischen Baumreigen
+Zum Beispiel Parkbucht zwischen Baumreigen
 Be- und Entladen frei
 Möglich als Punkt, Fläche
 - amenity=parking
-- parking=*
- - orientation=*
-- restriction=loading_only oder delivery
+- access=delivery
+- orientation=parallel ...
+- restriction=loading_only 
 
 ## 3. komplette Straße als Lieferzone für Cargobikes
 
