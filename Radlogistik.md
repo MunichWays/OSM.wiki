@@ -26,6 +26,8 @@ Lieferplätze für Lastenräder können auch mit den `parking:lane`-Tags erfasst
 - `parking:lane:right` = `delivery`
 - `parking:condition:right` = `delivery`
 - `capacity:parking:lane:right:cargo_bike` = `2`
+- `cargo_bike`= `designated`
+- `capacity:cargo_bike`= `3`
 
 
 #### Erklärung
@@ -33,7 +35,7 @@ Lieferplätze für Lastenräder können auch mit den `parking:lane`-Tags erfasst
 - `parking:condition:right=delivery` → bestätigt die Parkregel (Lieferverkehr).  
 - `capacity:parking:lane:right:cargo_bike=2` → es gibt zwei Stellplätze für Cargobikes.  
 
-## 2. separate Fläche als Ladezone
+## 2. separate Fläche oder Punkt als Ladezone
 Zum Beispiel Parkbucht zwischen Baumreigen
 Be- und Entladen frei
 Möglich als Punkt, Fläche
@@ -41,19 +43,19 @@ Möglich als Punkt, Fläche
 - access=delivery
 - orientation=parallel ...
 - restriction=loading_only 
+- `cargo_bike=designated` → ausdrücklich für Lastenräder vorgesehen.  
+- `capacity:cargo_bike=3` → Anzahl der Stellplätze bzw. Ladeplätze für Cargobikes.
 
-## 3. komplette Straße als Lieferzone für Cargobikes
-
+## 3. separate Straße als Lieferzone
 Eine Lieferzone (z. B. vor Geschäften oder in einer Wohnstraße) kann in OSM wie folgt erfasst werden:
-
-- `highway`= `service`
+- `highway`= `service` (separate Linie/Straße)
 - `service`= `loading_area`
 - `access`= `delivery`
 - `cargo_bike`= `designated`
 - `capacity:cargo_bike`= `3`
 
 #### Erklärung
-- `highway=service` + `service=loading_area` → definiert den Bereich als Ladezone.  
+- `highway=service` + `service=loading_area` → definiert die Straße als Ladezone.  
 - `access=delivery` → Nutzung ist auf Lieferungen beschränkt.  
 - `cargo_bike=designated` → ausdrücklich für Lastenräder vorgesehen.  
 - `capacity:cargo_bike=3` → Anzahl der Stellplätze bzw. Ladeplätze für Cargobikes.
