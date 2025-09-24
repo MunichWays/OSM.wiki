@@ -58,6 +58,8 @@ Eine Lieferzone (z. B. vor Geschäften oder in einer Wohnstraße) kann in OSM wi
 - `cargo_bike=designated` → ausdrücklich für Lastenräder vorgesehen.  
 - `capacity:cargo_bike=3` → Anzahl der Stellplätze bzw. Ladeplätze für Cargobikes.
 
+[Geoportal München Fachdaten: Ruhender verkehr > "Laden, Leisten, Liefern"](https://geoportal.muenchen.de/portal/master/?Map/layerIds=851e75b3-b26e-4e19-b3fe-682abb034756,mor_wfs:opendata_ruhver_mim_fahrverbot_poly,mor_wfs:opendata_ruhver_parkseiten_laden_liefern_leisten&visibility=true,true,true&transparency=0,0,0&Map/center=[690927.4601170147,5335001.683489757]&Map/zoomLevel=6)
+
 
 # Restriktionen
 
