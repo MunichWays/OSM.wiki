@@ -92,20 +92,36 @@ out tags geom;
 
 # How to uMap Karte Radlogistik MunichWaysCargo
 
-### opendata importieren
-- gehe zu https://opendata.muenchen.de/dataset/opendata_ruhver_parkseiten_laden_liefern_leisten/resource/c84fc97a-4639-4aa4-97e5-6fcf896ada26
-Das Open Data Portal liefert Daten im geojson Format für uMap mit anderen Koordinaten (
-Der Link liefert zwar GeoJSON, aber in EPSG:25832 (UTM) statt in WGS84. uMap kann die Geometrien nicht interpretieren → deshalb „Ebene leer“.
-👉 Lösung: Du musst beim Request explizit WGS84 anfordern. Das geht über den Parameter srsName=EPSG:4326.
-- Orgiginal Link:
-http://geoportal.muenchen.de/geoserver/mor_wfs/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=mor_wfs:opendata_ruhver_parkseiten_laden_liefern_leisten&outputFormat=application/json
-- mit "&srsName=EPSG:4326" am Ende: https://geoportal.muenchen.de/geoserver/mor_wfs/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=mor_wfs:opendata_ruhver_parkseiten_laden_liefern_leisten&outputFormat=application/json&srsName=EPSG:4326
-- diese Daten lokal speichern: "Liefer-Laden-Leisten-Geopotal-Muenchen_WGS84_2025-09-27.geojson" und in uMap impertieren
-- Beschreibung und Popupform von der vorherigen Version übernehmen
-- Farben und Linienart sind in den allgemeinen Karteneinstellung unter "Bedingte Stilregeln" je Status eingestellt
+## Von OSM importieren
 
 
+## Daten aus dem Open Data Portal importieren
 
-- uMap Karte Direktlink: https://umap.openstreetmap.de/de/map/radlogistik-munichways-cargo_108462
-- uMap Karte Kurzlink: https://www.munichways.de/karte-radlogistik/
+1. **Quelle öffnen**  
+   [Open Data Portal München](https://opendata.muenchen.de/dataset/opendata_ruhver_parkseiten_laden_liefern_leisten/resource/c84fc97a-4639-4aa4-97e5-6fcf896ada26)  
+
+   Das Portal liefert GeoJSON im Koordinatensystem **EPSG:25832 (UTM)**.  
+   uMap benötigt jedoch **WGS84 (EPSG:4326)** – sonst bleibt die Ebene leer.
+
+2. **Korrekte Abfrage**  
+   - Original-Link:  
+     ```
+     http://geoportal.muenchen.de/geoserver/mor_wfs/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=mor_wfs:opendata_ruhver_parkseiten_laden_liefern_leisten&outputFormat=application/json
+     ```
+   - Ergänzt um `&srsName=EPSG:4326`:  
+     ```
+     https://geoportal.muenchen.de/geoserver/mor_wfs/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=mor_wfs:opendata_ruhver_parkseiten_laden_liefern_leisten&outputFormat=application/json&srsName=EPSG:4326
+     ```
+
+3. **Import in uMap**  
+   - Datei lokal speichern, z. B.:  
+     `Liefer-Laden-Leisten-Geoportal-Muenchen_WGS84_2025-09-27.geojson`  
+   - In uMap importieren.  
+   - Beschreibung und Popup-Form der vorherigen Version übernehmen.  
+   - Farben und Linienart sind unter **Bedingte Stilregeln** (nach Status) hinterlegt.
+
+## **Kartenlinks**  
+   - Direkt: [uMap Radlogistik](https://umap.openstreetmap.de/de/map/radlogistik-munichways-cargo_108462)  
+   - Kurzlink: [munichways.de/karte-radlogistik](https://www.munichways.de/karte-radlogistik/)
+
 
