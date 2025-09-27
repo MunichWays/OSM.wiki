@@ -3,6 +3,8 @@
 Cargobikes (Lastenräder) spielen eine wachsende Rolle in der urbanen Mobilität.  
 Im OpenStreetMap-Kontext werden sie sowohl als **Transportmittel** (z. B. Radverkehrsinfrastruktur, Parkplätze, Sharing-Angebote) als auch als **Kartierungsobjekte** berücksichtigt.
 
+👉 **[Zur Karte Radlogistik – MunichWaysCargo](https://www.munichways.de/karte-radlogistik/)**
+
 ## Mögliche Relevanz in OSM
 - **Infrastruktur:** Abstellanlagen für Lastenräder, Ladezonen, Rampen, Durchfahrtsbreiten.  
 - **Sharing:** Stationen und Anbieter von Cargobike-Sharing.  
@@ -60,8 +62,9 @@ Eine Lieferzone (z. B. vor Geschäften oder in einer Wohnstraße) kann in OSM wi
 - `cargo_bike=designated` → ausdrücklich für Lastenräder vorgesehen.  
 - `capacity:cargo_bike=3` → Anzahl der Stellplätze bzw. Ladeplätze für Cargobikes.
 
-[OSM Verkejrswende Wiki: How_to_map Ladezone](https://wiki.openstreetmap.org/wiki/Verkehrswende-Meetup/Parkraum/How_to_map_a#Ladezone_/_Be-_und_Entladen_frei)
-[Geoportal München Fachdaten: Ruhender verkehr > "Laden, Leisten, Liefern"](https://geoportal.muenchen.de/portal/master/?Map/layerIds=851e75b3-b26e-4e19-b3fe-682abb034756,mor_wfs:opendata_ruhver_mim_fahrverbot_poly,mor_wfs:opendata_ruhver_parkseiten_laden_liefern_leisten&visibility=true,true,true&transparency=0,0,0&Map/center=[690927.4601170147,5335001.683489757]&Map/zoomLevel=6)
+- [OSM Verkejrswende Wiki: How_to_map Ladezone](https://wiki.openstreetmap.org/wiki/Verkehrswende-Meetup/Parkraum/How_to_map_a#Ladezone_/_Be-_und_Entladen_frei)
+- [Karte: Geoportal München Fachdaten: Ruhender verkehr > "Laden, Leisten, Liefern"](https://geoportal.muenchen.de/portal/master/?Map/layerIds=851e75b3-b26e-4e19-b3fe-682abb034756,mor_wfs:opendata_ruhver_mim_fahrverbot_poly,mor_wfs:opendata_ruhver_parkseiten_laden_liefern_leisten&visibility=true,true,true&transparency=0,0,0&Map/center=[690927.4601170147,5335001.683489757]&Map/zoomLevel=6)
+- [opendata_ruhver_parkseiten_laden_liefern_leisten](https://opendata.muenchen.de/dataset/opendata_ruhver_parkseiten_laden_liefern_leisten)
 
 
 # Restriktionen
