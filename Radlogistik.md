@@ -25,8 +25,8 @@ Im OpenStreetMap-Kontext werden sie sowohl als **Transportmittel** (z. B. Radver
 
 Lieferplätze für Lastenräder können auch mit den `parking:lane`-Tags erfasst werden.  Das eignet sich, wenn die Lieferzone Teil einer Parkreihe am Straßenrand ist.
 
-- `parking:lane:right` = `delivery`
-- `parking:condition:right` = `delivery`
+- `parking:lane:right` = `delivery` (Klassisches Schema)
+- `parking:condition:right` = `delivery` (Streetside Parking Schema)
 - `capacity:parking:lane:right:cargo_bike` = `2`
 - `cargo_bike`= `designated`
 - `capacity:cargo_bike`= `3`
@@ -93,6 +93,58 @@ out tags geom;
 # How to uMap Karte Radlogistik MunichWaysCargo
 
 ## Von OSM importieren
+
+```
+[out:json][timeout:180];
+
+// --- Suchgebiet: München
+{{geocodeArea:München}}->.a;
+
+// ==================================================
+// 1) Lieferzonen am Fahrbahnrand
+// ==================================================
+
+// Klassisches Schema
+(
+  way(area.a)["parking:lane:left"="delivery"];
+  way(area.a)["parking:lane:right"="delivery"];
+  way(area.a)["parking:lane:both"="delivery"];
+
+  way(area.a)["parking:condition:left"="delivery"];
+  way(area.a)["parking:condition:right"="delivery"];
+  way(area.a)["parking:condition:both"="delivery"];
+)->.classic;
+
+// Streetside Parking Schema
+(
+  way(area.a)["parking:both:access"="delivery"];
+  way(area.a)["parking:left:access"="delivery"];
+  way(area.a)["parking:right:access"="delivery"];
+)->.streetside;
+
+// ==================================================
+// 2) Separate Fläche oder Punkt als Ladezone
+// ==================================================
+(
+  node(area.a)["amenity"="parking"]["access"="delivery"];
+  way(area.a)["amenity"="parking"]["access"="delivery"];
+  relation(area.a)["amenity"="parking"]["access"="delivery"];
+)->.ladeflaeche;
+
+// ==================================================
+// 3) Separate Straße als Lieferzone
+// ==================================================
+(
+  way(area.a)["highway"="service"]["service"="loading_area"]["access"="delivery"];
+  relation(area.a)["highway"="service"]["service"="loading_area"]["access"="delivery"];
+)->.lieferstrasse;
+
+// ==================================================
+// Alles zusammen ausgeben
+// ==================================================
+(.classic; .streetside; .ladeflaeche; .lieferstrasse;);
+out tags geom;
+```
 
 
 ## Daten aus dem Open Data Portal importieren
