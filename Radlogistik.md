@@ -19,6 +19,13 @@ Im OpenStreetMap-Kontext werden sie sowohl als **Transportmittel** (z. B. Radver
 
 👉 [Wiki Openstreetmap Cargobike](https://wiki.openstreetmap.org/wiki/Cargobike)
 
+# Lastenradparken
+
+- `amenity=bicycle_parking`
+- `bicycle_parking=stands`
+- `capacity=13`
+- `capacity:cargo_bike=3` (mit Every Door App als workaround unter description eintragen)
+
 # Lieferzonen
 
 ## 1. Lieferzone am Fahrbahnrand
@@ -41,10 +48,10 @@ Lieferplätze für Lastenräder können auch mit den `parking:lane`-Tags erfasst
 Zum Beispiel Parkbucht zwischen Baumreigen
 Be- und Entladen frei
 Möglich als Punkt, Fläche
-- amenity=parking
-- access=delivery
-- orientation=parallel ...
-- restriction=loading_only 
+- `amenity=parking`
+- `access=delivery`
+- `orientation=parallel` ...
+- `restriction=loading_only` 
 - `cargo_bike=designated` → ausdrücklich für Lastenräder vorgesehen.  
 - `capacity:cargo_bike=3` → Anzahl der Stellplätze bzw. Ladeplätze für Cargobikes.
 
