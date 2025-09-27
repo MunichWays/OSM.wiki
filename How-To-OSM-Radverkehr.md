@@ -1,3 +1,18 @@
+# Fahrradabstellanlagen
+## Every Door App
+So kannst du mitmachen
+Das Mitmachen ist ganz einfach – du brauchst kein Vorwissen, nur ein Smartphone:
+
+- [App Every Door](https://every-door.app/?utm_source=chatgpt.com) installieren
+- Unterwegs fehlende Fahrradabstellplätze hinzufügen oder vorhandene ergänzen
+- Hochladen – beim ersten Mal bei OpenStreetMap anmelden oder kostenlos registrieren
+
+**OSM Tags:**
+- `amenity=bicycle_parking`
+- `bicycle_parking=stands`
+- `capacity=13`
+- `capacity:cargo_bike=3` (mit Every Door App als workaround unter description eintragen)
+
 # Fehlende OSM Strecken finden
 
 ## mit RadlNavi
