@@ -146,8 +146,9 @@ out tags geom;
 out tags geom;
 ```
 
-
 ## Daten aus dem Open Data Portal importieren
+
+### eingeschränktes Parkverbot Laden Liefern Leisten
 
 1. **Quelle öffnen**  
    [Open Data Portal München](https://opendata.muenchen.de/dataset/opendata_ruhver_parkseiten_laden_liefern_leisten/resource/c84fc97a-4639-4aa4-97e5-6fcf896ada26)  
@@ -172,6 +173,11 @@ out tags geom;
    - In uMap importieren.  
    - Beschreibung und Popup-Form der vorherigen Version übernehmen.  
    - Farben und Linienart sind unter **Bedingte Stilregeln** (nach Status) hinterlegt.
+
+### Lastenradparken
+https://opendata.muenchen.de/dataset/opendata_ruhver_lastenradparken_line
+
+http://geoportal.muenchen.de/geoserver/mor_wfs/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=mor_wfs:opendata_ruhver_lastenradparken_line&outputFormat=application/json&srsName=EPSG:4326
 
 ## **Kartenlinks**  
    - Direkt: [uMap Radlogistik](https://umap.openstreetmap.de/de/map/radlogistik-munichways-cargo_108462)  
