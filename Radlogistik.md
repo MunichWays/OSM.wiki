@@ -114,7 +114,8 @@ out tags geom;
      ```
 
 3. **Import in uMap**  
-   - Datei lokal speichern, z. B.:  
+   - [Inhalt vom ergänzten Link oben](https://geoportal.muenchen.de/geoserver/mor_wfs/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=mor_wfs:opendata_ruhver_parkseiten_laden_liefern_leisten&outputFormat=application/json&srsName=EPSG:4326
+) aufrufen, alles kopieren und lokal speichern, z. B.:  
      `Liefer-Laden-Leisten-Geoportal-Muenchen_WGS84_2025-09-27.geojson`  
    - In uMap importieren.  
    - Beschreibung und Popup-Form der vorherigen Version übernehmen.  
