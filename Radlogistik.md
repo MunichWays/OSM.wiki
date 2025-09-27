@@ -26,6 +26,8 @@ Im OpenStreetMap-Kontext werden sie sowohl als **Transportmittel** (z. B. Radver
 - `capacity=13`
 - `capacity:cargo_bike=3` (mit Every Door App als workaround unter description eintragen)
 
+👉 [Unterwegs mit der App Every Door OSM ergänzen](https://github.com/MunichWays/OSM/wiki/How-To-OSM-Radverkehr#every-door-app)
+
 # Lieferzonen
 
 ## 1. Lieferzone am Fahrbahnrand
