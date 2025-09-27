@@ -32,7 +32,7 @@ Im OpenStreetMap-Kontext werden sie sowohl als **Transportmittel** (z. B. Radver
 
 Lieferplätze für Lastenräder können auch mit den `parking:lane`-Tags erfasst werden.  Das eignet sich, wenn die Lieferzone Teil einer Parkreihe am Straßenrand ist.
 
-- `parking:condition:right` = `delivery` (Streetside Parking Schema), wir nutzen nicht die Alternative `parking:lane:right` = `delivery` (Klassisches Schema)
+- `parking:condition:right` = `delivery` (Streetside Parking Schema) oder `parking:lane:right` = `delivery` (Klassisches Schema)
 - `capacity:parking:lane:right` = `5` (Kfz-Stellplätze)
 - `capacity:parking:lane:right:cargo_bike` = `2` (Spezialfall Lastenräder)
 - `cargo_bike`= `designated`
