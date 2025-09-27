@@ -101,6 +101,44 @@ out tags geom;
 
 ## Von OSM importieren
 
+### Lastenradparken
+
+```
+[out:json][timeout:180];
+
+// --- Suchgebiet: München
+{{geocodeArea:München}}->.a;
+
+// A) Exklusive/typisierte Cargobike-Stellplätze
+(
+  node(area.a)["amenity"="bicycle_parking"]["bicycle_parking"="cargo_bike"];
+  way(area.a)["amenity"="bicycle_parking"]["bicycle_parking"="cargo_bike"];
+  relation(area.a)["amenity"="bicycle_parking"]["bicycle_parking"="cargo_bike"];
+)->.type_cargo;
+
+// B) Abstellanlagen mit separater Cargobike-Kapazität
+(
+  node(area.a)["amenity"="bicycle_parking"]["capacity:cargo_bike"];
+  way(area.a)["amenity"="bicycle_parking"]["capacity:cargo_bike"];
+  relation(area.a)["amenity"="bicycle_parking"]["capacity:cargo_bike"];
+)->.cap_cargo;
+
+// C) Abstellanlagen mit Attribut cargo_bike=*
+(
+  node(area.a)["amenity"="bicycle_parking"]["cargo_bike"~"^(yes|designated|only)$", i];
+  way(area.a)["amenity"="bicycle_parking"]["cargo_bike"~"^(yes|designated|only)$", i];
+  relation(area.a)["amenity"="bicycle_parking"]["cargo_bike"~"^(yes|designated|only)$", i];
+)->.attr_cargo;
+
+// --- Alles zusammen
+(.type_cargo; .cap_cargo; .attr_cargo;);
+out tags geom;
+```
+
+
+### Lieferparkplätze allgemein
+exclusives Parken für Lieververkehr
+
 ```
 [out:json][timeout:180];
 
