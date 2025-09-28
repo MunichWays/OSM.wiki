@@ -11,7 +11,8 @@ Das Mitmachen ist ganz einfach – du brauchst kein Vorwissen, nur ein Smartphon
 - `amenity=bicycle_parking`
 - `bicycle_parking=stands`
 - `capacity=13`
-- `capacity:cargo_bike=3` (mit Every Door App als workaround unter description eintragen)
+- `capacity:cargo_bike=3` - mit Every Door App als workaround unter description eintragen
+- `cargo_bike=yes/designated` - yes wenn genug Platz an normalen Abstellanlagen ist, designated, wenn extra ausgewiesenen Plätze bestehen
 
 # Fehlende OSM Strecken finden
 
