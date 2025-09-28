@@ -134,8 +134,15 @@ out tags geom;
   relation(area.a)["amenity"="bicycle_parking"]["cargo_bike"~"^(yes|designated|only)$", i];
 )->.attr_cargo;
 
+// D) Beschreibung enthält "cargo_bike" (woraround für Every Door App)
+(
+  node(area.a)["amenity"="bicycle_parking"]["description"~"cargo_bike", i];
+  way(area.a)["amenity"="bicycle_parking"]["description"~"cargo_bike", i];
+  relation(area.a)["amenity"="bicycle_parking"]["description"~"cargo_bike", i];
+)->.desc_cargo;
+
 // --- Alles zusammen
-(.type_cargo; .cap_cargo; .attr_cargo;);
+(.type_cargo; .cap_cargo; .attr_cargo; .desc_cargo;);
 out tags geom;
 ```
 
