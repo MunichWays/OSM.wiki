@@ -143,7 +143,8 @@ out tags geom;
 
 // --- Alles zusammen
 (.type_cargo; .cap_cargo; .attr_cargo; .desc_cargo;);
-out tags geom;
+// auch Linien und Flächen als Punkt für uMap
+out tags center;
 ```
 
 
