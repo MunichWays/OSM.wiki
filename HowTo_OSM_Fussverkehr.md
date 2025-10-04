@@ -82,6 +82,16 @@ rel["boundary"="administrative"]["admin_level"="9"]["name"="Neuhausen-Nymphenbur
 // gesamte Geometrie ausgeben
 out geom;
 ```
+uMap Einstellungen:
+- Farbe der Füllung: weiß
+- Deckkraft: 0
+- Pop-Up Form:
+```
+# {official_name}
+OSM admin_level: {admin_level}
+[[https://github.com/MunichWays/OSM/wiki/Nachbarschaftsviertel-(Definition)|Grenzen - Definitionen]]
+
+```
 ### Overpassturbo Sitzbänke je Bezirk
 ```
 [out:json][timeout:180];
@@ -97,6 +107,20 @@ out geom;
 
 // als Punkte ausgeben (auch für ways/relations)
 out tags center;
+```
+uMap Einstellungen:
+- Farbe der Füllung: weiß
+- Deckkraft: 0
+- Pop-Up Form:
+```
+{amenity} {highway}
+{material} - {colour}
+Sitzplätze: {seats}
+Rückenlehne: {bachrest} - Armlehne: {armrest}
+Beleuchtet: {lit} - Überdacht: {shelter}
+{name}
+{description}
+[[https://github.com/MunichWays/OSM/wiki/HowTo_OSM_Fussverkehr|HowTo OSM Fussverkehr]]
 ```
 ### Dynamische URL je Bezirk
 Hier muss die richtige Area-ID für den Bezirk verwendet werden (frage chatGPT)
