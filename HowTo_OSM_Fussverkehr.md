@@ -54,7 +54,7 @@ Zu den erfassten Sitzmöglichkeiten zählen:
 - `parklet` – kleine Aufenthaltsfläche im Straßenraum  
 - konsumfreie **Schanigärten / Grätzloasen**
 
-## uMap Karte
+## uMap Karte Heatmap Sitzbänke
 ### Dynamisch ladende OSM Daten
 funktionierende Abfrage Sitzbänke:
 OSM-XML (empfohlen für uMap „Format: OSM“)
@@ -62,10 +62,51 @@ OSM-XML (empfohlen für uMap „Format: OSM“)
 - Format: OSM
 - URL:
 `https://overpass-api.de/api/interpreter?data=[out:xml][timeout:60];(node["amenity"="bench"]({south},{west},{north},{east});way["amenity"="bench"]({south},{west},{north},{east});relation["amenity"="bench"]({south},{west},{north},{east});node["highway"="bus_stop"]["bench"!="no"]({south},{west},{north},{east});way["highway"="bus_stop"]["bench"!="no"]({south},{west},{north},{east});relation["highway"="bus_stop"]["bench"!="no"]({south},{west},{north},{east}););out tags center qt;`
+
+### Einstellungen
 - Ausgelagerte Daten: Dynamisch > ON
 -Ebenentyp → Heatmap aktivieren
 - Radius der Heatmap: 65 - optisch ungefähr. Das geht nicht genau auf 80 oder 100 Meter, weil unterschiedlich je Zoomstufe.
 - Erweiterte Optionen: Zoomstufe von 14 bis maximal (25?) - wichtig für die ohnehin schon schwache Ladegeschwindigkeit.
+
+## Karte je Bezirk
+Für bessere Performance eine eigene Karte je Bezirk
+
+### Overpassturbo Stadtbezirk
+```
+[out:json][timeout:60];
+
+// Stadtbezirk 09 Neuhausen-Nymphenburg
+rel["boundary"="administrative"]["admin_level"="9"]["name"="Neuhausen-Nymphenburg"];
+
+// gesamte Geometrie ausgeben
+out geom;
+```
+### Overpassturbo Sitzbänke je Bezirk
+```
+[out:json][timeout:180];
+
+// Stadtbezirk als Area
+{{geocodeArea:Neuhausen-Nymphenburg}}->.a;
+
+// Sitzgelegenheiten + Bushaltestellen (ohne bench=no)
+(
+  nwr(area.a)["amenity"="bench"];
+  nwr(area.a)["highway"="bus_stop"]["bench"!="no"];
+);
+
+// als Punkte ausgeben (auch für ways/relations)
+out tags center;
+```
+### Dynamische URL je Bezirk
+Hier muss die richtige Area-ID für den Bezirk verwendet werden (frage chatGPT)
+```
+https://overpass-api.de/api/interpreter?data=%5Bout%3Axml%5D%5Btimeout%3A60%5D%3Barea(3600056390)-%3E.a%3B(nwr(area.a)%5B%22amenity%22%3D%22bench%22%5D%3Bnwr(area.a)%5B%22highway%22%3D%22bus_stop%22%5D%5B%22bench%22!%3D%22no%22%5D%3B)%3Bout%20tags%20center%20qt%3B
+```
+
+BA12: ID 3600056390
+BA09 ID 3600054387
+- siehe https://www.munichways.de/bezirksausschuesse/#toggle-id-12
 
 ---
 
