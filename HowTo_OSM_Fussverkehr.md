@@ -55,9 +55,11 @@ OSM-XML (empfohlen für uMap „Format: OSM“)
 - uMap → Layer → Remote data
 - Format: OSM
 - URL:
-`https://overpass-api.de/api/interpreter?data=[out:xml][timeout:60];(node["amenity"="bench"]({south},{west},{north},{east});way["amenity"="bench"]({south},{west},{north},{east});relation["amenity"="bench"]({south},{west},{north},{east}););out tags center qt;`
+`https://overpass-api.de/api/interpreter?data=[out:xml][timeout:60];(node["amenity"="bench"]({south},{west},{north},{east});way["amenity"="bench"]({south},{west},{north},{east});relation["amenity"="bench"]({south},{west},{north},{east});node["highway"="bus_stop"]["bench"!="no"]({south},{west},{north},{east});way["highway"="bus_stop"]["bench"!="no"]({south},{west},{north},{east});relation["highway"="bus_stop"]["bench"!="no"]({south},{west},{north},{east}););out tags center qt;`
 - Ausgelagerte Daten: Dynamisch > ON
 -Ebenentyp → Heatmap aktivieren
+- Radius der Heatmap: 65 - optisch ungefähr. Das geht nicht genau auf 80 oder 100 Meter, weil unterschiedlich je Zoomstufe.
+- Erweiterte Optionen: Zoomstufe von 14 bis maximal (25?) - wichtig für die ohnehin schon schwache Ladegeschwindigkeit.
 
 ---
 
