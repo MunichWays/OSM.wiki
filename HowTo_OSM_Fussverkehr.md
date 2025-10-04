@@ -48,6 +48,17 @@ Zu den erfassten Sitzmöglichkeiten zählen:
 - `parklet` – kleine Aufenthaltsfläche im Straßenraum  
 - konsumfreie **Schanigärten / Grätzloasen**
 
+## uMap Karte
+### Dynamisch ladende OSM Daten
+funktionierende Abfrage Sitzbänke:
+OSM-XML (empfohlen für uMap „Format: OSM“)
+- uMap → Layer → Remote data
+- Format: OSM
+- URL:
+`https://overpass-api.de/api/interpreter?data=[out:xml][timeout:60];(node["amenity"="bench"]({south},{west},{north},{east});way["amenity"="bench"]({south},{west},{north},{east});relation["amenity"="bench"]({south},{west},{north},{east}););out tags center qt;`
+- Ausgelagerte Daten: Dynamisch > ON
+-Ebenentyp → Heatmap aktivieren
+
 ---
 
 ✨ **Jede eingetragene Bank hilft Menschen, die zu Fuß unterwegs sind, und macht unsere Städte lebenswerter.**
