@@ -35,6 +35,12 @@ Viele Ältere und Personen mit Mobilitätseinschränkungen sind sogar auf Sitzm�
 
 Dazu brauchst du **kein Vorwissen** – nur Spaß am Mitmachen im „digitalen Spielplatz“ OpenStreetMap.
 
+Einfache Heatmap zum Lücken erkennen: [Sitzbänke Heatmap](https://umap.openstreetmap.de/de/map/sitzbanke-heatmap_109661)
+
+![Sitzbaenke-Schlachhofviertel-vorher-nachher](https://www.munichways.de/wp-content/uploads/2025/08/Sitzbaenke-Schlachhofviertel-vorher-nachher.png)
+
+Tipp: auch an Bushaltestellen die Bänke separat eintragen.
+
 ---
 
 ## Für OSM-Expert:innen und Interessierte – verwendete Keys
