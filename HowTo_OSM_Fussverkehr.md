@@ -23,7 +23,7 @@ Viele Ältere und Personen mit Mobilitätseinschränkungen sind sogar auf Sitzm�
 2. Unterwegs fehlende Bänke oder Sitzgelegenheiten hinzufügen oder vorhandene ergänzen  
 3. Hochladen – beim ersten Mal einfach bei OSM anmelden oder einen Account registrieren  
 
-👉 Bitte nehmt euch kurz die Zeit und legt einen **kostenlosen OSM-Account** an. Danach ist das Eintragen mit der App Every Door ganz einfach!
+👉 Bitte nehmt euch kurz die Zeit und legt einen **[kostenlosen OSM-Account](https://www.openstreetmap.org/user/new)** an. Danach ist das Eintragen mit der App Every Door ganz einfach!
 
 - [Schritt-für-Schritt-Anleitung mit Bildern](https://boeschcloud.plepe.at/index.php/s/zJGBzpQ3e8BkBw5)
 
