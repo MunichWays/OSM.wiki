@@ -73,6 +73,8 @@ out skel qt;
 
 # bicycle_parking
 
+[How-To-OSM-Radverkehr Fahrradabstellanlagen](https://github.com/MunichWays/OSM/wiki/How-To-OSM-Radverkehr#fahrradabstellanlagen)
+
 ```python
 [out:json][timeout:25];
 (
