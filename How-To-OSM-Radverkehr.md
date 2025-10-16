@@ -18,6 +18,8 @@ Das Mitmachen ist ganz einfach – du brauchst kein Vorwissen, nur ein Smartphon
 
 👉 [Unterwegs mit der App Every Door OSM ergänzen](https://github.com/MunichWays/OSM/wiki/How-To-OSM-Radverkehr#every-door-app)
 
+[Overpass-turbo Abfrage bicycle_parking](https://github.com/MunichWays/OSM/wiki/Overpass-turbo#bicycle_parking)
+
 # Fehlende OSM Strecken finden
 
 ## mit RadlNavi
