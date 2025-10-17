@@ -11,13 +11,17 @@ Das Mitmachen ist ganz einfach – du brauchst kein Vorwissen, nur ein Smartphon
 - `amenity=bicycle_parking`
 - `bicycle_parking=stands` - mit Bügel zur Sicherung oder `bicycle_parking=floor` ohne Sicherungsmöglichkeit 
 - `capacity=13` (ein Bügel entspricht `capacity=2`)
-- `capacity:cargo_bike=3` - mit Every Door App als workaround unter description eintragen
-- `cargo_bike=yes` - wenn genug Platz an normalen Abstellanlagen ist.
-- `cargo_bike=designated` (Zusatzzeichen 1010-69)
 - `covered=yes` - vor Regen geschützt
 
-👉 [Unterwegs mit der App Every Door OSM ergänzen](https://github.com/MunichWays/OSM/wiki/How-To-OSM-Radverkehr#every-door-app)
+Mit Every Door App als zusätzliche Felder:
+- "*Mehr...*" und dann Symbol oben rechts, dort "*Attribut hinzufügen*". 
+- `capacity:cargo_bike=3`
+- `cargo_bike=yes` - wenn genug Platz an normalen Abstellanlagen ist.
+- `cargo_bike=designated` (Zusatzzeichen 1010-69)
 
+Oder als Workaround unter Description eintragen (wird beim nächsten Eintrag übernommen, ggf. anpassen!)
+
+👉 [Wiki Radlogistik](https://github.com/MunichWays/OSM/wiki/Radlogistik)
 [Overpass-turbo Abfrage bicycle_parking](https://github.com/MunichWays/OSM/wiki/Overpass-turbo#bicycle_parking)
 
 # Fehlende OSM Strecken finden
