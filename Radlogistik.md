@@ -134,7 +134,7 @@ out tags geom;
   relation(area.a)["amenity"="bicycle_parking"]["cargo_bike"~"^(yes|designated|only)$", i];
 )->.attr_cargo;
 
-// D) Beschreibung enthält "cargo_bike" (woraround für Every Door App)
+// D) Beschreibung enthält "cargo_bike" (workaround für Every Door App)
 (
   node(area.a)["amenity"="bicycle_parking"]["description"~"cargo_bike", i];
   way(area.a)["amenity"="bicycle_parking"]["description"~"cargo_bike", i];
@@ -147,6 +147,23 @@ out tags geom;
 out tags center;
 ```
 
+Decription-Einträge finden und in OSM in korrekten Tag übertragen
+
+```
+[out:json][timeout:180];
+// --- Suchgebiet: München
+{{geocodeArea:München}}->.a;
+// Beschreibung enthält "cargo_bike" (workaround für Every Door App)
+(
+  node(area.a)["amenity"="bicycle_parking"]["description"~"cargo_bike", i];
+  way(area.a)["amenity"="bicycle_parking"]["description"~"cargo_bike", i];
+  relation(area.a)["amenity"="bicycle_parking"]["description"~"cargo_bike", i];
+)->.desc_cargo;
+// --- Alles zusammen
+(.desc_cargo;);
+// auch Linien und Flächen als Punkt für uMap
+out tags center;
+``` 
 
 ### Lieferparkplätze allgemein
 exclusives Parken für Lieververkehr
