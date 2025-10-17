@@ -103,6 +103,9 @@ out tags geom;
 
 # How to uMap Karte Radlogistik MunichWaysCargo
 
+1. vollständiges Backup lokal speichern: Symbol links "Teilen und Herunterladen" > vollständiges Backup
+- Kurzlink zu Karte: [munichways.de/karte-radlogistik](https://www.munichways.de/karte-radlogistik/)
+
 ## Von OSM importieren
 
 ### Lastenradparken
@@ -165,6 +168,18 @@ Decription-Einträge finden und in OSM in korrekten Tag übertragen
 out tags center;
 ``` 
 
+#### Pop-Up Vorlage uMap
+``` 
+# Tag Cargo_bike
+Einrichtung : {amenity}
+Anzahl Lastenräder: {capacity:cargo_bike}
+Anzahl Fahrräder: {capacity}
+[[https://wiki.openstreetmap.org/wiki/DE:Key:cargo_bike|cargo_bike]]: {cargo_bike}
+[[https://wiki.openstreetmap.org/wiki/DE:Tag:amenity%3Dbicycle_parking|OSM Fahrradabstellanlage]]  
+{description}
+[[https://github.com/MunichWays/OSM/wiki/How-To-OSM-Radverkehr|➡️ OSM Anleitung im Wiki]]
+{{https://www.munichways.de//img/legende/Verkehrszeichen-Lastenradparken.jpg|100}}
+``` 
 ### Lieferparkplätze allgemein
 exclusives Parken für Lieververkehr
 
