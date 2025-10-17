@@ -171,11 +171,10 @@ out tags center;
 #### Pop-Up Vorlage uMap
 ``` 
 # Tag Cargo_bike
-Einrichtung : {amenity}
+[[https://wiki.openstreetmap.org/wiki/DE:Tag:amenity%3Dbicycle_parking|Einrichtung]]  : {amenity}
 Anzahl Lastenräder: {capacity:cargo_bike}
 Anzahl Fahrräder: {capacity}
 [[https://wiki.openstreetmap.org/wiki/DE:Key:cargo_bike|cargo_bike]]: {cargo_bike}
-[[https://wiki.openstreetmap.org/wiki/DE:Tag:amenity%3Dbicycle_parking|OSM Fahrradabstellanlage]]  
 {description}
 [[https://github.com/MunichWays/OSM/wiki/How-To-OSM-Radverkehr|➡️ OSM Anleitung im Wiki]]
 {{https://www.munichways.de//img/legende/Verkehrszeichen-Lastenradparken.jpg|100}}
