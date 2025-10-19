@@ -254,9 +254,10 @@ out tags geom;
      https://geoportal.muenchen.de/geoserver/mor_wfs/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=mor_wfs:opendata_ruhver_parkseiten_laden_liefern_leisten&outputFormat=application/json&srsName=EPSG:4326
      ```
 
+
 3. **Import in uMap**  
    - [Inhalt vom ergänzten Link oben](https://geoportal.muenchen.de/geoserver/mor_wfs/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=mor_wfs:opendata_ruhver_parkseiten_laden_liefern_leisten&outputFormat=application/json&srsName=EPSG:4326
-) aufrufen, alles kopieren und lokal speichern, z. B.:  
+) aufrufen (wenn beim ersten Aufruf eine Fehlermeldung erscheint nochmal aktualisieren), alles kopieren und lokal speichern, z. B.:  
      `Laden-Liefern-Leisten-Geoportal-Muenchen_2025-09-27.geojson`  
    - In uMap importieren.  
    - Beschreibung und Popup-Form der vorherigen Version übernehmen.  
