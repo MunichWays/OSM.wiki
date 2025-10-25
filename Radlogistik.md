@@ -42,7 +42,7 @@ Wie lauten die OSM Tags für:
 - **Schild** Absolutes Haltverbot: "werktags 7-20 h", "Lieferverkehr frei", "werktags 20-23 h" Bewohner mit Parkausweis Franziskanerstraße frei"
 
 ```
-parking:lane:right=no_parking
+parking:lane:right=no_parking order parking:lane:left oder parking:lane:both
 parking:condition:right=no_stopping @ (Mo-Fr 07:00-20:00);residents @ (Mo-Fr 20:00-23:00)
 parking:condition:right:residents=zone_Franziskanerstraße
 parking:condition:right:delivery=yes
