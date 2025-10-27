@@ -123,14 +123,36 @@ Beleuchtet: {lit} - Überdacht: {shelter}
 [[https://github.com/MunichWays/OSM/wiki/HowTo_OSM_Fussverkehr|HowTo OSM Fussverkehr]]
 ```
 ### Dynamische URL je Bezirk
-Hier muss die richtige Area-ID für den Bezirk verwendet werden (frage chatGPT)
+Hier muss die richtige Area-ID für den Bezirk verwendet werden
 ```
 https://overpass-api.de/api/interpreter?data=%5Bout%3Axml%5D%5Btimeout%3A60%5D%3Barea(3600056390)-%3E.a%3B(nwr(area.a)%5B%22amenity%22%3D%22bench%22%5D%3Bnwr(area.a)%5B%22highway%22%3D%22bus_stop%22%5D%5B%22bench%22!%3D%22no%22%5D%3B)%3Bout%20tags%20center%20qt%3B
 ```
 
-BA12: ID 3600056390
-BA09 ID 3600054387
-- siehe https://www.munichways.de/bezirksausschuesse/#toggle-id-12
+- BA01: 55454 = Barea(3600055454)
+- BA02: 55563 = Barea(3600055563)
+- BA03: 55598 = Barea(3600055598)
+- BA04: 55644 = Barea(3600055644)
+- BA05: 55688 = Barea(3600055688)
+- BA06: 55718 = Barea(3600055718)
+- BA07: 55735 = Barea(3600055735)
+- BA08: 55749 = Barea(3600055749)
+- BA09: 54387 = Barea(3600054387), siehe https://www.munichways.de/bezirksausschuesse/#toggle-id-12
+- BA10: 55800 = Barea(3600055800)
+- BA11: 55845 = Barea(3600055845)
+- BA12: 56390 = Barea(3600056390), https://www.munichways.de/bezirksausschuesse/#toggle-id-12
+- BA13: 55914 = Barea(3600055914)
+- BA14: 55960 = Barea(3600055960)
+- BA15: 56012 = Barea(3600056012)
+- BA16: 56081 = Barea(3600056081)
+- BA17: 56143 = Barea(3600056143)
+- BA18: 56395 = Barea(3600056395), https://www.munichways.de/bezirksausschuesse/#toggle-id-18
+- BA19: 56184 = Barea(3600056184)
+- BA20: 56224 = Barea(3600056224)
+- BA21: 56267 = Barea(3600056267)
+- BA22: 56303 = Barea(3600056303)
+- BA23: 56338 = Barea(3600056338)
+- BA24: 56364 = Barea(3600056364)
+- BA25: 54374 = Barea(3600054374)
 
 ---
 
