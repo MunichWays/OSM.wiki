@@ -68,11 +68,22 @@ Ladezone. Impliziert, dass Parken nicht erlaubt ist, aber Fahrzeuge zum Ein- und
 
 Alle Details: [Helfer_bei_der_Aktualisierung_veralteter_parking:lane=*_und_parking:condition=*-Daten](https://wiki.openstreetmap.org/wiki/DE:Street_parking#Helfer_bei_der_Aktualisierung_veralteter_parking:lane=*_und_parking:condition=*-Daten)
 
-
-#### Erklärung
-- `parking:lane:right=delivery` → am rechten Fahrbahnrand ist die Nutzung für Lieferzwecke vorgesehen.  
-- `parking:condition:right=delivery` → bestätigt die Parkregel (Lieferverkehr).  
-- `capacity:parking:lane:right:cargo_bike=2` → es gibt zwei Stellplätze für Cargobikes.  
+Seit Dezember 2022 gibt es ein neues Schema, veraltete Tags finden:
+```
+[out:json];
+(
+  // falsch:  parking:lane...
+  // richtig: parking:<side>=lane
+  way[~"^parking:lane.*$"~"."]({{bbox}});
+  
+// falsch:  parking:condition...
+// richtig: parking:<side>:condition...  
+  way[~"^parking:condition.*$"~"."]({{bbox}});
+);
+out body;
+>;
+out skel qt;
+```
 
 ## 2. separate Fläche oder Punkt als Ladezone
 Zum Beispiel Parkbucht zwischen Baumreigen
