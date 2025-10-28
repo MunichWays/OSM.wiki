@@ -46,6 +46,8 @@ Wie lauten die OSM Tags für:
      width="25%">
 [restriction:conditional](https://wiki.openstreetmap.org/wiki/Key:restriction:conditional)
 - `parking:right:restriction:conditional=none @ delivery` plus `;no_stopping @ (Mo-Fr 07:00-20:00);residents @ (Mo-Fr 20:00-23:00)`
+oder `parking:right:restriction:conditional=no_stopping @ (Mo-Sa 07:00-23:00; PH off); none @ (delivery AND Mo-Sa 07:00-20:00; PH off); none @ (residents AND Mo-Sa 20:00-23:00; PH off)` bei beiden kam eine Syntax Warnung in JOSM, ist in Klärung (2025-10-28 Rosenheimer Str)
+
 - `parking:right=lane` auf der Straße oder `parking:right=street_side` im Seitenraum
 - `parking:right:restriction=no_stopping` [restriction](https://wiki.openstreetmap.org/wiki/DE:Key:restriction)
 - `parking:right:zone=Franziskanerstraße` [zone](https://wiki.openstreetmap.org/wiki/Key:zone)
