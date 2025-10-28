@@ -48,7 +48,7 @@ Wie lauten die OSM Tags für:
 - `parking:right:restriction:conditional=none @ delivery` plus `;no_stopping @ (Mo-Fr 07:00-20:00);residents @ (Mo-Fr 20:00-23:00)`
 - `parking:right=lane` auf der Straße oder `parking:right=street_side` im Seitenraum
 - `parking:right:restriction=no_stopping` [restriction](https://wiki.openstreetmap.org/wiki/DE:Key:restriction)
-- `parking:right:zone=zone_Franziskanerstraße` [zone](https://wiki.openstreetmap.org/wiki/Key:zone)
+- `parking:right:zone=Franziskanerstraße` [zone](https://wiki.openstreetmap.org/wiki/Key:zone)
 
 Andere Varianten:
 - parking:right:capacity=3 (3 Stellplätze, selten genutzt, ergibt sich aus der Länge)
