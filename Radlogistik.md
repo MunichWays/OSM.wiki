@@ -41,19 +41,34 @@ Wie lauten die OSM Tags für:
 - **Geoportal**: Parkregel: Absolutes Halteverbot 7-20 Uhr, Bewohnerparken 20-23 Uhr, Wirtschaftsverkehr: Lade- und Lieferbereich (auch temporär), Anzahl: 3
 - **Schild** Absolutes Haltverbot: "werktags 7-20 h", "Lieferverkehr frei", "werktags 20-23 h" Bewohner mit Parkausweis Franziskanerstraße frei"
 
-```
-parking:lane:right=no_parking order parking:lane:left oder parking:lane:both
-parking:condition:right=no_stopping @ (Mo-Fr 07:00-20:00);residents @ (Mo-Fr 20:00-23:00)
-parking:condition:right:residents=zone_Franziskanerstraße
-parking:condition:right:delivery=yes
-capacity:parking:lane:right=3 (3 Kfz-Stellplätze)
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Zusatzzeichen_1026-35_-_Lieferverkehr_frei%2C_StVO_1992.svg" 
+     alt="Schild 1992 Lieferverkehr frei" 
+     width="25%">
+[restriction:conditional](https://wiki.openstreetmap.org/wiki/Key:restriction:conditional)
+- `parking:right:restriction:conditional=none @ delivery`
 
-```
+- `parking:right=lane` auf der Straße oder `parking:right=street_side` im Seitenraum
+- `parking:right:restriction=no_stopping` [restriction](https://wiki.openstreetmap.org/wiki/DE:Key:restriction)
+- `parking:right:restriction:conditional=no_stopping @ (Mo-Fr 07:00-20:00);residents @ (Mo-Fr 20:00-23:00)`
+- `parking:right:zone=zone_Franziskanerstraße` [zone](https://wiki.openstreetmap.org/wiki/Key:zone)
+
 Andere Varianten:
-- `parking:condition:right` = `delivery` (Streetside Parking Schema) oder `parking:lane:right` = `delivery` (Klassisches Schema)
+- parking:right:capacity=3 (3 Stellplätze, selten genutzt, ergibt sich aus der Länge)
 - `capacity:parking:lane:right:cargo_bike` = `2` (Spezialfall Lastenräder)
 - `cargo_bike`= `designated`
 - `capacity:cargo_bike`= `3` (eher genutzt bei Fahrradabstellplätzen)
+
+Nicht in München:
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Hungary_road_sign_H-058.svg" 
+     alt="Hungary_road_sign_H-058" 
+     width="10%">
+
+- parking:side:[restriction](https://wiki.openstreetmap.org/wiki/DE:Key:restriction)=loading_only
+Ladezone. Impliziert, dass Parken nicht erlaubt ist, aber Fahrzeuge zum Ein- und Ausladen oder Ein- und Aussteigen von Mitfahrenden halten können.
+
+
+Alle Details: [Helfer_bei_der_Aktualisierung_veralteter_parking:lane=*_und_parking:condition=*-Daten](https://wiki.openstreetmap.org/wiki/DE:Street_parking#Helfer_bei_der_Aktualisierung_veralteter_parking:lane=*_und_parking:condition=*-Daten)
 
 
 #### Erklärung
