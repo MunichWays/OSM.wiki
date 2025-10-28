@@ -45,11 +45,9 @@ Wie lauten die OSM Tags für:
      alt="Schild 1992 Lieferverkehr frei" 
      width="25%">
 [restriction:conditional](https://wiki.openstreetmap.org/wiki/Key:restriction:conditional)
-- `parking:right:restriction:conditional=none @ delivery`
-
+- `parking:right:restriction:conditional=none @ delivery` plus `;no_stopping @ (Mo-Fr 07:00-20:00);residents @ (Mo-Fr 20:00-23:00)`
 - `parking:right=lane` auf der Straße oder `parking:right=street_side` im Seitenraum
 - `parking:right:restriction=no_stopping` [restriction](https://wiki.openstreetmap.org/wiki/DE:Key:restriction)
-- `parking:right:restriction:conditional=no_stopping @ (Mo-Fr 07:00-20:00);residents @ (Mo-Fr 20:00-23:00)`
 - `parking:right:zone=zone_Franziskanerstraße` [zone](https://wiki.openstreetmap.org/wiki/Key:zone)
 
 Andere Varianten:
