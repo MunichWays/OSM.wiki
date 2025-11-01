@@ -55,43 +55,34 @@ Zu den erfassten Sitzmöglichkeiten zählen:
 - konsumfreie **Schanigärten / Grätzloasen**
 
 ## uMap Karte Heatmap Sitzbänke
-### Dynamisch ladende OSM Daten
-funktionierende Abfrage Sitzbänke:
-OSM-XML (empfohlen für uMap „Format: OSM“)
-- uMap → Layer → Remote data
-- Format: OSM
-- URL:
-`https://overpass-api.de/api/interpreter?data=[out:xml][timeout:60];(node["amenity"="bench"]({south},{west},{north},{east});way["amenity"="bench"]({south},{west},{north},{east});relation["amenity"="bench"]({south},{west},{north},{east});node["highway"="bus_stop"]["bench"!="no"]({south},{west},{north},{east});way["highway"="bus_stop"]["bench"!="no"]({south},{west},{north},{east});relation["highway"="bus_stop"]["bench"!="no"]({south},{west},{north},{east}););out tags center qt;`
 
-### Einstellungen
-- Ausgelagerte Daten: Dynamisch > ON
--Ebenentyp → Heatmap aktivieren
-- Radius der Heatmap: 65 - optisch ungefähr. Das geht nicht genau auf 80 oder 100 Meter, weil unterschiedlich je Zoomstufe.
-- Erweiterte Optionen: Zoomstufe von 14 bis maximal (25?) - wichtig für die ohnehin schon schwache Ladegeschwindigkeit.
+Kartenausschnitt:
+
+```
+https://overpass-api.de/api/interpreter?data=[out:json];(nwr[amenity=bench]({south},{west},{north},{east});nwr[highway=bus_stop][bench!=no]({south},{west},{north},{east}););out center;
+```
+Ergebnis immer als Punkt (out center)
+
+Ganz München:
+```
+https://overpass-api.de/api/interpreter?data=[out:json];nwr[amenity=bench](area:3600062428);out center;
+```
+klappt als fixer Import, nicht dynamisch
+
+dynamisch klappt nicht:
+```
+Neuhausen-Nymphenburg
+vorher:
+https://overpass-api.de/api/interpreter?data=%5Bout%3Axml%5D%5Btimeout%3A60%5D%3Barea(3600056390)-%3E.a%3B(nwr(area.a)%5B%22amenity%22%3D%22bench%22%5D%3Bnwr(area.a)%5B%22highway%22%3D%22bus_stop%22%5D%5B%22bench%22!%3D%22no%22%5D%3B)%3Bout%20tags%20center%20qt%3B
+
+neu klappt auch nicht
+https://overpass-api.de/api/interpreter?data=[out:json];nwr[amenity=bench](area:3600054387);out center;
+https://overpass-api.de/api/interpreter?data=[out:json];nwr[amenity=bench](Barea:3600054387);out center;
+```
 
 ## Karte je Bezirk
 Für bessere Performance eine eigene Karte je Bezirk
 
-### Overpassturbo Stadtbezirk
-```
-[out:json][timeout:60];
-
-// Stadtbezirk 09 Neuhausen-Nymphenburg
-rel["boundary"="administrative"]["admin_level"="9"]["name"="Neuhausen-Nymphenburg"];
-
-// gesamte Geometrie ausgeben
-out geom;
-```
-uMap Einstellungen:
-- Farbe der Füllung: weiß
-- Deckkraft: 0
-- Pop-Up Form:
-```
-# {official_name}
-OSM admin_level: {admin_level}
-[[https://github.com/MunichWays/OSM/wiki/Nachbarschaftsviertel-(Definition)|Grenzen - Definitionen]]
-
-```
 ### Overpassturbo Sitzbänke je Bezirk
 Fix für Historie:
 ```
@@ -123,11 +114,6 @@ Beleuchtet: {lit} - Überdacht: {shelter}
 {description}
 [[https://github.com/MunichWays/OSM/wiki/HowTo_OSM_Fussverkehr|HowTo OSM Fussverkehr]]
 ```
-### Dynamische URL je Bezirk
-Hier muss die richtige Area-ID für den Bezirk verwendet werden
-```
-https://overpass-api.de/api/interpreter?data=%5Bout%3Axml%5D%5Btimeout%3A60%5D%3Barea(3600056390)-%3E.a%3B(nwr(area.a)%5B%22amenity%22%3D%22bench%22%5D%3Bnwr(area.a)%5B%22highway%22%3D%22bus_stop%22%5D%5B%22bench%22!%3D%22no%22%5D%3B)%3Bout%20tags%20center%20qt%3B
-```
 - BA01 Altstadt-Lehel: 55454 = Barea(3600055454)
 - BA02 Ludwigsvorstadt-Isarvorstadt: 55563 = Barea(3600055563)
 - BA03 Maxvorstadt: 55598 = Barea(3600055598)
@@ -154,6 +140,26 @@ https://overpass-api.de/api/interpreter?data=%5Bout%3Axml%5D%5Btimeout%3A60%5D%3
 - BA24 Feldmoching-Hasenbergl: 56364 = Barea(3600056364)
 - BA25 Laim: 54374 = Barea(3600054374)
 ---
+### Overpassturbo Stadtbezirk
+```
+[out:json][timeout:60];
+
+// Stadtbezirk 09 Neuhausen-Nymphenburg
+rel["boundary"="administrative"]["admin_level"="9"]["name"="Neuhausen-Nymphenburg"];
+
+// gesamte Geometrie ausgeben
+out geom;
+```
+uMap Einstellungen:
+- Farbe der Füllung: weiß
+- Deckkraft: 0
+- Pop-Up Form:
+```
+# {official_name}
+OSM admin_level: {admin_level}
+[[https://github.com/MunichWays/OSM/wiki/Nachbarschaftsviertel-(Definition)|Grenzen - Definitionen]]
+
+```
 
 ✨ **Jede eingetragene Bank hilft Menschen, die zu Fuß unterwegs sind, und macht unsere Städte lebenswerter.**
 
