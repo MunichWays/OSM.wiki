@@ -87,17 +87,14 @@ Für bessere Performance eine eigene Karte je Bezirk
 Fix für Historie:
 ```
 [out:json][timeout:180];
-
 // Stadtbezirk als Area
 {{geocodeArea:Neuhausen-Nymphenburg}}->.a;
-
 // Sitzgelegenheiten + Bushaltestellen (ohne bench=no)
 (
   nwr(area.a)["amenity"="bench"];
   nwr(area.a)["highway"="bus_stop"]["bench"!="no"];
-  nwr(area.a)["leisure"="picnic_table"]["bench"!="no"];
+  nwr(area.a)["leisure"="picnic_table"];
 );
-
 // immer als Punkt ausgeben
 out tags center;
 ```
