@@ -95,9 +95,10 @@ Fix für Historie:
 (
   nwr(area.a)["amenity"="bench"];
   nwr(area.a)["highway"="bus_stop"]["bench"!="no"];
+  nwr(area.a)["leisure"="picnic_table"]["bench"!="no"];
 );
 
-// als Punkte ausgeben (auch für ways/relations)
+// immer als Punkt ausgeben
 out tags center;
 ```
 uMap Einstellungen:
