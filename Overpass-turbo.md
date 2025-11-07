@@ -158,7 +158,7 @@ siehe ausführliche Anleitung zu Carto: https://github.com/MunichWays/Carto/wiki
 
 # More Examples 
 
-## Tempo 10, Tempo 20
+## Tempo-10, Tempo-20
 
 ```python
 [out:json][timeout:180];
