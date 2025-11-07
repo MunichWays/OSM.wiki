@@ -158,40 +158,28 @@ siehe ausführliche Anleitung zu Carto: https://github.com/MunichWays/Carto/wiki
 
 # More Examples 
 
-## Tempo 20
+## Tempo 10, Tempo 20
 
 ```python
 [out:json][timeout:180];
-
 // Stadtgebiet laden
 {{geocodeArea:München}}->.a;
-
-// Tempo-20 in allen gängigen Tag-Varianten
+// Tempo-10, Tempo-20
 (
-  // direkte Geschwindigkeitsangabe
+  // direkte Geschwindigkeitsangabe:
   way(area.a)[highway][maxspeed~"^(20|20\\s*km/h)$",i];
+  way(area.a)[highway][maxspeed~"^(10|10\\s*km/h)$",i];
+  // nur in eine Richtung, selten:
   way(area.a)[highway]["maxspeed:forward"~"^(20|20\\s*km/h)$",i];
   way(area.a)[highway]["maxspeed:backward"~"^(20|20\\s*km/h)$",i];
-
-  // bedingte 20 km/h (z. B. zeitweise) – bei Bedarf diese Zeile entfernen
-  way(area.a)[highway]["maxspeed:conditional"~"(^|;|:)\\s*20(\\s*km/h)?\\s*@",i];
-
-  // als Zone getaggt
+  // als Zone getaggt: 
+  //2025 in München am Pasinger Bahnhof:
   way(area.a)[highway]["maxspeed:type"~"DE:zone20"];
+  //2025 Parkplatz Neuherberg Ingoldstädtwer Str:
   way(area.a)[highway]["zone:maxspeed"~"^DE:?20$",i];
-
-  // Relations/Polygone für 20-Zonen
-  relation(area.a)["type"~"^(zone|multipolygon)$"]["zone:maxspeed"~"^DE:?20$",i];
 );
-
 // mit Geometrie ausgeben
 out tags geom;
-
-// Einfache Darstellung
-{{style:
-way { width:3; color:#d9230f; }
-relation { color:#6f42c1; fill-color:#6f42c1; fill-opacity:0.08; }
-}}
 ```
 Result: https://overpass-turbo.eu/s/2arv
 
