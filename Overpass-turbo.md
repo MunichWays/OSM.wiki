@@ -179,7 +179,15 @@ siehe ausführliche Anleitung zu Carto: https://github.com/MunichWays/Carto/wiki
 // mit Geometrie ausgeben
 out tags geom;
 ```
-Result: https://overpass-turbo.eu/s/2arv
+Result: https://overpass-turbo.eu/s/2f8A
+
+uMap url:
+
+- `https://overpass-api.de/api/interpreter?data=[out:json];nwr[maxspeed=10][access!=private][access!=no]({south},{west},{north},{east});out geom;`
+- `https://overpass-api.de/api/interpreter?data=[out:json];nwr[maxspeed=20][access!=private][access!=no]({south},{west},{north},{east});out geom;`
+
+- uMap Karte: https://www.munichways.de/karte-tempo20/
+- Wiki: https://github.com/MunichWays/bike-infrastructure/wiki/Tempo-20
 
 
 ## beschilderten Radrouten
