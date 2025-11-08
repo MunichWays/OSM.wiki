@@ -164,19 +164,17 @@ siehe ausführliche Anleitung zu Carto: https://github.com/MunichWays/Carto/wiki
 [out:json][timeout:180];
 // Stadtgebiet laden
 {{geocodeArea:München}}->.a;
-// Tempo-10, Tempo-20
+// Tempo-10, Tempo-20 (öffentliche Wege)
 (
-  // direkte Geschwindigkeitsangabe:
-  way(area.a)[highway][maxspeed~"^(20|20\\s*km/h)$",i];
-  way(area.a)[highway][maxspeed~"^(10|10\\s*km/h)$",i];
+  way(area.a)[highway][maxspeed="10"]["access"!="private"];
+  way(area.a)[highway][maxspeed="20"]["access"!="private"];
   // nur in eine Richtung, selten:
-  way(area.a)[highway]["maxspeed:forward"~"^(20|20\\s*km/h)$",i];
-  way(area.a)[highway]["maxspeed:backward"~"^(20|20\\s*km/h)$",i];
+  // 2025 nur Lerchenstraße:
+  way(area.a)[highway]["maxspeed:forward"="20"];
+  way(area.a)[highway]["maxspeed:backward"="20"];
   // als Zone getaggt: 
-  //2025 in München am Pasinger Bahnhof:
+  //2025 nur Parkplatz Neuherberg Ingoldstädtwer Str:
   way(area.a)[highway]["maxspeed:type"~"DE:zone20"];
-  //2025 Parkplatz Neuherberg Ingoldstädtwer Str:
-  way(area.a)[highway]["zone:maxspeed"~"^DE:?20$",i];
 );
 // mit Geometrie ausgeben
 out tags geom;
