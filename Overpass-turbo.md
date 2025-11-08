@@ -166,8 +166,8 @@ siehe ausführliche Anleitung zu Carto: https://github.com/MunichWays/Carto/wiki
 {{geocodeArea:München}}->.a;
 // Tempo-10, Tempo-20 (öffentliche Wege)
 (
-  way(area.a)[highway][maxspeed="10"]["access"!="private"];
-  way(area.a)[highway][maxspeed="20"]["access"!="private"];
+  way(area.a)[highway][maxspeed="10"]["access"!="private"]["access"!="no"];
+  way(area.a)[highway][maxspeed="20"]["access"!="private"]["access"!="no"];
   // nur in eine Richtung, selten:
   // 2025 nur Lerchenstraße:
   way(area.a)[highway]["maxspeed:forward"="20"];
