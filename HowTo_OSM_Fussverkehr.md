@@ -151,9 +151,7 @@ rel["boundary"="administrative"]["admin_level"="9"]["name"="Neuhausen-Nymphenbur
 out geom;
 ```
 uMap Einstellungen:
-- Farbe der Füllung: weiß
-- Deckkraft: 0
-- Pop-Up Form:
+- Pop-Up Vorlage:
 ```
 # {official_name}
 OSM admin_level: {admin_level}
