@@ -43,17 +43,6 @@ Tipp: auch an Bushaltestellen die Bänke separat eintragen.
 
 ---
 
-## Für OSM-Expert:innen und Interessierte – verwendete Keys
-Zu den erfassten Sitzmöglichkeiten zählen:
-- `bench` – Sitzbank  
-- `chair` – Stuhl / Sessel  
-- `lounger` – Liege  
-- `seat` – Sitzplatz allgemein  
-- `picnic_table` – Tisch mit Bänken  
-- `picnic_site` – Rastplatz  
-- `parklet` – kleine Aufenthaltsfläche im Straßenraum  
-- konsumfreie **Schanigärten / Grätzloasen**
-
 ## uMap Karte Heatmap Sitzbänke
 
 Aktueller Kartenausschnitt:
@@ -61,9 +50,12 @@ Aktueller Kartenausschnitt:
 ```
 https://overpass-api.de/api/interpreter?data=[out:json];(nwr[amenity=bench]({south},{west},{north},{east});nwr[highway=bus_stop][bench!=no]({south},{west},{north},{east}););out center;
 ```
-- Ergebnis immer als Punkt (out center)
-- in uMap als url eingeben, Format "osm"
-- Ebene als Kreis anzeigen oder Ebenentyp "Heatmap" einstellen 
+`out center bedeutet alle Ergebnisse werden immer als Punkt angezeigt, auch Flächen`
+
+- in uMap neue Ebene Symbol "Daten importieren" auswählen, als url eingeben, Format "osm", "Link zur Ebene als Remote-Data"
+- Einzelnen Bänke anzeigen: Ebene als Kreis
+- Erweiterte Eigenschaften: Standard Zoomstufe: 14 bis 99 (größere Kartenausschnitte können zu lange Ladezeiten verursachen)
+
 
 Ganz München:
 ```
@@ -158,6 +150,16 @@ OSM admin_level: {admin_level}
 [[https://github.com/MunichWays/OSM/wiki/Nachbarschaftsviertel-(Definition)|Grenzen - Definitionen]]
 
 ```
+## Für OSM-Expert:innen und Interessierte – verwendete Keys
+Zu den erfassten Sitzmöglichkeiten zählen:
+- `bench` – Sitzbank  
+- `chair` – Stuhl / Sessel  
+- `lounger` – Liege  
+- `seat` – Sitzplatz allgemein  
+- `picnic_table` – Tisch mit Bänken  
+- `picnic_site` – Rastplatz  
+- `parklet` – kleine Aufenthaltsfläche im Straßenraum  
+- konsumfreie **Schanigärten / Grätzloasen**
 
 ✨ **Jede eingetragene Bank hilft Menschen, die zu Fuß unterwegs sind, und macht unsere Städte lebenswerter.**
 
