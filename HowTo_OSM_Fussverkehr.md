@@ -56,26 +56,28 @@ Zu den erfassten Sitzmöglichkeiten zählen:
 
 ## uMap Karte Heatmap Sitzbänke
 
-Kartenausschnitt:
+Aktueller Kartenausschnitt:
 
 ```
 https://overpass-api.de/api/interpreter?data=[out:json];(nwr[amenity=bench]({south},{west},{north},{east});nwr[highway=bus_stop][bench!=no]({south},{west},{north},{east}););out center;
 ```
-Ergebnis immer als Punkt (out center)
+- Ergebnis immer als Punkt (out center)
+- in uMap als url eingeben, Format "osm"
+- Ebene als Kreis anzeigen oder Ebenentyp "Heatmap" einstellen 
 
 Ganz München:
 ```
 https://overpass-api.de/api/interpreter?data=[out:json];nwr[amenity=bench](area:3600062428);out center;
 ```
-klappt als fixer Import, nicht dynamisch
+2025-11-03: klappt als fixer Import, nicht dynamisch
 
 dynamisch klappt nicht:
 ```
 Neuhausen-Nymphenburg
-vorher:
+vorher (2025-10):
 https://overpass-api.de/api/interpreter?data=%5Bout%3Axml%5D%5Btimeout%3A60%5D%3Barea(3600056390)-%3E.a%3B(nwr(area.a)%5B%22amenity%22%3D%22bench%22%5D%3Bnwr(area.a)%5B%22highway%22%3D%22bus_stop%22%5D%5B%22bench%22!%3D%22no%22%5D%3B)%3Bout%20tags%20center%20qt%3B
 
-neu klappt auch nicht
+neu (2025-11-03) klappt auch nicht
 https://overpass-api.de/api/interpreter?data=[out:json];nwr[amenity=bench](area:3600054387);out center;
 https://overpass-api.de/api/interpreter?data=[out:json];nwr[amenity=bench](Barea:3600054387);out center;
 ```
@@ -103,12 +105,12 @@ uMap Einstellungen:
 - Deckkraft: 0
 - Pop-Up Form:
 ```
+# {name}
 {amenity} {highway}
 {material} - {colour}
 Sitzplätze: {seats}
 Rückenlehne: {bachrest} - Armlehne: {armrest}
 Beleuchtet: {lit} - Überdacht: {shelter}
-{name}
 {description}
 [[https://github.com/MunichWays/OSM/wiki/HowTo_OSM_Fussverkehr|HowTo OSM Fussverkehr]]
 ```
