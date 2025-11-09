@@ -100,10 +100,10 @@ Fix für Historie:
 // immer als Punkt ausgeben
 out tags center;
 ```
-uMap Einstellungen:
-- Farbe der Füllung: weiß
-- Deckkraft: 0
-- Pop-Up Form:
+uMap Einstellungen (global > Symbol Zahnrad):
+- Bildzeichenform: Kreis
+- Popupform: Seitenleiste
+- Popup Vorlage:
 ```
 # {name}
 {amenity} {highway}
