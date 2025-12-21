@@ -189,6 +189,24 @@ uMap url:
 - uMap Karte: https://www.munichways.de/karte-tempo20/
 - Wiki: https://github.com/MunichWays/bike-infrastructure/wiki/Tempo-20
 
+## gleichberechtigte Ampelschaltung
+
+<pre><code>
+[out:json][timeout:180];
+
+// Landeshauptstadt München als Area
+{{geocodeArea:München}}-&gt;.a;
+
+// Fußgängerampeln
+(
+  nwr(area.a)["crossing"="traffic_signals"];
+);
+
+// als Punkte ausgeben (auch für ways/relations)
+out tags center;
+</code></pre>
+
+- umap Karte: https://www.munichways.de/karte-gleichberechtigte-ampelschaltung
 
 ## beschilderten Radrouten
 
