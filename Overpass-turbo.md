@@ -193,14 +193,11 @@ uMap url:
 
 <pre><code>
 [out:json][timeout:180];
-
 // Landeshauptstadt München als Area
-{{geocodeArea:München}}-&gt;.a;
+{{geocodeArea:München}}->.a;
 
-// Fußgängerampeln
-(
-  nwr(area.a)["crossing"="traffic_signals"];
-);
+// Fußgängerampeln, nur node nicht nrw für weniger Einzelpunkte je Kreuzung
+node(area.a)["crossing"="traffic_signals"];
 
 // als Punkte ausgeben (auch für ways/relations)
 out tags center;
@@ -212,7 +209,7 @@ out tags center;
 
 Mit http://overpass-turbo.eu/ die beschilderten Radrouten aus OSM exportieren
 
-```python
+```
 This shows the cycleroute network.
 [out:json];
 (
