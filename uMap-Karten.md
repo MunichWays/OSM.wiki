@@ -33,9 +33,10 @@ Unnötige Stopps sind hier besonders belastend, da Anfahren Muskelkraft erforder
 Sichere, faire und verständliche Ampelschaltungen.  
 Nicht der Kfz-Verkehrsfluss, sondern **Sicherheit, Komfort und Zugänglichkeit** sind der Maßstab.
 
-Mehr Infos & ausführliche Begründung:
-[[https://github.com/MunichWays/bike-infrastructure/wiki/Ampeln-Fuss%E2%80%90-Radverkehr|Wiki: Ampeln für Fuß- und Radverkehr]]
-- Link zu dieser Karte: https://www.munichways.de/karte-gleichberechtigte-ampelschaltung
+**Links**:
+- [[https://github.com/MunichWays/bike-infrastructure/wiki/Ampeln-Fuss%E2%80%90-Radverkehr|Infrastruktur Wiki: Ampeln für Fuß- und Radverkehr]]
+- [[https://github.com/MunichWays/OSM/wiki/uMap-Karten#gleichberechtigte-ampelschaltung|uMap Wiki gleichberechtigte Ampelschaltung]]
+- diese Karte: https://www.munichways.de/karte-gleichberechtigte-ampelschaltung
 ```
 
 ### Layer Ampeln aktueller Kartenausschnitt: 
