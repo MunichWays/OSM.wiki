@@ -2,10 +2,10 @@
 Alle uMap Karten von MunichWays: https://umap.openstreetmap.de/de/user/Munichways/
 
 # Allgemeine Standards unserer Karten
-- Einstellungen Benutzeroberfläche > Möchtest du beim Seitenaufruf eine Seitenleiste anzeigen? "Überschrift" so wird der Infotext beim Start angezeigt 
+- Einstellungen Benutzeroberfläche > Möchtest du beim Seitenaufruf eine Seitenleiste anzeigen? =Überschrift, so wird der Infotext beim Start angezeigt 
 - Standard-Interaktionsoptionen: Popupform=Seitenleiste
 
-## gleichberechtigte Ampelschaltung
+## Karte gleichberechtigte Ampelschaltung
 Link: https://www.munichways.de/karte-gleichberechtigte-ampelschaltung
 
 ### Infotext
