@@ -54,3 +54,10 @@ Ausgelagerte Daten: `https://overpass-api.de/api/interpreter?data=[out:json];(nw
 
 Formeigenschaften: Farbe: DeepSkyBlue, Bildzeichenform: Kreis
 Erweiterte Eigenschaften: Zoomstufe 13 bis 99 - wegen Performance und Optik, ausblenden bei niedriger Zoomstufe (großer Kartenausschnitt
+
+### Layer Ampeln München
+Exportiert aus OpenStreetMap. Zeigt zu viele einzelne Ampeln
+- Ebenentyp=Gruppiert, verbessert die Ansicht ein wenig
+- Formeigenschaften > Farbe=Orange, Bildzeichenform=Kreis
+
+Overpassturbo Abfrage siehe: https://github.com/MunichWays/OSM/wiki/Overpass-turbo#gleichberechtigte-ampelschaltung
