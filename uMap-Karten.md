@@ -1,12 +1,18 @@
+Für interaktive Karten mit uMaps.
 
-Alle uMap Karten von MunichWays: https://umap.openstreetmap.de/de/user/Munichways/
+# Wichtige Links
+* Alle uMaps Karten: https://umap.openstreetmap.de/de/user/Munichways/
+* Kurzlinks alle Karten: https://t1p.de/kurzlinks-MunichWays
+* Weitere Daten aus OSM per overpassturbo: [MunichWays OSM Wiki](https://github.com/MunichWays/OSM/wiki/OSM-RadlVorrang-Netz-f%C3%BCr-M%C3%BCnchen)  
 
-# Allgemeine Standards unserer Karten
+# Allgemeine Standards unserer uMaps Karten
 - Einstellungen Benutzeroberfläche > Möchtest du beim Seitenaufruf eine Seitenleiste anzeigen? =Überschrift, so wird der Infotext beim Start angezeigt 
 - Standard-Interaktionsoptionen: Popupform=Seitenleiste
 
-## Karte RadlVorrang-Netz
-Link: https://www.munichways.de/karte-radlvorrangnetz/
+## RadlVorrang-Netz (IST)
+Umap Karte aus MunichWays Masterliste Geojson Dateien
+
+- Link zur uMap Karte: https://www.munichways.de/umap-radlvorrangnetz
 
 ### Infotext
 Stand 02.02.2026
@@ -77,17 +83,30 @@ Wir übernehmen Deine Hinweise regelmäßig in OpenStreetMap und unsere Masterli
 ```
 
 ### Layer Alle Strecken
-Manuelle Aktualisieren 
-- Hochladen in neuen Layer von [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing)
+Komplette geojson Datei ALL_RadlVorrangNetz_Ist.geojson importieren
+
+- sichern: uMaps Karte komplettes Backup lokal speichern (Menü links Teilen Symbol)
+- in der uMap Karte neue Ebene importieren
+- gehe zu Download: [MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing): **ALL_RadlVorrangNetz_Ist.geojson**
 - Datei ALL_RadlVorrangNetz_Ist.geojson hochladen
 - Bisherigen Layer "Alle Strecken (alt)" löschen (kann dauern)
 - Layer Alle Strecken umbenennen in "Alle Strecken (alt)" und beim Seitenaufruf NICHT aufrufen
 - Neuen Layer umbenennen in "Alle Strecken", Text "Stand 02.02.2026"
 - Speichern (kann länger dauern)
+- sichern per komplettes Backup lokal speichern
 
 
 ### Layer NUR RadlVorrangNetz
-wird realtime vom Webserver gelesen. 
+wird realtime vom Webserver gelesen.
+How to Layer erstellen mit realtime / dynamischen laden 
+- uMaps Karte komplettes Backup lokal speichern (Menü links Teilen Symbol)
+- in der uMap Karte neue Ebene importieren
+- url: https://www.munichways.de/App/<geojson> Beispiel https://www.munichways.de/App/NUR_RadlVorrangNetz_Ist.geojson
+-  Format geojson
+- "Link zur Ebene als Remote-Data" aktivieren (wichtig sonst wird nur einmalig geladen)
+-  Neue Ebene nach Wunsch bearbeiten
+- Speichern
+- sichern per komplettes Backup lokal speichern
 
 ## Karte gleichberechtigte Ampelschaltung
 Link: https://www.munichways.de/karte-gleichberechtigte-ampelschaltung
