@@ -5,6 +5,90 @@ Alle uMap Karten von MunichWays: https://umap.openstreetmap.de/de/user/Munichway
 - Einstellungen Benutzeroberfläche > Möchtest du beim Seitenaufruf eine Seitenleiste anzeigen? =Überschrift, so wird der Infotext beim Start angezeigt 
 - Standard-Interaktionsoptionen: Popupform=Seitenleiste
 
+## Karte RadlVorrang-Netz
+Link: https://www.munichways.de/karte-radlvorrangnetz/
+
+### Infotext
+Stand 02.02.2026
+```
+[[https://www.munichways.de|{{https://www.munichways.de/wp-content/uploads/2018/09/RadlVorrang-Netz-Logo_MunichWays_web.png|150}}]]
+# Wie radfreundlich sind Münchens Straßen? 
+
+**Wo die Münchner Radler*innen gerne fahren.**
+
+München hat bereits RadlVorrang-Strecken mit bekannten Namen, wie zum Beispiel den Isarradweg oder die Radl-Stammstrecke, sie sind nur schwer zu finden. Unsere Karte zeigt Euch den aktuellen Stand heute. Das „Ist RadlVorrang-Netz“ für den Alltagsradverkehr: weitestgehend akzeptabel aber mit Lücken.
+
+[[https://www.munichways.de|munichways.de]]
+👉 [[https://www.munichways.de/app/|Hol Dir die App]]
+
+**Happy-Bike-Level:**
+- [[https://www.munichways.de/berwertungskriterien-radwege/|Ausführliche Bewertungskriterien]]
+{{https://www.munichways.de/img/legende/Legende_RadlVorrang-Netz.png|350}}
+Links:
+- [[https://github.com/MunichWays/masterliste/wiki/GeoJSON-Datei-erstellen|How-To Karte aktualisieren]]
+- diese Karte: https://www.munichways.de/karte-radlvorrangnetz/
+- [[https://docs.google.com/document/d/1qp7hu_GjmsNlzEa-FbmM8N1cUy9PFemExsIySHt3-zg/edit?usp=sharing|Änderungsprotokoll der Daten]]
+
+👉 klicke auf einen Straßenabschnitt für mehr Informationen
+```
+
+**Bedingte Stilregeln**
+- Farben grün/gelb/rot/schwarz
+
+**Popup-Form**
+```
+# {osm_name} 
+{munichways_name}
+<iframe width="400"  height="300" src="https://www.mapillary.com/embed?map_style=Mapillary%20light&image_key={mapillary_img_id}&x=0.5&y=0.5&style=photo" frameborder="0"></iframe>
+[[{munichways_mapillary_link}|Zur Mapillary Straßenansicht]]
+**Happy Bike Level**: {munichways_happy_bike_level} = {munichways_color} = OSM class:bicycle: {osm_class_bicycle} 
+
+**OpenStreetMap Daten:**
+Oberfläche: {osm_surface} / Ebenheit: {osm_smoothness} /  Straßentyp: {osm_highway}
+Fahrrad: {osm_bicycle} / Beleuchtet: {osm_lit} / Breite: {osm_width}
+[[https://www.openstreetmap.org/way/{osm_id}|Auf OpenStreetMap ansehen]]
+
+**MunichWays Daten:**
+**MunichWays ID**: {munichways_id}
+**Strecke**: {munichways_route_link}
+**Ist_Radlvorrang_Netz**: {munichways_mw_rv_route}
+**Ist Situation**: {munichways_current}
+**Beschreibung**: {munichways_description}
+
+**Soll Massnahmen**: {munichways_target}
+**Massnahmen Kategorie**: {munichways_measure_category_link}
+{munichways_district_link}
+**Status Umsetzung**: {munichways_status_implementation}
+**Zielnetz**: {munichways_net_type_target}
+**Besondere Merkmale:**: {munichways_neuralgic_point}
+**Links**:
+{munichways_links}
+```
+
+### Layer Deine Ergänzungen
+interaktive Ebene für verbesserungsvorschläge.
+
+Infotext Layer Deine WErgänzungen
+```
+**Änderungen und Ergänzungen hier eintragen**
+
+Wir übernehmen Deine Hinweise regelmäßig in OpenStreetMap und unsere Masterliste.
+[[https://docs.google.com/document/d/1qp7hu_GjmsNlzEa-FbmM8N1cUy9PFemExsIySHt3-zg/edit?usp=sharing|Änderungsprotokoll OSM class:bicycle]]
+```
+
+### Layer Alle Strecken
+Manuelle Aktualisieren 
+- Hochladen in neuen Layer von [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing)
+- Datei ALL_RadlVorrangNetz_Ist.geojson hochladen
+- Bisherigen Layer "Alle Strecken (alt)" löschen (kann dauern)
+- Layer Alle Strecken umbenennen in "Alle Strecken (alt)" und beim Seitenaufruf NICHT aufrufen
+- Neuen Layer umbenennen in "Alle Strecken", Text "Stand 02.02.2026"
+- Speichern (kann länger dauern)
+
+
+### Layer NUR RadlVorrangNetz
+wird realtime vom Webserver gelesen. 
+
 ## Karte gleichberechtigte Ampelschaltung
 Link: https://www.munichways.de/karte-gleichberechtigte-ampelschaltung
 
