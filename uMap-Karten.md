@@ -25,7 +25,7 @@ München hat bereits RadlVorrang-Strecken mit bekannten Namen, wie zum Beispiel 
 - [[https://www.munichways.de/berwertungskriterien-radwege/|Ausführliche Bewertungskriterien]]
 {{https://www.munichways.de/img/legende/Legende_RadlVorrang-Netz.png|350}}
 Links:
-- [[https://github.com/MunichWays/masterliste/wiki/GeoJSON-Datei-erstellen|How-To Karte aktualisieren]]
+- [[https://github.com/MunichWays/OSM/wiki/uMap-Karten#karte-radlvorrang-netz|uMap Wiki RadlVorrang-Netz]]
 - diese Karte: https://www.munichways.de/karte-radlvorrangnetz/
 - [[https://docs.google.com/document/d/1qp7hu_GjmsNlzEa-FbmM8N1cUy9PFemExsIySHt3-zg/edit?usp=sharing|Änderungsprotokoll der Daten]]
 
