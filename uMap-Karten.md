@@ -1,11 +1,19 @@
 Für interaktive Karten mit uMaps.
 
-# Wichtige Links
+# Für Benutzer*innen
+Hier finden sich Anleitungen für alle, die uMap-Karten selbst ergänzen und Inhalte beitragen möchten:
+- [Anleitung: uMap-Karten selbst ergänzen](https://docs.google.com/document/d/1WKPXFyhCzGnsY8cPbW0cJBXqDbZWN8ijIQ4XnLZNHUM/edit?usp=sharing)
+
+
+# Für Kartenersteller*innen
+Dieser Bereich richtet sich an Personen, die uMap-Karten selbst anlegen, pflegen oder technisch weiterentwickeln.
+
+## Wichtige Links
 * Alle uMaps Karten: https://umap.openstreetmap.de/de/user/Munichways/
 * Kurzlinks alle Karten: https://t1p.de/kurzlinks-MunichWays
 * Weitere Daten aus OSM per overpassturbo: [MunichWays OSM Wiki](https://github.com/MunichWays/OSM/wiki/OSM-RadlVorrang-Netz-f%C3%BCr-M%C3%BCnchen)  
 
-# Allgemeine Standards unserer uMaps Karten
+## Allgemeine Standards unserer uMaps Karten
 - Einstellungen Benutzeroberfläche > Möchtest du beim Seitenaufruf eine Seitenleiste anzeigen? =Überschrift, so wird der Infotext beim Start angezeigt 
 - Standard-Interaktionsoptionen: Popupform=Seitenleiste
 
