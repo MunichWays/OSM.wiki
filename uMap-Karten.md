@@ -22,7 +22,7 @@ Umap Karte aus MunichWays Masterliste Geojson Dateien
 
 - Link zur uMap Karte: https://www.munichways.de/umap-radlvorrangnetz
 
-##### Infotext
+**Infotext**
 Stand 02.02.2026
 ```
 [[https://www.munichways.de|{{https://www.munichways.de/wp-content/uploads/2018/09/RadlVorrang-Netz-Logo_MunichWays_web.png|150}}]]
@@ -90,7 +90,7 @@ Wir übernehmen Deine Hinweise regelmäßig in OpenStreetMap und unsere Masterli
 [[https://docs.google.com/document/d/1qp7hu_GjmsNlzEa-FbmM8N1cUy9PFemExsIySHt3-zg/edit?usp=sharing|Änderungsprotokoll OSM class:bicycle]]
 ```
 
-### Layer Alle Strecken
+**Layer Alle Strecken**
 Komplette geojson Datei ALL_RadlVorrangNetz_Ist.geojson importieren
 
 - sichern: uMaps Karte komplettes Backup lokal speichern (Menü links Teilen Symbol)
@@ -104,7 +104,7 @@ Komplette geojson Datei ALL_RadlVorrangNetz_Ist.geojson importieren
 - sichern per komplettes Backup lokal speichern
 
 
-### Layer NUR RadlVorrangNetz
+**Layer NUR RadlVorrangNetz**
 wird realtime vom Webserver gelesen.
 How to Layer erstellen mit realtime / dynamischen laden 
 - uMaps Karte komplettes Backup lokal speichern (Menü links Teilen Symbol)
@@ -119,7 +119,7 @@ How to Layer erstellen mit realtime / dynamischen laden
 ## Karte gleichberechtigte Ampelschaltung
 Link: https://www.munichways.de/karte-gleichberechtigte-ampelschaltung
 
-### Infotext
+**Infotext**
 Stand 22.01.2026
 ```
 **Ampelschaltungen für Fuß- und Radverkehr**
@@ -150,7 +150,7 @@ Nicht der Kfz-Verkehrsfluss, sondern **Sicherheit, Komfort und Zugänglichkeit**
 - diese Karte: https://www.munichways.de/karte-gleichberechtigte-ampelschaltung
 ```
 
-### Layer benachteiligende Ampelschaltung
+**Layer benachteiligende Ampelschaltung**
 interaktive Ebene für verbesserungswürdige Ampeln.
  
 Interaktionsoptionen > Popupform=
@@ -166,9 +166,24 @@ Ausgelagerte Daten: `https://overpass-api.de/api/interpreter?data=[out:json];(nw
 Formeigenschaften: Farbe: DeepSkyBlue, Bildzeichenform: Kreis
 Erweiterte Eigenschaften: Zoomstufe 13 bis 99 - wegen Performance und Optik, ausblenden bei niedriger Zoomstufe (großer Kartenausschnitt
 
-### Layer Ampeln München
+**Layer Ampeln München**
 Exportiert aus OpenStreetMap. Zeigt zu viele einzelne Ampeln
 - Ebenentyp=Gruppiert, verbessert die Ansicht ein wenig
 - Formeigenschaften > Farbe=Orange, Bildzeichenform=Kreis
 
 Overpassturbo Abfrage siehe: https://github.com/MunichWays/OSM/wiki/Overpass-turbo#gleichberechtigte-ampelschaltung
+
+## Karte Tempo 10, Tempo 20
+- Karte: https://www.munichways.de/karte-tempo20/
+- Infra Wiki: https://github.com/MunichWays/bike-infrastructure/wiki/Tempo-20
+
+**Bedingte Stilregeln**
+- maxspeed=10, etc
+
+**Layer aus aktuellem Kartenausschnitt**
+- Ausgelagerte Daten: Format osm, url: https://overpass-api.de/api/interpreter?data=[out:json];nwr[maxspeed=10][access!=private]({south},{west},{north},{east});out geom; 
+
+**Erweiterte Eigenschaften**
+- Tempo 30 und 50 sind viele Daten, deshalb Zoomstufe begrenzen auf 10 bis 99
+- Layer Tempo 30 und 50 "beim Seitenaufruf anzeigen" = Off (kann im Layer/Ebenensymbol bei Bedarf sichtbar gemacht werden) 
+
