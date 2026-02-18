@@ -186,6 +186,6 @@ https://overpass-api.de/api/interpreter?data=[out:json];nwr[maxspeed=10][access!
 ```
 
 **Erweiterte Eigenschaften**
-- Tempo 30 und 50 sind viele Daten, deshalb Zoomstufe begrenzen auf 10 bis 99
+- Tempo 30 und 50 sind viele Daten, deshalb Zoomstufe begrenzen auf **13** bis 99
 - Layer Tempo 30 und 50 "beim Seitenaufruf anzeigen" = Off (kann im Layer/Ebenensymbol bei Bedarf sichtbar gemacht werden) 
 
