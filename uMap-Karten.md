@@ -78,8 +78,7 @@ Fahrrad: {osm_bicycle} / Beleuchtet: {osm_lit} / Breite: {osm_width}
 **Links**:
 {munichways_links}
 ```
-
-### Layer Deine Ergänzungen
+**Layer Deine Ergänzungen**
 interaktive Ebene für verbesserungsvorschläge.
 
 Infotext Layer Deine WErgänzungen
