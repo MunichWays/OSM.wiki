@@ -159,7 +159,7 @@ Interaktionsoptionen > Popupform=
 {description}
 {mapillary_vorschau}
 ```
-### Layer Ampeln aktueller Kartenausschnitt: 
+**Layer Ampeln aktueller Kartenausschnitt:** 
 Realtime Ebene alle Ampeln aus OSM. 
 Ausgelagerte Daten: `https://overpass-api.de/api/interpreter?data=[out:json];(nwr[crossing=traffic_signals]({south},{west},{north},{east}););out center;`
 
