@@ -181,7 +181,10 @@ Overpassturbo Abfrage siehe: https://github.com/MunichWays/OSM/wiki/Overpass-tur
 - maxspeed=10, etc
 
 **Layer aus aktuellem Kartenausschnitt**
-- Ausgelagerte Daten: Format osm, url: https://overpass-api.de/api/interpreter?data=[out:json];nwr[maxspeed=10][access!=private]({south},{west},{north},{east});out geom; 
+- Ausgelagerte Daten: Format osm, url (Beispiel Tempo 10: 
+```
+https://overpass-api.de/api/interpreter?data=[out:json];nwr[maxspeed=10][access!=private]({south},{west},{north},{east});out geom; 
+```
 
 **Erweiterte Eigenschaften**
 - Tempo 30 und 50 sind viele Daten, deshalb Zoomstufe begrenzen auf 10 bis 99
