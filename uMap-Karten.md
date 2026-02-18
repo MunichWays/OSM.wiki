@@ -17,7 +17,7 @@ Dieser Bereich richtet sich an Personen, die uMap-Karten selbst anlegen, pflegen
 - Einstellungen Benutzeroberfläche > Möchtest du beim Seitenaufruf eine Seitenleiste anzeigen? =Überschrift, so wird der Infotext beim Start angezeigt 
 - Standard-Interaktionsoptionen: Popupform=Seitenleiste
 
-## RadlVorrang-Netz (IST)
+# Karte RadlVorrang-Netz (IST)
 Umap Karte aus MunichWays Masterliste Geojson Dateien
 
 - Link zur uMap Karte: https://www.munichways.de/umap-radlvorrangnetz
@@ -115,7 +115,7 @@ How to Layer erstellen mit realtime / dynamischen laden
 - Speichern
 - sichern per komplettes Backup lokal speichern
 
-## Karte gleichberechtigte Ampelschaltung
+# Karte gleichberechtigte Ampelschaltung
 Link: https://www.munichways.de/karte-gleichberechtigte-ampelschaltung
 
 **Infotext**
@@ -172,7 +172,7 @@ Exportiert aus OpenStreetMap. Zeigt zu viele einzelne Ampeln
 
 Overpassturbo Abfrage siehe: https://github.com/MunichWays/OSM/wiki/Overpass-turbo#gleichberechtigte-ampelschaltung
 
-## Karte Tempo 10, Tempo 20
+# Karte Tempo 10, Tempo 20
 - Karte: https://www.munichways.de/karte-tempo20/
 - Infra Wiki: https://github.com/MunichWays/bike-infrastructure/wiki/Tempo-20
 
