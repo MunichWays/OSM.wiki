@@ -79,9 +79,9 @@ Fahrrad: {osm_bicycle} / Beleuchtet: {osm_lit} / Breite: {osm_width}
 {munichways_links}
 ```
 **Layer Deine Ergänzungen**
-interaktive Ebene für verbesserungsvorschläge.
+interaktive Ebene für Verbesserungsvorschläge. Dieser Layer muss ganz oben als erstes stehen.
 
-Infotext Layer Deine WErgänzungen
+Infotext Layer Deine Ergänzungen
 ```
 **Änderungen und Ergänzungen hier eintragen**
 
@@ -96,10 +96,10 @@ Komplette geojson Datei ALL_RadlVorrangNetz_Ist.geojson importieren
 - in der uMap Karte neue Ebene importieren
 - gehe zu Download: [MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing): **ALL_RadlVorrangNetz_Ist.geojson**
 - Datei ALL_RadlVorrangNetz_Ist.geojson hochladen
-- Bisherigen Layer "Alle Strecken (alt)" löschen (kann dauern)
 - Layer Alle Strecken umbenennen in "Alle Strecken (alt)" und beim Seitenaufruf NICHT aufrufen
 - Neuen Layer umbenennen in "Alle Strecken", Text "Stand 02.02.2026"
 - Speichern (kann länger dauern)
+- Bisherigen 2. Layer "Alle Strecken (alt)" löschen (kann dauern)
 - sichern per komplettes Backup lokal speichern
 
 
