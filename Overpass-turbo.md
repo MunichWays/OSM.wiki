@@ -92,6 +92,8 @@ out skel qt;
 uMap url für realtime aktueller Kasrtenausschnitt:
 * `https://overpass-api.de/api/interpreter?data=[out:json];(nwr[amenity=bicycle_parking]({south},{west},{north},{east}););out center;`
 
+Karte: https://github.com/MunichWays/OSM/wiki/uMap-Karten#karte-fahrradabstellanlagen
+
 # Grenzen
 * [Bundesland – admin_level=4](https://wiki.openstreetmap.org/wiki/DE:Grenze#Regierungsbezirk_%E2%80%93_admin_level=4). Regierungsbezirk für große Bundesländer: admin_level=5. 
   * siehe https://wiki.openstreetmap.org/wiki/DE:Grenze
