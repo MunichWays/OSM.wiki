@@ -51,12 +51,9 @@ Fehlende OSM Strecken finden
 # Ergebnis prüfen
 
 ### sofort
-- **Overpass Turbo** OSM Karte aktueller Abdeckungsgrad zu class:bicycle: https://t1p.de/OSM-class-bicycle
-### wöchentlich montags
-- Karte (Carto) OSM/MunichWays Masterliste: OSM Lücken, Fehler, Mapping OSM/Masterliste: https://t1p.de/OSM-Carto-Abgleich
-- Carto Karte aktualisieren: [OSM-class:bicycle-dataset-aktualisieren](https://github.com/MunichWays/Carto/wiki/OSM-class:bicycle-dataset-aktualisieren)
+- **Overpass Turbo** OSM Karte aktueller Abdeckungsgrad zu class:bicycle: https://github.com/MunichWays/OSM/wiki/Overpass-turbo#classbicycle---abdeckungsgrad
+### monatlich ab 1. Montag
+- uMap Karte https://www.munichways.de/karte-radlvorrangnetz/
 ### bei Bedarf
-- **RadlNavi** OSM Daten aktualisieren: siehe https://github.com/MunichWays/radlnavi/wiki#osm-daten-aktualisieren
-- [Erste Tests 2023 Routenführung](https://docs.google.com/document/d/1fwQXkzKgMcTqa7S14qh6_7GqVkc463riyDnxzr6dWTI/edit?usp=sharing)
-- **[Graphhopper](https://graphhopper.com/)** Ergebnis kontrollieren, mindestens einen Tag warten
+- **RadlNavi**: Schalter MunichWays Bewertungen aktivieren https://www.radlnavi.de/
 
