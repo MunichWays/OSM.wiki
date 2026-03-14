@@ -205,6 +205,40 @@ https://overpass-api.de/api/interpreter?data=[out:json];nwr[maxspeed=10][access!
 - Dynamisch: off
 - Proxy: off
 
+**Formate**
+* großer Kreis Parksymbol
+* Symbol-Deckkraft = 0.3
+* sichtbar ab Zoomstufe 16 (näher rangehen)
+
+**Popup-Vorlage:**
+```
+# Einrichtung : {amenity}
+Typ: {bicycle_parking}
+Überdacht - {covered}
+Anzahl Fahrräder: {capacity}
+Anzahl Lastenräder: {capacity:cargo_bike}
+[[https://wiki.openstreetmap.org/wiki/DE:Key:cargo_bike|cargo_bike]] - {cargo_bike}
+[[https://wiki.openstreetmap.org/wiki/DE:Tag:amenity%3Dbicycle_parking|OSM Fahrradabstellanlage]]  
+{description}
+[[https://github.com/MunichWays/OSM/wiki/How-To-OSM-Radverkehr|➡️ OSM Anleitung im Wiki]]
+```
+
+**Layer OSM Abstellplätze 14.03.2026**
+```
+[out:json][timeout:25];
+(
+  area["admin_level"="6"]["name"="München"]->.boundaryarea;
+  	node(area.boundaryarea)["amenity" = "bicycle_parking"];
+    way(area.boundaryarea)["amenity" = "bicycle_parking"];
+    relation(area.boundaryarea)["amenity" = "bicycle_parking"];
+);    
+// print results
+out body;
+>;
+out skel qt;
+```
+
+
 siehe https://github.com/MunichWays/OSM/wiki/Overpass-turbo#bicycle_parking
 
 
