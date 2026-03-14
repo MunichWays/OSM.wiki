@@ -24,7 +24,8 @@ Oder als Workaround unter Description eintragen (wird beim nächsten Eintrag üb
 👉 [Wiki Radlogistik](https://github.com/MunichWays/OSM/wiki/Radlogistik)
 [Overpass-turbo Abfrage bicycle_parking](https://github.com/MunichWays/OSM/wiki/Overpass-turbo#bicycle_parking)
 
-# Fehlende OSM Strecken finden
+# Radnwege Happy-Bike-Level
+Fehlende OSM Strecken finden
 
 ## mit RadlNavi
 - gehe zu [RadlNavi ](https://www.radlnavi.de/)
