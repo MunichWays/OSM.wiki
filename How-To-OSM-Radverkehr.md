@@ -4,6 +4,8 @@ So kannst du mitmachen
 Das Mitmachen ist ganz einfach – du brauchst kein Vorwissen, nur ein Smartphone:
 
 - [App Every Door](https://every-door.app/?utm_source=chatgpt.com) installieren
+- Unter Einstellungen > Plugins das Plugin "Cycling Infrastructure" hinzufügen
+- danach erscheint in der Menüleiste unten zusätzlich ein Radsymbol
 - Unterwegs fehlende Fahrradabstellplätze hinzufügen oder vorhandene ergänzen
 - Hochladen – beim ersten Mal bei OpenStreetMap anmelden oder kostenlos registrieren
 
