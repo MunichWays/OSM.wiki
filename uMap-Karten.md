@@ -184,8 +184,25 @@ Overpassturbo Abfrage siehe: https://github.com/MunichWays/OSM/wiki/Overpass-tur
 ```
 https://overpass-api.de/api/interpreter?data=[out:json];nwr[maxspeed=10][access!=private]({south},{west},{north},{east});out geom; 
 ```
+- Format: osm
+- Dynamisch: off
+- Proxy: off
 
 **Erweiterte Eigenschaften**
 - Tempo 30 und 50 sind viele Daten, deshalb Zoomstufe begrenzen auf **13** bis 99
 - Layer Tempo 30 und 50 "beim Seitenaufruf anzeigen" = Off (kann im Layer/Ebenensymbol bei Bedarf sichtbar gemacht werden) 
+
+# Karte Fahrradabstellanlagen
+
+**Layer OSM Abstellplätze aktuell**
+- Ausgelagerte Daten: url:
+```
+https://overpass-api.de/api/interpreter?data=[out:json];nwr[maxspeed=10][access!=private]({south},{west},{north},{east});out geom; 
+```
+- Format: osm
+- Dynamisch: off
+- Proxy: off
+
+siehe https://github.com/MunichWays/OSM/wiki/Overpass-turbo#bicycle_parking
+
 
