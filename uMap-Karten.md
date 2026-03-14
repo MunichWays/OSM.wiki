@@ -194,6 +194,8 @@ https://overpass-api.de/api/interpreter?data=[out:json];nwr[maxspeed=10][access!
 
 # Karte Fahrradabstellanlagen
 
+Link zur Karte: https://www.munichways.de/karte-fahrradparken
+
 **Layer OSM Abstellplätze aktuell**
 - Ausgelagerte Daten: url:
 ```
