@@ -21,11 +21,18 @@ Im OpenStreetMap-Kontext werden sie sowohl als **Transportmittel** (z. B. Radver
 
 # Lastenradparken
 
-- `amenity=bicycle_parking`
-- `bicycle_parking=stands` - mit Bügel zur Sicherung) oder `bicycle_parking=floor` ohne Sicherungsmöglichkeit 
+| <img width="103" height="220" alt="Lastenradparken" src="https://github.com/user-attachments/assets/7667d61b-6006-4758-8847-c7c5220e606c"/> |
+| --- |
+| `amenity=bicycle_parking` |
+| `cargo_bike=designated` - Zusatzzeichen 1010-69 |
+
+| <img width="586" height="457" alt="Lastenradparken_1" src="https://github.com/user-attachments/assets/cc2d6071-3632-422b-a59e-68936e1fdf9c" /> | <img width="586" height="457" alt="Lastenradparken_2" src="https://github.com/user-attachments/assets/989f655c-c735-40d6-8e18-e2021f6f5087" /> |
+| --- | --- |
+| `bicycle_parking=floor` ohne Sicherungsmöglichkeit | `bicycle_parking=stands` - mit Bügel zur Sicherung)
+
 - `capacity=13` - ein Bügel entspricht `capacity=2`
 - `capacity:cargo_bike=3` - mit Every Door App als workaround unter description eintragen
-- `cargo_bike=designated` - Zusatzzeichen 1010-69
+
 - `covered=no` -nicht vor Regen geschützt
 
 👉 [Unterwegs mit der App Every Door OSM ergänzen](https://github.com/MunichWays/OSM/wiki/How-To-OSM-Radverkehr#every-door-app)
