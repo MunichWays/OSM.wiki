@@ -43,8 +43,6 @@ Im OpenStreetMap-Kontext werden sie sowohl als **Transportmittel** (z. B. Radver
 
 Lieferplätze für Lastenräder können auch mit den `parking:lane`-Tags erfasst werden.  Das eignet sich, wenn die Lieferzone Teil einer Parkreihe am Straßenrand ist.
 
-<img width="101" height="218" alt="Lieferzone" src="https://github.com/user-attachments/assets/892df3f5-fedd-4f0d-9471-59711ef13ac4" />
-
 Wie lauten die OSM Tags für: 
 
 - **Geoportal**: Parkregel: Absolutes Halteverbot 7-20 Uhr, Bewohnerparken 20-23 Uhr, Wirtschaftsverkehr: Lade- und Lieferbereich (auch temporär), Anzahl: 3
