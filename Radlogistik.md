@@ -43,6 +43,8 @@ Im OpenStreetMap-Kontext werden sie sowohl als **Transportmittel** (z. B. Radver
 
 Lieferplätze für Lastenräder können auch mit den `parking:lane`-Tags erfasst werden.  Das eignet sich, wenn die Lieferzone Teil einer Parkreihe am Straßenrand ist.
 
+<img width="101" height="218" alt="Lieferzone" src="https://github.com/user-attachments/assets/892df3f5-fedd-4f0d-9471-59711ef13ac4" />
+
 Wie lauten die OSM Tags für: 
 
 - **Geoportal**: Parkregel: Absolutes Halteverbot 7-20 Uhr, Bewohnerparken 20-23 Uhr, Wirtschaftsverkehr: Lade- und Lieferbereich (auch temporär), Anzahl: 3
@@ -50,7 +52,7 @@ Wie lauten die OSM Tags für:
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Zusatzzeichen_1026-35_-_Lieferverkehr_frei%2C_StVO_1992.svg" 
      alt="Schild 1992 Lieferverkehr frei" 
-     width="25%">
+     width="10%">
 [restriction:conditional](https://wiki.openstreetmap.org/wiki/Key:restriction:conditional)
 - `parking:right:restriction:conditional=none @ delivery` plus `;no_stopping @ (Mo-Fr 07:00-20:00);residents @ (Mo-Fr 20:00-23:00)`
 oder `parking:right:restriction:conditional=no_stopping @ (Mo-Sa 07:00-23:00; PH off); none @ (delivery AND Mo-Sa 07:00-20:00; PH off); none @ (residents AND Mo-Sa 20:00-23:00; PH off)` bei beiden kam eine Syntax Warnung in JOSM, ist in Klärung (2025-10-28 Rosenheimer Str)
@@ -60,7 +62,7 @@ oder `parking:right:restriction:conditional=no_stopping @ (Mo-Sa 07:00-23:00; PH
 - `parking:right:zone=Franziskanerstraße` [zone](https://wiki.openstreetmap.org/wiki/Key:zone)
 
 Andere Varianten:
-- parking:right:capacity=3 (3 Stellplätze, selten genutzt, ergibt sich aus der Länge)
+- `parking:right:capacity=3` (3 Stellplätze, selten genutzt, ergibt sich aus der Länge)
 - `capacity:parking:lane:right:cargo_bike` = `2` (Spezialfall Lastenräder)
 - `cargo_bike`= `designated`
 - `capacity:cargo_bike`= `3` (eher genutzt bei Fahrradabstellplätzen)
