@@ -48,6 +48,16 @@ Tipp: auch an Bushaltestellen die Bänke separat eintragen.
 Aktueller Kartenausschnitt:
 
 ```
+[out:json][timeout:180];
+(
+  nwr["amenity"="bench"]({{bbox}});
+  nwr["highway"="bus_stop"]["bench"!="no"]({{bbox}});
+  nwr["leisure"="picnic_table"]({{bbox}});
+);
+out tags center;
+```
+
+```
 https://overpass-api.de/api/interpreter?data=[out:json];(nwr[amenity=bench]({south},{west},{north},{east});nwr[highway=bus_stop][bench!=no]({south},{west},{north},{east}););out center;
 ```
 `out center bedeutet alle Ergebnisse werden immer als Punkt angezeigt, auch Flächen`
