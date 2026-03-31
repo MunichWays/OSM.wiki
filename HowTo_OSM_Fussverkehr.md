@@ -56,10 +56,13 @@ Aktueller Kartenausschnitt:
 );
 out tags center;
 ```
+*in https://overpass-turbo.eu/ eingeben* 
 
 ```
 https://overpass-api.de/api/interpreter?data=[out:json];(nwr[amenity=bench]({south},{west},{north},{east});nwr[highway=bus_stop][bench!=no]({south},{west},{north},{east}););out center;
 ```
+*in uMap als url*
+
 `out center bedeutet alle Ergebnisse werden immer als Punkt angezeigt, auch Flächen`
 
 - in uMap neue Ebene Symbol "Daten importieren" auswählen, als url eingeben, Format "osm", "Link zur Ebene als Remote-Data"
