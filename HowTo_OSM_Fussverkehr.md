@@ -1,4 +1,16 @@
 # HowTo_OSM_Fussverkehr
+## Fusgängerzonen
+`highway=pedestrian`
+
+```
+
+```
+
+
+
+## Schulzonen
+offen
+
 ## Bänke / Sitzmöglichkeiten
 
 Diese Initiative wurde von der **Radlobby Wien** gestartet – vielen Dank für die tolle Vorarbeit!  
