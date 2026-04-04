@@ -2,6 +2,7 @@
 ## Fusgängerzonen
 `highway=pedestrian`
 
+Overpassturbo.eu Fußgängerzonen München
 ```
 [out:json][timeout:180];
 // Stadtgebiet laden:
@@ -9,12 +10,19 @@
 // Fußgängerzonen:
 (
   way(area.a)
-    ["highway"="pedestrian"];
+    ["highway"="pedestrian"]["area"!="yes"];
 );
 // mit Geometrie ausgeben:
 out tags geom;
 ```
-
+Alternativ aktueller Kartenausschnitt
+```
+[out:json][timeout:25];
+// Fußgängerzonen (nur linienhafte Straßen, keine Flächen):
+nwr["highway"="pedestrian"]["area"!="yes"]({{bbox}});
+// mit Geometrie ausgeben:
+out geom;
+```
 
 
 ## Schulzonen
