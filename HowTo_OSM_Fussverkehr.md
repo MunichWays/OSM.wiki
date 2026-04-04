@@ -3,7 +3,16 @@
 `highway=pedestrian`
 
 ```
-
+[out:json][timeout:180];
+// Stadtgebiet laden:
+{{geocodeArea:München}}->.a;
+// Fußgängerzonen:
+(
+  way(area.a)
+    ["highway"="pedestrian"];
+);
+// mit Geometrie ausgeben:
+out tags geom;
 ```
 
 
