@@ -41,11 +41,10 @@ Umap Karte aus MunichWays Masterliste Geojson Dateien
 - Link zur uMap Karte: https://www.munichways.de/umap-radlvorrangnetz
 
 **Infotext**
-Stand 02.02.2026
+Stand 20.04.2026
 ```
-[[https://www.munichways.de|{{https://www.munichways.de/wp-content/uploads/2018/09/RadlVorrang-Netz-Logo_MunichWays_web.png|150}}]]
-# Wie radfreundlich sind Münchens Straßen? 
-
+# Wie radfreundlich sind Münchens Straßen?
+{{https://www.munichways.de/wp-content/uploads/2018/09/RadlVorrang-Netz-Logo_MunichWays_web.png|150}}
 **Wo die Münchner Radler*innen gerne fahren.**
 
 München hat bereits RadlVorrang-Strecken mit bekannten Namen, wie zum Beispiel den Isarradweg oder die Radl-Stammstrecke, sie sind nur schwer zu finden. Unsere Karte zeigt Euch den aktuellen Stand heute. Das „Ist RadlVorrang-Netz“ für den Alltagsradverkehr: weitestgehend akzeptabel aber mit Lücken.
@@ -58,10 +57,12 @@ München hat bereits RadlVorrang-Strecken mit bekannten Namen, wie zum Beispiel 
 {{https://www.munichways.de/img/legende/Legende_RadlVorrang-Netz.png|350}}
 Links:
 - [[https://github.com/MunichWays/OSM/wiki/uMap-Karten#radlvorrang-netz-ist|uMap Wiki RadlVorrang-Netz]]
-- diese Karte: https://www.munichways.de/karte-radlvorrangnetz/
+- [[https://t1p.de/Anleitung-uMap-Karten|Anleitung: uMap-Karten selbst ergänzen]]
+- Karte: https://www.munichways.de/karte-radlvorrangnetz/
 - [[https://docs.google.com/document/d/1qp7hu_GjmsNlzEa-FbmM8N1cUy9PFemExsIySHt3-zg/edit?usp=sharing|Änderungsprotokoll der Daten]]
 
-👉 klicke auf einen Straßenabschnitt für mehr Informationen
+👉 klicke auf einen Straßenabschnitt für mehr Informationen 
+
 ```
 
 **Bedingte Stilregeln**
