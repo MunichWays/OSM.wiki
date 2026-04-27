@@ -33,6 +33,10 @@ Dieser Bereich richtet sich an Personen, die uMap-Karten selbst anlegen, pflegen
 - **Bilder oder Bildzeichensymbol per url von Wikimedia**: 
   - suche im Web nach "**Wikimedia** <Theme>" (z.B. Tempo 30 Schild) und finde die Wikimediaseite mit dem gesuchten Bild [Beispiel T30 Seite commons...](https://commons.wikimedia.org/wiki/File:Zeichen_274.1_-_Beginn_einer_Tempo_30-Zone,_StVO_2013.svg) 
   - wichtig: klicke auf das Bild! die url ändert sich von commons.wikimedia.org... auf upload.wikimedia.org..., nur diese url funktioniert in uMaps, [Beispiel T30 Seite upload...](https://upload.wikimedia.org/wikipedia/commons/e/eb/Zeichen_274.1_-_Beginn_einer_Tempo_30-Zone%2C_StVO_2013.svg) 
+- **Hintergrundkarte** mit wenigen Details
+  - Einstellungen (Zahnrad-Symbol unten rechts im Menü) > "Benutzerdefinierter Hintergrund"
+  - Name: Positron
+  - url: https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_all/{z}/{x}/{y}.png
 
 
 # Karte RadlVorrang-Netz (IST)
