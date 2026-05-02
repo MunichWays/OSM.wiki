@@ -42,22 +42,17 @@ out tags center;
 - Exportieren als Geojson, Name “Nachbarschaftstreffs-Muenchen.geojson”
 - Importieren in Umap: https://www.munichways.de/karte-nachbarschaftsviertel/
 - Beschreibung und Formate von vorherigem Layer kopieren:
-  - Beschreibung: 
-```python
-<Leerzeile>
-
-- orange: **Gemeinschaftszentrum** 
-Treffpunkt mit Freizeit- und Kulturangeboten
-- hellorange: **Soziales Zentrum**
+- Beschreibung: 
+```
+Aus OpenStreetMap geladen. Diese Daten können in OSM aktualisiert werden.
 Ort für soziale oder politische Initiativen
 - sichtbar bei hoher Zoomstufe (weiter reinzoomen) 
-- aus OpenStreetMap geladen. Diese Daten können in OSM aktualisiert werden.
 - siehe auch https://nachbarschaftstreff-muenchen.de/
 ```
-  - Erweiterte Eigenschaften: Zoomstufe 13 bis 18
   - Interaktionsoptionen > Popup Vorlage: 
 ```python
 # {name}
+{{{image}}}
 Typ: {amenity}
 {website} {contact:website}
 {operator}
@@ -66,6 +61,11 @@ Typ: {amenity}
 
 {description}
 ```
+- Erweiterte Eigenschaften: Zoomstufe 13 bis 99 (erst bei näherem ranzoomen)
+- Bedingte Stilregeln: 
+  - darkblue: amenity=community_centre: **Gemeinschaftszentrum**  (Treffpunkt mit Freizeit- und Kulturangeboten)
+  - blue: amenity=social_centre: **Soziales Zentrum** (Ort für soziale oder politische Initiativen)
+
 - alten Layer löschen
 
 ## Nachbarschaftsviertel / OSM Grenzen
