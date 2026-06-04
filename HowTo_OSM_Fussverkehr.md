@@ -75,7 +75,7 @@ Tipp: auch an Bushaltestellen die Bänke separat eintragen.
 ## uMap Karte Heatmap Sitzbänke
 
 Aktueller Kartenausschnitt:
-
+in https://overpass-turbo.eu/ eingeben: 
 ```
 [out:json][timeout:180];
 (
@@ -85,27 +85,26 @@ Aktueller Kartenausschnitt:
 );
 out tags center;
 ```
-*in https://overpass-turbo.eu/ eingeben* 
-
+**in uMap als url:**
 ```
 https://overpass-api.de/api/interpreter?data=[out:json];(nwr[amenity=bench]({south},{west},{north},{east});nwr[highway=bus_stop][bench!=no]({south},{west},{north},{east}););out center;
 ```
-*in uMap als url*
 
-`out center bedeutet alle Ergebnisse werden immer als Punkt angezeigt, auch Flächen`
+`out center` bedeutet alle Ergebnisse werden immer als Punkt angezeigt, auch Flächen
 
-- in uMap neue Ebene Symbol "Daten importieren" auswählen, als url eingeben, Format "osm", "Link zur Ebene als Remote-Data"
+- in uMap neue Ebene Symbol "Daten importieren" auswählen, als url eingeben, "Link zur Ebene als Remote-Data".
+  - Format "osm"
+  - **Dynamisch: ON**
+  - **Proxy Anforderung: OFF**
 - Einzelnen Bänke anzeigen: Ebene als Kreis
 - Erweiterte Eigenschaften: Standard Zoomstufe: 14 bis 99 (größere Kartenausschnitte können zu lange Ladezeiten verursachen)
-
 
 Ganz München:
 ```
 https://overpass-api.de/api/interpreter?data=[out:json];nwr[amenity=bench](area:3600062428);out center;
 ```
-2025-11-03: klappt als fixer Import, nicht dynamisch
+Wichtg: 'Dynamisch: ON, Proxy request: OFF, Format: osm'
 
-dynamisch klappt nicht:
 ```
 Neuhausen-Nymphenburg
 vorher (2025-10):
