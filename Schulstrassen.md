@@ -120,20 +120,16 @@ out geom;
 ## uMap-Layer
 
 Für einen dynamischen uMap-Layer:
-
-```overpass
-[out:json][timeout:25];
-(
-  nwr["traffic_intervention"="school_street"]({south},{west},{north},{east});
-);
-out center;
+- url:
+```url
+https://overpass-api.de/api/interpreter?data=[out:json][timeout:25];nwr["traffic_intervention"="school_street"]({south},{west},{north},{east});out geom;
 ```
+- Format: osm
+- Proxy: No
+- Dynamisch: Yes
 
 ## Verwandte Maßnahmen
 
-* [[Fußgängerzone]]
-* [[Verkehrsberuhigter Bereich]]
-* [[Modalfilter]]
-* [[Zebrastreifen]]
-* [[Gehwegvorstreckung]]
-* [[Schulweg]]
+* [Hoehengleiche-Querungen](https://github.com/MunichWays/bike-infrastructure/wiki/Hoehengleiche-Querungen)
+* [Fahrradstraße](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradstra%C3%9Fe)
+* [verkehrsberuhigte Strasse](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
