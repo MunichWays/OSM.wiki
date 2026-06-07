@@ -6,9 +6,10 @@ Diese Seite beschreibt, wie Schulstraßen in OpenStreetMap erfasst werden könne
 
 ## Grundsatz
 
-Schulstraßen sind kein eigener Straßentyp, sondern eine verkehrsrechtliche Regelung.
+OSM-Key: **traffic_intervention=school_street**  
+https://wiki.openstreetmap.org/wiki/Key:traffic_intervention
 
-Daher wird zunächst die Straße selbst (z. B. `highway=residential`) erfasst und anschließend die verkehrlichen Einschränkungen ergänzt.
+Schulstraßen sind kein eigener Straßentyp. In OpenStreetMap wird daher meist die bestehende Straße (z. B. `highway=residential`) beibehalten und um `traffic_intervention=school_street` sowie die jeweiligen Verkehrsregelungen ergänzt.
 
 ## Empfohlenes Tagging
 
@@ -20,3 +21,116 @@ Zeitweise Sperrung während der Bring- und Holzeiten:
 highway=residential
 traffic_intervention=school_street
 motor_vehicle:conditional=no @ (Mo-Fr 07:30-08:15)
+```
+
+### Dauerhafte Schulstraße
+
+Falls die Straße dauerhaft für den Kfz-Verkehr gesperrt wurde:
+
+```text
+highway=residential
+motor_vehicle=no
+traffic_intervention=school_street
+```
+oder
+```text
+highway=pedestrian
+bicycle=yes
+traffic_intervention=school_street
+```
+Optional:
+
+```text
+bus=yes
+PSV=yes (public service vehicles)
+```
+
+Je nach tatsächlicher Situation vor Ort.
+
+## Schulstraßen in Deutschland
+
+Schulstraßen werden unterschiedlich umgesetzt, beispielsweise als:
+
+* zeitweise Durchfahrtverbote
+* Anlieger frei
+* Poller oder Schranken
+* Verkehrsberuhigte Bereiche
+* Fußgängerzonen
+* Modalfilter
+
+Das Tagging sollte stets die örtliche Beschilderung und Verkehrsregelung abbilden.
+
+## Anlieger frei
+
+Falls Anwohnende weiterhin einfahren dürfen:
+
+```text
+highway=residential
+traffic_intervention=school_street
+motor_vehicle=destination
+```
+
+oder bei zeitlicher Einschränkung:
+
+```text
+highway=residential
+traffic_intervention=school_street
+motor_vehicle:conditional=destination @ (Mo-Fr 07:30-08:15)
+```
+
+## Temporäre Sperrung mit Absperrungen
+
+Falls die Straße während bestimmter Zeiten physisch gesperrt wird:
+
+```text
+barrier=gate
+access:conditional=no @ (Mo-Fr 07:30-08:15)
+```
+
+oder entsprechend der örtlichen Situation.
+
+## Kartierung der Schule
+
+Zusätzlich sollte das Schulgelände erfasst sein:
+
+```text
+amenity=school
+```
+
+Optional:
+
+```text
+name=...
+operator=...
+```
+
+## Overpass-Abfrage
+
+Alle erfassten Schulstraßen:
+
+```overpass
+[out:json][timeout:25];
+nwr["traffic_intervention"="school_street"];
+out geom;
+```
+
+## uMap-Layer
+
+Für einen dynamischen uMap-Layer:
+
+```overpass
+[out:json][timeout:25];
+(
+  nwr["traffic_intervention"="school_street"]({south},{west},{north},{east});
+);
+out center;
+```
+
+## Verwandte Maßnahmen
+
+* [[Fußgängerzone]]
+* [[Verkehrsberuhigter Bereich]]
+* [[Modalfilter]]
+* [[Zebrastreifen]]
+* [[Gehwegvorstreckung]]
+* [[Schulweg]]
