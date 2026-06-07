@@ -3,6 +3,9 @@
 Schulstraßen sind Straßenabschnitte im Umfeld von Schulen, die dauerhaft oder zeitweise für den motorisierten Verkehr gesperrt werden, um sichere Schulwege zu schaffen.
 
 Diese Seite beschreibt, wie Schulstraßen in OpenStreetMap erfasst werden können.
+<p align="center">
+  <img src="https://www.munichways.de/img/infra/Schulstrasse_Am-Hollerbusch.png" height="300"> <br>Schulstraße Am Hollerbusch, München
+</p>
 
 ## Grundsatz
 
