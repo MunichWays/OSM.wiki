@@ -133,3 +133,4 @@ https://overpass-api.de/api/interpreter?data=[out:json][timeout:25];nwr["traffic
 * [Hoehengleiche-Querungen](https://github.com/MunichWays/bike-infrastructure/wiki/Hoehengleiche-Querungen)
 * [Fahrradstraße](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradstra%C3%9Fe)
 * [verkehrsberuhigte Strasse](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
+* [Karte Platzgestaltung - Ebene Schulstrassen OpenStreetMap](https://www.munichways.de/karte-platzgestaltung)
