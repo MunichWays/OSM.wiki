@@ -132,7 +132,7 @@ https://overpass-api.de/api/interpreter?data=[out:json][timeout:25];nwr["traffic
 - **Dynamisch: ON**
 - ULR überprüfen
 
-[Beispielkarte Schulstrassen](https://umap.openstreetmap.de/de/map/anonymous-edit/141370:kH-1ITlMWhsi4DJ11BcEGjOXneiKM-w4Bp7rcMhCli4)
+[Beispielkarte Schulstrassen](https://umap.openstreetmap.de/de/map/schulstrassen_141370)
 
 ## Verwandte Maßnahmen
 
