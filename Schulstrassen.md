@@ -125,8 +125,12 @@ Für einen dynamischen uMap-Layer:
 https://overpass-api.de/api/interpreter?data=[out:json][timeout:25];nwr["traffic_intervention"="school_street"]({south},{west},{north},{east});out geom;
 ```
 - Format: osm
-- Proxy: No
-- Dynamisch: Yes
+- Link zur Ebene als Remote-Data auswähel
+- Button: Daten importieren: Fehler ignorieren (`Laden der externen Daten fehlgeschlagen für Ebene "Ebene 1" mit der URL "https://overpass-api.de/api...`
+- Neue Ebene editieren: Ausgelagerte Daten:
+- Proxy: OFF
+- Dynamisch: ON
+- ULR überprüfen
 
 ## Verwandte Maßnahmen
 
