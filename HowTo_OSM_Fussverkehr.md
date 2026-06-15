@@ -25,8 +25,8 @@ out geom;
 ```
 
 
-## Schulzonen
-offen
+## Schulstraßen und Schulzonen
+siehe https://github.com/MunichWays/OSM/wiki/Schulstrassen
 
 ## Bänke / Sitzmöglichkeiten
 
