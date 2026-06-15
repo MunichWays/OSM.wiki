@@ -53,7 +53,8 @@ nwr(area.a)["amenity"="school"]["name"~"grundschule", i]->.gs3;
 out tags center;
 }}
 ```
-Karte: 
+[Beispielkarte Schulstrassen](https://umap.openstreetmap.de/de/map/schulstrassen_141370)
+
 ## Bänke / Sitzmöglichkeiten
 
 Diese Initiative wurde von der **Radlobby Wien** gestartet – vielen Dank für die tolle Vorarbeit!  
