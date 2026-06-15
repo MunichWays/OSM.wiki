@@ -26,8 +26,34 @@ out geom;
 
 
 ## Schulstraßen und Schulzonen
-siehe https://github.com/MunichWays/OSM/wiki/Schulstrassen
+Schulstraßen siehe https://github.com/MunichWays/OSM/wiki/Schulstrassen
 
+Grundschulen München:
+```
+[out:json][timeout:180];
+
+// --- Suchgebiet: München
+{{geocodeArea:München}}->.a;
+
+// --- Kindergärten
+//nwr(area.a)["amenity"="kindergarten"]->.kitas;
+
+// --- Grundschulen (Primarstufe)
+// 1) explizit über school:level=primary
+nwr(area.a)["amenity"="school"]["school:level"~"(^|;)primary(;|$)", i]->.gs1;
+// 2) alternativ über isced:level=1
+nwr(area.a)["amenity"="school"]["isced:level"~"(^|;)1(;|$)", i]->.gs2;
+// 3) Fallback: Name enthält "Grundschule"
+nwr(area.a)["amenity"="school"]["name"~"grundschule", i]->.gs3;
+
+(.gs1; .gs2; .gs3;)->.grundis;
+
+// --- Ausgabe als Punkte
+(.kitas; .grundis;);
+out tags center;
+}}
+```
+Karte: 
 ## Bänke / Sitzmöglichkeiten
 
 Diese Initiative wurde von der **Radlobby Wien** gestartet – vielen Dank für die tolle Vorarbeit!  
