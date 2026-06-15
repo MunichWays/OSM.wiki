@@ -136,6 +136,7 @@ https://overpass-api.de/api/interpreter?data=[out:json][timeout:25];nwr["traffic
 
 ## Verwandte Maßnahmen
 
+* [HowTo_OSM_Fussverkehr: Schulstraßen-und Schulzonen](https://github.com/MunichWays/OSM/wiki/HowTo_OSM_Fussverkehr#schulstra%C3%9Fen-und-schulzonen)
 * [Hoehengleiche-Querungen](https://github.com/MunichWays/bike-infrastructure/wiki/Hoehengleiche-Querungen)
 * [Fahrradstraße](https://github.com/MunichWays/bike-infrastructure/wiki/Fahrradstra%C3%9Fe)
 * [verkehrsberuhigte Strasse](https://github.com/MunichWays/bike-infrastructure/wiki/verkehrsberuhigte-Strasse)
