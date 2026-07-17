@@ -55,6 +55,33 @@ out tags center;
 ```
 [Beispielkarte Schulstrassen](https://umap.openstreetmap.de/de/map/schulstrassen_141370)
 
+## Trinkwasserbrunnen
+Öffentlich zuängliche Trinkwasserspenden
+
+```
+[out:json][timeout:90];
+
+// München als Suchfläche
+{{geocodeArea:München}}->.a;
+
+// Öffentlich zugängliche Trinkwasserbrunnen und Trinkwasserstellen
+(
+  // Allgemeine Trinkwasserstellen
+  nwr(area.a)["amenity"="drinking_water"]
+    ["access"!~"^(private|no)$"];
+
+  // Öffentlich nutzbare Wasserhähne mit bestätigtem Trinkwasser
+  nwr(area.a)["man_made"="water_tap"]
+    ["drinking_water"="yes"]
+    ["access"!~"^(private|no)$"];
+);
+
+// Tags und Geometrie:
+// Punkte direkt, Flächen und Linien mit Mittelpunkt
+out tags center;
+```
+https://overpass-turbo.eu/s/2tn8
+
 ## Bänke / Sitzmöglichkeiten
 
 Diese Initiative wurde von der **Radlobby Wien** gestartet – vielen Dank für die tolle Vorarbeit!  
