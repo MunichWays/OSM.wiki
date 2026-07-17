@@ -81,6 +81,7 @@ out tags center;
 out tags center;
 ```
 https://overpass-turbo.eu/s/2tn8
+Stadt München Geoportal Karte: https://geoportal.muenchen.de/portal/kuehle_orte/
 
 ## Bänke / Sitzmöglichkeiten
 
