@@ -265,4 +265,20 @@ out skel qt;
 
 siehe https://github.com/MunichWays/OSM/wiki/Overpass-turbo#bicycle_parking
 
+## Nachbarschaftsviertel
+### Ebene Trinkwasserbrunnen
+pop-up:
+```
+# OpenStreetMap:
+{amenity} {fountain} Innen: {indoor}
+{seasonal} {opening_hours} - {description}
+[[https://www.openstreetmap.org/{@id}|Auf OpenStreetMap ansehen]]
+# Geoportal
+{objekt}
+{bezeichnung}
+{bemerkung}
+```
+https://www.munichways.de/karte-nachbarschaftsviertel/
+
+
 
