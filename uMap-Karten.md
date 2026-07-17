@@ -270,7 +270,7 @@ siehe https://github.com/MunichWays/OSM/wiki/Overpass-turbo#bicycle_parking
 pop-up:
 ```
 # OpenStreetMap:
-{amenity} {fountain} Innen: {indoor}
+{amenity} {fountain} {man_made} Innen: {indoor}
 {seasonal} {opening_hours} - {description}
 [[https://www.openstreetmap.org/{@id}|Auf OpenStreetMap ansehen]]
 # Geoportal
