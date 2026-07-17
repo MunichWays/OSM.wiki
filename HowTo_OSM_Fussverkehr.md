@@ -67,18 +67,25 @@ out tags center;
 // Öffentlich zugängliche Trinkwasserbrunnen und Trinkwasserstellen
 (
   // Allgemeine Trinkwasserstellen
-  nwr(area.a)["amenity"="drinking_water"]    ["access"!~"^(private|no|customers|permit|delivery|destination)$"];
+  nwr(area.a)["amenity"="drinking_water"]
+  ["access"!~"^(private|no|customers|permit|delivery|destination)$"];
 
   // Öffentlich nutzbare Wasserhähne mit bestätigtem Trinkwasser
   nwr(area.a)["man_made"="water_tap"]
-    ["drinking_water"="yes"]   ["access"!~"^(private|no|customers|permit|delivery|destination)$"];
+  ["drinking_water"="yes"]
+  ["access"!~"^(private|no|customers|permit|delivery|destination)$"];
+
+  // Zierbrunnen mit Trinkwasser
+  nwr(area.a)["amenity"="fountain"]
+  ["drinking_water"="yes"]
+  ["access"!~"^(private|no|customers|permit|delivery|destination)$"];
 );
 
 // Tags und Geometrie:
 // Punkte direkt, Flächen und Linien mit Mittelpunkt
 out tags center;
 ```
-https://overpass-turbo.eu/s/2tnu
+https://overpass-turbo.eu/s/2tnB
 Stadt München Geoportal Karte: https://geoportal.muenchen.de/portal/kuehle_orte/
 
 ## Bänke / Sitzmöglichkeiten
