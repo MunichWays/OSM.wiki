@@ -85,8 +85,8 @@ out tags center;
 // Punkte direkt, Flächen und Linien mit Mittelpunkt
 out tags center;
 ```
-https://overpass-turbo.eu/s/2tp6
-Stadt München Geoportal Karte: https://geoportal.muenchen.de/portal/kuehle_orte/
+- Abfrage aktueller Kartenausschnitt OSM: https://overpass-turbo.eu/s/2tp6
+- Stadt München Geoportal Karte (Teilmenge): https://geoportal.muenchen.de/portal/kuehle_orte/
 
 ## Bänke / Sitzmöglichkeiten
 
