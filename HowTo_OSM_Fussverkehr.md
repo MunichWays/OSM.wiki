@@ -61,11 +61,11 @@ out tags center;
 ```
 [out:json][timeout:90];
 
-// Öffentlich zugängliche Trinkwasserbrunnen und Trinkwasserstellen
+// Öffentlich zugängliche Trinkwasserbrunnen und Trinkwasserstellen mit bestätigtem Trinkwasser
 // im aktuell sichtbaren Kartenausschnitt
 (
   // Allgemeine Trinkwasserstellen
-  nwr["amenity"="drinking_water"]
+  nwr["amenity"="drinking_water"]["drinking_water"="yes"]
     ["access"!~"^(private|no|customers|permit|delivery|destination)$"]
     ({{bbox}});
 
@@ -85,7 +85,7 @@ out tags center;
 // Punkte direkt, Flächen und Linien mit Mittelpunkt
 out tags center;
 ```
-- Abfrage aktueller Kartenausschnitt OSM: https://overpass-turbo.eu/s/2tp6
+- Abfrage aktueller Kartenausschnitt OSM: https://overpass-turbo.eu/s/2ve4
 - Stadt München Geoportal Karte (Teilmenge): https://geoportal.muenchen.de/portal/kuehle_orte/
 
 ## Bänke / Sitzmöglichkeiten
